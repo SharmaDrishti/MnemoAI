@@ -1,0 +1,8 @@
+{
+  "histories": 10,
+  "sessions": 484,
+  "median_nearest_cosine": 0.3410829952618488,
+  "p90_nearest_cosine": 0.47953506984193717,
+  "fraction_nearest_cosine_ge_0_9": 0.0,
+  "limitation": "Cached unchunked model embeddings truncate long sessions; this is not semantic equivalence or a leakage count."
+}

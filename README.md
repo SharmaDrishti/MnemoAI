@@ -1,0 +1,84 @@
+# MnemoAI
+
+MnemoAI is a research prototype investigating adaptive selective forgetting. This first increment stores text in memory and retrieves it using semantic embeddings; it does **not** yet implement forgetting, contradiction handling, persistence, a website, or research evaluation.
+
+## How this increment works
+
+1. A Sentence Transformer converts each text into an embedding: a list of numbers representing its meaning.
+2. `MemoryStore` retains the text and embedding in RAM. Closing the process clears the store.
+3. A query is embedded with the same model. Cosine similarity compares its direction with each stored vector; results are sorted from most to least similar. A similarity score is not a probability or a measure of factual correctness.
+4. The embedding interface is separate from storage, so deterministic test vectors can verify the store without pretending to be real semantic embeddings.
+
+The default model is `sentence-transformers/all-MiniLM-L6-v2`, a lightweight pretrained model run on CPU. The first run normally downloads model files and therefore needs internet access; later runs can use the local cache. Model availability and installation depend on Python and package versions. Python 3.11 or 3.12 is a sensible starting point if the default Python encounters dependency compatibility issues.
+
+## Setup
+
+From the project directory, using a compatible Python installation:
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e .
+```
+
+Try real semantic retrieval:
+
+```python
+from mnemoai.embeddings import SentenceTransformerEmbedder
+from mnemoai.memory import MemoryStore
+
+store = MemoryStore(SentenceTransformerEmbedder())
+store.add("My favorite drink is green tea.")
+store.add("My bicycle is blue.")
+for result in store.search("What beverage do I enjoy?"):
+    print(result.memory.text, result.similarity)
+```
+
+Run unit tests without installing model dependencies (from the project root):
+
+```sh
+PYTHONPATH=src python3 -m unittest discover -s tests -v
+```
+
+After installing dependencies, run the optional real-model smoke test (it may download the model):
+
+```sh
+MNEMOAI_REAL_MODEL_TEST=1 python -m unittest discover -s tests -v
+```
+
+This smoke test checks one example, not benchmark accuracy. LongMemEval-S integration and experimental comparisons remain future work; no results have been measured.
+
+## Interactive terminal playground
+
+Activate the environment and start the playground from the project folder:
+
+```sh
+source .venv/bin/activate
+python -m mnemoai.playground
+```
+
+Type `add` to enter a memory, `search` to find related memories, `list` to view what you added, and `quit` to exit. The model may take a moment to load. Memories disappear when you exit; this prototype does not yet identify contradictions or update old memories. Search returns the closest stored texts, even if none is a good answer.
+
+## Phase 2: persistent storage and baseline policies
+
+The SQLite-backed `PersistentMemoryStore` and independent retention policies are described in [docs/phase2.md](docs/phase2.md). The original terminal playground still uses the earlier session-only store; it has not yet been connected to SQLite.
+
+Run the fictional policy demonstration with:
+
+```sh
+PYTHONPATH=src python experiments/baselines.py
+```
+
+It uses fixed illustrative vectors because it demonstrates eviction rather than semantic retrieval; its output is not a benchmark. Use a separate database per policy and supply the same embedding-space identifier and policy settings when reopening it.
+
+## Reproducing the chunked pilot
+
+The tested environment's package versions are captured in `requirements-lock.txt` for this Mac. From an activated environment, install them with `python -m pip install -r requirements-lock.txt`, then install this project with `python -m pip install --no-deps -e .`. The embedding model is pinned to revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`. First use of that revision may require an internet connection; subsequent cached use can run offline.
+
+With the dataset and split manifests prepared, run:
+
+```sh
+HF_HUB_OFFLINE=1 python scripts/chunked_benchmark.py
+```
+
+This runs the 10-question pilot and the first five development IDs only. It uses a 20-session capacity, three random seeds, a timestamp cutoff, and a cache keyed by model revision and preprocessing/chunking configuration. Results are written to `data/results/chunked_pilot_dev.json`. Each retained session may have many chunks, so a session capacity does not impose an equal byte budget. See [methodology audit](docs/methodology_audit.md) and [proposed Phase 3 design](docs/phase3_design.md).

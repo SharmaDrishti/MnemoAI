@@ -1,0 +1,17 @@
+{
+  "python": "3.14.2",
+  "platform": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+  "architecture": "arm64",
+  "hardware": "      Model Name: MacBook Air\n      Chip: Apple M4\n      Total Number of Cores: 10 (4 performance and 6 efficiency)\n      Memory: 16 GB",
+  "packages": {
+    "sentence-transformers": "5.7.0",
+    "transformers": "5.23.0",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "huggingface-hub": "2.4.0",
+    "tokenizers": "0.23.3"
+  },
+  "cached_model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "note": "Cached ref is informative; prior embedding cache is keyed only by model name, not verified revision."
+}

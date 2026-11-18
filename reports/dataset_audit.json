@@ -1,0 +1,61 @@
+{
+  "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "session_counts_per_history": {
+    "n": 500,
+    "min": 38,
+    "median": 48.0,
+    "p90": 52.0,
+    "max": 62
+  },
+  "turns_per_session_occurrence": {
+    "n": 23867,
+    "min": 1,
+    "median": 12.0,
+    "p90": 12.0,
+    "max": 132
+  },
+  "gap_days_between_adjacent_sessions": {
+    "n": 23367,
+    "min": 0.0,
+    "median": 0.12013888888888889,
+    "p90": 1.0745833333333343,
+    "max": 78.62152777777777
+  },
+  "unique_session_token_lengths": {
+    "n": 18464,
+    "min": 6,
+    "median": 2223.5,
+    "p90": 3892.7000000000007,
+    "max": 16960
+  },
+  "model_max_sequence_length": 256,
+  "unique_sessions": 18464,
+  "unique_sessions_over_limit": 18039,
+  "pilot_development_question_categories": {
+    "single-session-user": 56,
+    "multi-session": 109,
+    "single-session-preference": 21,
+    "temporal-reasoning": 108,
+    "knowledge-update": 68,
+    "single-session-assistant": 40
+  },
+  "pilot_development_evidence_age_days": {
+    "n": 774,
+    "min": -0.8131944444444444,
+    "median": 6.003819444444444,
+    "p90": 44.945972222222245,
+    "max": 285.44930555555555
+  },
+  "duplicate_session_ids_across_questions": 3932,
+  "session_ids_with_multiple_contents": 0,
+  "dev_heldout_shared_session_ids": 1327,
+  "dev_heldout_shared_exact_content_hashes": 1494,
+  "repeated_exact_history_sets": 0,
+  "dev_heldout_shared_exact_history_sets": 0,
+  "overlap_connected_component_sizes": [
+    500
+  ],
+  "num_overlap_components": 1,
+  "semantic_redundancy": "not computed; exact content overlap is not semantic similarity",
+  "seconds": 13.564182834001258
+}

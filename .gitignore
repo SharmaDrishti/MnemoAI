@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Research data and generated split manifests
+/data/raw/
+/data/splits/
+/data/cache/
+/data/results/
+# Local credentials, model assets, databases, generated outputs and OS files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+.cache/
+models/
+.DS_Store
+.coverage
+htmlcov/
+.aws/
+.codex/
+.agents/
+*.log
