@@ -82,3 +82,9 @@ HF_HUB_OFFLINE=1 python scripts/chunked_benchmark.py
 ```
 
 This runs the 10-question pilot and the first five development IDs only. It uses a 20-session capacity, three random seeds, a timestamp cutoff, and a cache keyed by model revision and preprocessing/chunking configuration. Results are written to `data/results/chunked_pilot_dev.json`. Each retained session may have many chunks, so a session capacity does not impose an equal byte budget. See [methodology audit](docs/methodology_audit.md) and [proposed Phase 3 design](docs/phase3_design.md).
+
+## Adaptive memory prototype
+
+`mnemoai.adaptive.AdaptiveMemoryStore` adds adaptive decay and an explicit recall event to the persistent engine. Use a fresh database and the same configuration when reopening it. For a remembered item returned by `store.add(...)`, call `store.reinforce(item.id)` only when an observable earlier recall event occurs. `store.search(...)` does not automatically reinforce: this keeps evaluation questions from affecting retention. The equations, default assumptions, and current limitations are explained in [Phase 3 design](docs/phase3_design.md).
+
+The separate `scripts/phase3_benchmark.py` reproduces the chunked baseline configuration plus adaptive retention and writes `data/results/phase3_pilot_dev.json`. It does not change or overwrite previous results. Its evaluation supplies no pre-test recall events and therefore does not measure reinforcement.
