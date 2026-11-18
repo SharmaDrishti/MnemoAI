@@ -88,3 +88,11 @@ This runs the 10-question pilot and the first five development IDs only. It uses
 `mnemoai.adaptive.AdaptiveMemoryStore` adds adaptive decay and an explicit recall event to the persistent engine. Use a fresh database and the same configuration when reopening it. For a remembered item returned by `store.add(...)`, call `store.reinforce(item.id)` only when an observable earlier recall event occurs. `store.search(...)` does not automatically reinforce: this keeps evaluation questions from affecting retention. The equations, default assumptions, and current limitations are explained in [Phase 3 design](docs/phase3_design.md).
 
 The separate `scripts/phase3_benchmark.py` reproduces the chunked baseline configuration plus adaptive retention and writes `data/results/phase3_pilot_dev.json`. It does not change or overwrite previous results. Its evaluation supplies no pre-test recall events and therefore does not measure reinforcement.
+
+## Phase 4 cognitive prototypes
+
+`AdaptiveConfig(..., ingestion_boost=0.1)` enables an optional boost to similar existing memories as new information arrives; its default is zero. It is separate from `store.reinforce(memory_id)`, which represents an explicit recall event. `store.events()` exposes recorded events for a future visualization.
+
+`mnemoai.temporal.TemporalFactStore` accepts explicitly structured facts with provenance and timezone-aware timestamps. A caller-confirmed update moves a conflicting current fact into history; an unconfirmed conflict stays under review. Use `lookup(subject, attribute, as_of=timestamp)` for an as-of structured query. This is not yet a natural-language question-answering or contradiction classifier. See [Phase 4 notes](docs/phase4.md) for examples, controlled scenarios, and limitations.
+
+Run the Phase 4 real-data development experiment at a chosen capacity with `HF_HUB_OFFLINE=1 python scripts/phase4_benchmark.py --capacity 20 --output data/results/phase4_c20.json`; use a new output path to preserve earlier results. `python experiments/cognitive_scenarios.py` runs the separate fictional controlled scenarios. Never use held-out questions for development choices.

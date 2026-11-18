@@ -1,0 +1,468 @@
+{
+  "description": "Controlled fictional vectors and salience; illustrative behavior only, not benchmark evidence.",
+  "configuration": {
+    "capacity": 2,
+    "adaptive_ingestion_boost": 0.3,
+    "threshold": 0.7
+  },
+  "scenarios": {
+    "repeated_recall": {
+      "adaptive": {
+        "target_strength_before_competition": 0.8070298103229324,
+        "retained": [
+          "irrelevant",
+          "other"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 0.75164,
+          "3": 1.0
+        }
+      },
+      "adaptive_no_recall": {
+        "target_strength_before_competition": 0.6281351051896408,
+        "retained": [
+          "irrelevant",
+          "other"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 0.75164,
+          "3": 1.0
+        }
+      },
+      "adaptive_no_ingestion": {
+        "target_strength_before_competition": 0.8070298103229324,
+        "retained": [
+          "irrelevant",
+          "other"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 0.75164,
+          "3": 1.0
+        }
+      },
+      "fifo": {
+        "target_strength_before_competition": 1.0,
+        "retained": [
+          "irrelevant",
+          "other"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 1.0,
+          "3": 1.0
+        }
+      },
+      "salience": {
+        "target_strength_before_competition": 1.0,
+        "retained": [
+          "important",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "3": 1.0
+        }
+      },
+      "unlimited": {
+        "target_strength_before_competition": 1.0,
+        "retained": [
+          "important",
+          "irrelevant",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        }
+      }
+    },
+    "selective_forgetting": {
+      "adaptive": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 0.62814,
+          "3": 1.0
+        }
+      },
+      "adaptive_no_recall": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 0.62814,
+          "3": 1.0
+        }
+      },
+      "adaptive_no_ingestion": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 0.62814,
+          "3": 1.0
+        }
+      },
+      "fifo": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "irrelevant",
+          "other"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 1.0,
+          "3": 1.0
+        }
+      },
+      "salience": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "3": 1.0
+        }
+      },
+      "unlimited": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "irrelevant",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        }
+      }
+    },
+    "associative_activation": {
+      "adaptive": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "related",
+          "other"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 0.86697,
+          "3": 1.0
+        }
+      },
+      "adaptive_no_recall": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "related",
+          "other"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 0.86697,
+          "3": 1.0
+        }
+      },
+      "adaptive_no_ingestion": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "related",
+          "other"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 0.86697,
+          "3": 1.0
+        }
+      },
+      "fifo": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "related",
+          "other"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 1.0,
+          "3": 1.0
+        }
+      },
+      "salience": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "3": 1.0
+        }
+      },
+      "unlimited": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "related",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        }
+      }
+    },
+    "long_term_importance": {
+      "adaptive": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 0.21225,
+          "3": 1.0
+        }
+      },
+      "adaptive_no_recall": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 0.21225,
+          "3": 1.0
+        }
+      },
+      "adaptive_no_ingestion": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 0.21225,
+          "3": 1.0
+        }
+      },
+      "fifo": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "irrelevant",
+          "other"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 1.0,
+          "3": 1.0
+        }
+      },
+      "salience": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "3": 1.0
+        }
+      },
+      "unlimited": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "irrelevant",
+          "other"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        }
+      }
+    },
+    "repeated_irrelevant": {
+      "adaptive": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "irrelevant",
+          "irrelevant"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "3": 0.82615,
+          "4": 1.0
+        }
+      },
+      "adaptive_no_recall": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "irrelevant",
+          "irrelevant"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "3": 0.82615,
+          "4": 1.0
+        }
+      },
+      "adaptive_no_ingestion": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "irrelevant",
+          "irrelevant"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "3": 0.75164,
+          "4": 1.0
+        }
+      },
+      "fifo": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "irrelevant",
+          "irrelevant"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "3": 1.0,
+          "4": 1.0
+        }
+      },
+      "salience": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "irrelevant"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "4": 1.0
+        }
+      },
+      "unlimited": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "irrelevant",
+          "irrelevant",
+          "irrelevant"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0,
+          "4": 1.0
+        }
+      }
+    },
+    "related_interference": {
+      "adaptive": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "related"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 0.62418,
+          "3": 1.0
+        }
+      },
+      "adaptive_no_recall": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "related"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 0.62418,
+          "3": 1.0
+        }
+      },
+      "adaptive_no_ingestion": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "related",
+          "related"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 0.42465,
+          "3": 1.0
+        }
+      },
+      "fifo": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "related",
+          "related"
+        ],
+        "important_retained": false,
+        "strengths": {
+          "2": 1.0,
+          "3": 1.0
+        }
+      },
+      "salience": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "related"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "3": 1.0
+        }
+      },
+      "unlimited": {
+        "target_strength_before_competition": null,
+        "retained": [
+          "important",
+          "related",
+          "related"
+        ],
+        "important_retained": true,
+        "strengths": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        }
+      }
+    }
+  }
+}

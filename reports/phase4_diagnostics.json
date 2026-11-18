@@ -1,0 +1,2030 @@
+{
+  "n_observations": 6136,
+  "importance_min": 0.003,
+  "importance_median": 0.438,
+  "importance_max": 0.5,
+  "rate_min": 0.0155,
+  "rate_median": 0.017298,
+  "rate_max": 0.029913,
+  "eviction_count": 224,
+  "same_as_fifo": 93,
+  "decisions": [
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ultrachat_16880",
+      "victim_strength": 0.9181880277195846,
+      "victim_salience": 0.3655,
+      "victim_importance": 0.18275,
+      "victim_rate": 0.02470025,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ultrachat_456324",
+      "victim_strength": 0.9240224897729367,
+      "victim_salience": 0.59,
+      "victim_importance": 0.295,
+      "victim_rate": 0.021445000000000002,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ultrachat_258314",
+      "victim_strength": 0.9143299798100399,
+      "victim_salience": 0.548,
+      "victim_importance": 0.274,
+      "victim_rate": 0.022053999999999997,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_KznkJ2p_0",
+      "victim_strength": 0.9152059882453322,
+      "victim_salience": 0.356,
+      "victim_importance": 0.178,
+      "victim_rate": 0.024838000000000002,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ce6a5e41",
+      "victim_strength": 0.9083988048877025,
+      "victim_salience": 0.5385,
+      "victim_importance": 0.26925,
+      "victim_rate": 0.02219175,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ultrachat_502239",
+      "victim_strength": 0.908573531697607,
+      "victim_salience": 0.436,
+      "victim_importance": 0.218,
+      "victim_rate": 0.023678,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_ET9WzdL_33",
+      "victim_strength": 0.9067718656454377,
+      "victim_salience": 0.1205,
+      "victim_importance": 0.06025,
+      "victim_rate": 0.028252749999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_GgO4N4k_23",
+      "victim_strength": 0.8996037263581041,
+      "victim_salience": 0.6225,
+      "victim_importance": 0.31125,
+      "victim_rate": 0.02097375,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_lDVDe5H_339",
+      "victim_strength": 0.9015578019811287,
+      "victim_salience": 0.748,
+      "victim_importance": 0.374,
+      "victim_rate": 0.019154,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ultrachat_309177",
+      "victim_strength": 0.8939990535304096,
+      "victim_salience": 0.2925,
+      "victim_importance": 0.14625,
+      "victim_rate": 0.02575875,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_FfqJ2xI_0",
+      "victim_strength": 0.8908410110144338,
+      "victim_salience": 0.246,
+      "victim_importance": 0.123,
+      "victim_rate": 0.026432999999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "fbf3449c_1",
+      "victim_strength": 0.9008674118254794,
+      "victim_salience": 0.376,
+      "victim_importance": 0.188,
+      "victim_rate": 0.024548,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_gU0qvZu_0",
+      "victim_strength": 0.9092637935317232,
+      "victim_salience": 0.234,
+      "victim_importance": 0.117,
+      "victim_rate": 0.026607,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "cd1f5147",
+      "victim_strength": 0.910585608053728,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "d9a145b9",
+      "victim_strength": 0.9147804566758335,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_vXWOUqx_11",
+      "victim_strength": 0.9172152561040829,
+      "victim_salience": 0.781,
+      "victim_importance": 0.3905,
+      "victim_rate": 0.018675499999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ultrachat_468103",
+      "victim_strength": 0.915456442887219,
+      "victim_salience": 0.5305,
+      "victim_importance": 0.26525,
+      "victim_rate": 0.02230775,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "answer_304511ce",
+      "victim_strength": 0.9173639057468765,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_QXDcy4j_0",
+      "victim_strength": 0.9144084753920331,
+      "victim_salience": 0.7685,
+      "victim_importance": 0.38425,
+      "victim_rate": 0.01885675,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "35f052f9_1",
+      "victim_strength": 0.9179170390148692,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_JfMnEjD_1",
+      "victim_strength": 0.9269867911935004,
+      "victim_salience": 0.0185,
+      "victim_importance": 0.00925,
+      "victim_rate": 0.029731749999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ultrachat_5043",
+      "victim_strength": 0.922983340673475,
+      "victim_salience": 0.522,
+      "victim_importance": 0.261,
+      "victim_rate": 0.022431,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ultrachat_438569",
+      "victim_strength": 0.9247699394999097,
+      "victim_salience": 0.625,
+      "victim_importance": 0.3125,
+      "victim_rate": 0.020937499999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_gGriMhQ_91",
+      "victim_strength": 0.9216853544920665,
+      "victim_salience": 0.908,
+      "victim_importance": 0.454,
+      "victim_rate": 0.016834000000000002,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "84e6ffa3_1",
+      "victim_strength": 0.9278008278021309,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ultrachat_69022",
+      "victim_strength": 0.9182965550309431,
+      "victim_salience": 0.1625,
+      "victim_importance": 0.08125,
+      "victim_rate": 0.027643749999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ultrachat_451453",
+      "victim_strength": 0.9268326808638685,
+      "victim_salience": 0.412,
+      "victim_importance": 0.206,
+      "victim_rate": 0.024026,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_zs9nI2N_0",
+      "victim_strength": 0.9245351519194004,
+      "victim_salience": 0.211,
+      "victim_importance": 0.1055,
+      "victim_rate": 0.0269405,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "sharegpt_yW4k8hG_0",
+      "victim_strength": 0.9292454160461434,
+      "victim_salience": 0.14,
+      "victim_importance": 0.07,
+      "victim_rate": 0.02797,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "ffd66315_2",
+      "victim_strength": 0.9297602960664242,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c14c00dd",
+      "victim_id": "147ab7e9_7",
+      "victim_strength": 0.9270820607188047,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "sharegpt_blMmMl2_21",
+      "victim_strength": 0.7311731158102103,
+      "victim_salience": 0.7595,
+      "victim_importance": 0.37975,
+      "victim_rate": 0.018987249999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "sharegpt_SXNXpDC_9",
+      "victim_strength": 0.7421823927828698,
+      "victim_salience": 0.3555,
+      "victim_importance": 0.17775,
+      "victim_rate": 0.02484525,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "dea400f8_2",
+      "victim_strength": 0.7517182069948865,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "ultrachat_427809",
+      "victim_strength": 0.7532574605593505,
+      "victim_salience": 0.478,
+      "victim_importance": 0.239,
+      "victim_rate": 0.023069,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "02242db8_1",
+      "victim_strength": 0.7234654915768656,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "ba9f938b_1",
+      "victim_strength": 0.7320981970811764,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "0701a66d_2",
+      "victim_strength": 0.7197759630830289,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "652c0717_3",
+      "victim_strength": 0.7331864760184891,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "66d3fdb7_1",
+      "victim_strength": 0.7049849531519987,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "ultrachat_549813",
+      "victim_strength": 0.7081776490680364,
+      "victim_salience": 0.5435,
+      "victim_importance": 0.27175,
+      "victim_rate": 0.02211925,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "ultrachat_204652",
+      "victim_strength": 0.6921113992901192,
+      "victim_salience": 0.3135,
+      "victim_importance": 0.15675,
+      "victim_rate": 0.02545425,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "89749c78_2",
+      "victim_strength": 0.6987221701658901,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "ultrachat_507878",
+      "victim_strength": 0.7178787962769387,
+      "victim_salience": 0.737,
+      "victim_importance": 0.3685,
+      "victim_rate": 0.019313499999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "ultrachat_129760",
+      "victim_strength": 0.7179254364829597,
+      "victim_salience": 0.629,
+      "victim_importance": 0.3145,
+      "victim_rate": 0.0208795,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "sharegpt_Vd91QY0_39",
+      "victim_strength": 0.7243711836800524,
+      "victim_salience": 0.74,
+      "victim_importance": 0.37,
+      "victim_rate": 0.01927,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "5ee1c179_1",
+      "victim_strength": 0.7309221867524038,
+      "victim_salience": 0.9725,
+      "victim_importance": 0.48625,
+      "victim_rate": 0.015898749999999996,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "b357fb8b_2",
+      "victim_strength": 0.7379846222438844,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "49b78a55_1",
+      "victim_strength": 0.763140180577278,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "518d26d3_4",
+      "victim_strength": 0.7666002137384281,
+      "victim_salience": 0.67,
+      "victim_importance": 0.335,
+      "victim_rate": 0.020285,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "606d0c4a_2",
+      "victim_strength": 0.7755366791988689,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "5854eebc_2",
+      "victim_strength": 0.7953922258537982,
+      "victim_salience": 0.9055,
+      "victim_importance": 0.45275,
+      "victim_rate": 0.01687025,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "sharegpt_dqBHzxz_9",
+      "victim_strength": 0.8140264172388416,
+      "victim_salience": 0.8385,
+      "victim_importance": 0.41925,
+      "victim_rate": 0.01784175,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_8279ba03",
+      "victim_id": "d1a1b9ea_1",
+      "victim_strength": 0.8137285280550084,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "answer_4eb6d671_2",
+      "victim_strength": 0.9323220950327513,
+      "victim_salience": 0.893,
+      "victim_importance": 0.4465,
+      "victim_rate": 0.0170515,
+      "fifo_same": false
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "b73a4d04_1",
+      "victim_strength": 0.9241031335045095,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "12be262f_1",
+      "victim_strength": 0.9221258102407573,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "d79173aa_1",
+      "victim_strength": 0.9218777021307808,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "ultrachat_401517",
+      "victim_strength": 0.9097699889341263,
+      "victim_salience": 0.3195,
+      "victim_importance": 0.15975,
+      "victim_rate": 0.025367249999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "4c053e7e_1",
+      "victim_strength": 0.9091263636447724,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "ultrachat_177586",
+      "victim_strength": 0.8983532512275628,
+      "victim_salience": 0.417,
+      "victim_importance": 0.2085,
+      "victim_rate": 0.0239535,
+      "fifo_same": false
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "sharegpt_8zrM3l4_0",
+      "victim_strength": 0.8891219596218725,
+      "victim_salience": 0.3025,
+      "victim_importance": 0.15125,
+      "victim_rate": 0.025613749999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "59b8f503",
+      "victim_strength": 0.8879940133126046,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "ultrachat_46725",
+      "victim_strength": 0.8904910854924535,
+      "victim_salience": 0.8745,
+      "victim_importance": 0.43725,
+      "victim_rate": 0.01731975,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "sharegpt_siSd9ET_0",
+      "victim_strength": 0.8899980811920878,
+      "victim_salience": 0.604,
+      "victim_importance": 0.302,
+      "victim_rate": 0.021241999999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "ultrachat_10500",
+      "victim_strength": 0.8864507325886568,
+      "victim_salience": 0.511,
+      "victim_importance": 0.2555,
+      "victim_rate": 0.022590499999999996,
+      "fifo_same": false
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "1b576f6e_1",
+      "victim_strength": 0.9009627912066795,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "87aaee77",
+      "victim_strength": 0.8987701020939052,
+      "victim_salience": 0.962,
+      "victim_importance": 0.481,
+      "victim_rate": 0.016051,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "8f6b938d_4",
+      "victim_strength": 0.9011470694539416,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "sharegpt_jltxhMe_0",
+      "victim_strength": 0.8986291073599575,
+      "victim_salience": 0.8095,
+      "victim_importance": 0.40475,
+      "victim_rate": 0.01826225,
+      "fifo_same": false
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "5114b32e_2",
+      "victim_strength": 0.8984061895003194,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "69f3fc12_1",
+      "victim_strength": 0.898976921027866,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "sharegpt_GXDi9WQ_0",
+      "victim_strength": 0.9051359690584438,
+      "victim_salience": 0.569,
+      "victim_importance": 0.2845,
+      "victim_rate": 0.0217495,
+      "fifo_same": false
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "2a86d0da_2",
+      "victim_strength": 0.9090872215467641,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "bdd77806_1",
+      "victim_strength": 0.9100466882664777,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "a30f481a",
+      "victim_strength": 0.9137176422755096,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "sharegpt_tQRqk7D_0",
+      "victim_strength": 0.9206785978491389,
+      "victim_salience": 0.1835,
+      "victim_importance": 0.09175,
+      "victim_rate": 0.02733925,
+      "fifo_same": false
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "sharegpt_JSxa86k_19",
+      "victim_strength": 0.919608324316956,
+      "victim_salience": 0.565,
+      "victim_importance": 0.2825,
+      "victim_rate": 0.0218075,
+      "fifo_same": false
+    },
+    {
+      "question_id": "e6041065",
+      "victim_id": "3da98832_2",
+      "victim_strength": 0.9161797423054813,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_NVMYFvJ_1",
+      "victim_strength": 0.8886370035009326,
+      "victim_salience": 0.201,
+      "victim_importance": 0.1005,
+      "victim_rate": 0.0270855,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_9srz3L6_3",
+      "victim_strength": 0.8945605239721957,
+      "victim_salience": 0.1385,
+      "victim_importance": 0.06925,
+      "victim_rate": 0.02799175,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "2aa70c9c_2",
+      "victim_strength": 0.9351261517350627,
+      "victim_salience": 0.7865,
+      "victim_importance": 0.39325,
+      "victim_rate": 0.01859575,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "9c5f1314_1",
+      "victim_strength": 0.9339445001160637,
+      "victim_salience": 0.859,
+      "victim_importance": 0.4295,
+      "victim_rate": 0.0175445,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "ultrachat_97683",
+      "victim_strength": 0.9281091704907672,
+      "victim_salience": 0.2055,
+      "victim_importance": 0.10275,
+      "victim_rate": 0.02702025,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_5wXn3Li_0",
+      "victim_strength": 0.9294618951034647,
+      "victim_salience": 0.4005,
+      "victim_importance": 0.20025,
+      "victim_rate": 0.02419275,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "998616b4_4",
+      "victim_strength": 0.9270221886024416,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_h72CtS4_27",
+      "victim_strength": 0.9249324347291168,
+      "victim_salience": 0.5125,
+      "victim_importance": 0.25625,
+      "victim_rate": 0.02256875,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_WsDgKko_13",
+      "victim_strength": 0.9236713156810679,
+      "victim_salience": 0.5325,
+      "victim_importance": 0.26625,
+      "victim_rate": 0.02227875,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_6CsjCEy_0",
+      "victim_strength": 0.9153897126769963,
+      "victim_salience": 0.3325,
+      "victim_importance": 0.16625,
+      "victim_rate": 0.02517875,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "ultrachat_543213",
+      "victim_strength": 0.9099858238198759,
+      "victim_salience": 0.2775,
+      "victim_importance": 0.13875,
+      "victim_rate": 0.02597625,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "99b638af",
+      "victim_strength": 0.9250983633807006,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "eb5d5a93_1",
+      "victim_strength": 0.9271818561725691,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_JXpIEYh_18",
+      "victim_strength": 0.9257197344043955,
+      "victim_salience": 0.839,
+      "victim_importance": 0.4195,
+      "victim_rate": 0.0178345,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "ultrachat_467145",
+      "victim_strength": 0.9216861516862371,
+      "victim_salience": 0.703,
+      "victim_importance": 0.3515,
+      "victim_rate": 0.0198065,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "3b8076bf_2",
+      "victim_strength": 0.9255764543646495,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "ultrachat_376130",
+      "victim_strength": 0.9254536050990088,
+      "victim_salience": 0.32,
+      "victim_importance": 0.16,
+      "victim_rate": 0.025359999999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "25432e10",
+      "victim_strength": 0.9267727630679148,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_heUqexD_0",
+      "victim_strength": 0.9197621729692782,
+      "victim_salience": 0.321,
+      "victim_importance": 0.1605,
+      "victim_rate": 0.0253455,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_Yp4QbCg_32",
+      "victim_strength": 0.9184962702155975,
+      "victim_salience": 0.217,
+      "victim_importance": 0.1085,
+      "victim_rate": 0.0268535,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "ultrachat_531344",
+      "victim_strength": 0.9339810663804867,
+      "victim_salience": 0.2915,
+      "victim_importance": 0.14575,
+      "victim_rate": 0.025773249999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "ultrachat_577269",
+      "victim_strength": 0.939856687920768,
+      "victim_salience": 0.822,
+      "victim_importance": 0.411,
+      "victim_rate": 0.018081,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "e89b6be2_2",
+      "victim_strength": 0.9394277412572573,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "66e94928",
+      "victim_strength": 0.9378630783867302,
+      "victim_salience": 0.67,
+      "victim_importance": 0.335,
+      "victim_rate": 0.020285,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "ffe358ff_2",
+      "victim_strength": 0.9370040182491436,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_xzol7DQ_13",
+      "victim_strength": 0.9262524307118255,
+      "victim_salience": 0.6165,
+      "victim_importance": 0.30825,
+      "victim_rate": 0.02106075,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_tiXLrgw_0",
+      "victim_strength": 0.9209628147531468,
+      "victim_salience": 0.181,
+      "victim_importance": 0.0905,
+      "victim_rate": 0.027375499999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "ultrachat_308798",
+      "victim_strength": 0.918915013368922,
+      "victim_salience": 0.254,
+      "victim_importance": 0.127,
+      "victim_rate": 0.026317,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "sharegpt_gmOSkOC_0",
+      "victim_strength": 0.9221853693245058,
+      "victim_salience": 0.8725,
+      "victim_importance": 0.43625,
+      "victim_rate": 0.01734875,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "ultrachat_290786",
+      "victim_strength": 0.9126572732167203,
+      "victim_salience": 0.4175,
+      "victim_importance": 0.20875,
+      "victim_rate": 0.02394625,
+      "fifo_same": false
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "eb403c80_2",
+      "victim_strength": 0.9122141019447024,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "c8c3f81d",
+      "victim_id": "ultrachat_93661",
+      "victim_strength": 0.9136437521561648,
+      "victim_salience": 0.404,
+      "victim_importance": 0.202,
+      "victim_rate": 0.024142,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_554164",
+      "victim_strength": 0.9045996598901188,
+      "victim_salience": 0.271,
+      "victim_importance": 0.1355,
+      "victim_rate": 0.0260705,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_cYthigl_0",
+      "victim_strength": 0.9140603561993521,
+      "victim_salience": 0.0385,
+      "victim_importance": 0.01925,
+      "victim_rate": 0.02944175,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_Itilzai_0",
+      "victim_strength": 0.9183716860817059,
+      "victim_salience": 0.2845,
+      "victim_importance": 0.14225,
+      "victim_rate": 0.02587475,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_324038",
+      "victim_strength": 0.921582850219304,
+      "victim_salience": 0.693,
+      "victim_importance": 0.3465,
+      "victim_rate": 0.019951499999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "fd6f60f0_2",
+      "victim_strength": 0.9347777039207691,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_63949",
+      "victim_strength": 0.9353708016940487,
+      "victim_salience": 0.393,
+      "victim_importance": 0.1965,
+      "victim_rate": 0.0243015,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_PtHp69w_0",
+      "victim_strength": 0.9377894160426588,
+      "victim_salience": 0.006,
+      "victim_importance": 0.003,
+      "victim_rate": 0.029913,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_42946",
+      "victim_strength": 0.9308385832532596,
+      "victim_salience": 0.6665,
+      "victim_importance": 0.33325,
+      "victim_rate": 0.02033575,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "e7e416f5_2",
+      "victim_strength": 0.924899231695889,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "541ecc45_1",
+      "victim_strength": 0.9273714971311259,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_d7bP5fb_0",
+      "victim_strength": 0.9278390037257428,
+      "victim_salience": 0.8375,
+      "victim_importance": 0.41875,
+      "victim_rate": 0.01785625,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_444535",
+      "victim_strength": 0.9248018966332876,
+      "victim_salience": 0.409,
+      "victim_importance": 0.2045,
+      "victim_rate": 0.024069499999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "answer_669318cf_2",
+      "victim_strength": 0.9256960157115094,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_qluHQQA_0",
+      "victim_strength": 0.9160729811383197,
+      "victim_salience": 0.058,
+      "victim_importance": 0.029,
+      "victim_rate": 0.029158999999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_WImRhBG_0",
+      "victim_strength": 0.9271350630002118,
+      "victim_salience": 0.1365,
+      "victim_importance": 0.06825,
+      "victim_rate": 0.028020749999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_YmzANeT_0",
+      "victim_strength": 0.9056313014464268,
+      "victim_salience": 0.3495,
+      "victim_importance": 0.17475,
+      "victim_rate": 0.02493225,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_K7liqgE_0",
+      "victim_strength": 0.9067110821677887,
+      "victim_salience": 0.2235,
+      "victim_importance": 0.11175,
+      "victim_rate": 0.02675925,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "0ccc563b",
+      "victim_strength": 0.913511127358154,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "a402a59e_2",
+      "victim_strength": 0.9125578306814184,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_63063",
+      "victim_strength": 0.9185376860823501,
+      "victim_salience": 0.782,
+      "victim_importance": 0.391,
+      "victim_rate": 0.018661,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_450272",
+      "victim_strength": 0.9195607469927529,
+      "victim_salience": 0.531,
+      "victim_importance": 0.2655,
+      "victim_rate": 0.022300499999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_Vitaqjl_15",
+      "victim_strength": 0.9161082324957175,
+      "victim_salience": 0.763,
+      "victim_importance": 0.3815,
+      "victim_rate": 0.018936500000000002,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "56053258_2",
+      "victim_strength": 0.9145737015452897,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_kuYqYGw_87",
+      "victim_strength": 0.9102446051249824,
+      "victim_salience": 0.838,
+      "victim_importance": 0.419,
+      "victim_rate": 0.017849,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "549b442a_1",
+      "victim_strength": 0.9123810397289005,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_245457",
+      "victim_strength": 0.9129892540389886,
+      "victim_salience": 0.565,
+      "victim_importance": 0.2825,
+      "victim_rate": 0.0218075,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "22b3af37_1",
+      "victim_strength": 0.9161896040155053,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "f4038906_2",
+      "victim_strength": 0.9207669969883334,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_516692",
+      "victim_strength": 0.9253984810363856,
+      "victim_salience": 0.3955,
+      "victim_importance": 0.19775,
+      "victim_rate": 0.02426525,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_187458",
+      "victim_strength": 0.9299456096248662,
+      "victim_salience": 0.845,
+      "victim_importance": 0.4225,
+      "victim_rate": 0.0177475,
+      "fifo_same": true
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "ultrachat_96437",
+      "victim_strength": 0.9166204543776149,
+      "victim_salience": 0.33,
+      "victim_importance": 0.165,
+      "victim_rate": 0.025214999999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_wcqglLd_0",
+      "victim_strength": 0.9126016015535161,
+      "victim_salience": 0.304,
+      "victim_importance": 0.152,
+      "victim_rate": 0.025592,
+      "fifo_same": false
+    },
+    {
+      "question_id": "gpt4_2f91af09",
+      "victim_id": "sharegpt_Wb27mkK_0",
+      "victim_strength": 0.9183577903941376,
+      "victim_salience": 0.8525,
+      "victim_importance": 0.42625,
+      "victim_rate": 0.017638749999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "sharegpt_xD2q9ER_14",
+      "victim_strength": 0.9079465840878793,
+      "victim_salience": 0.177,
+      "victim_importance": 0.0885,
+      "victim_rate": 0.0274335,
+      "fifo_same": true
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "sharegpt_ST22P5t_0",
+      "victim_strength": 0.9197877676240226,
+      "victim_salience": 0.4175,
+      "victim_importance": 0.20875,
+      "victim_rate": 0.02394625,
+      "fifo_same": true
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_533113",
+      "victim_strength": 0.9264123266158542,
+      "victim_salience": 0.545,
+      "victim_importance": 0.2725,
+      "victim_rate": 0.0220975,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "sharegpt_g6KbKeo_0",
+      "victim_strength": 0.9279195528291858,
+      "victim_salience": 0.6125,
+      "victim_importance": 0.30625,
+      "victim_rate": 0.02111875,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_520544",
+      "victim_strength": 0.9315503748601393,
+      "victim_salience": 0.797,
+      "victim_importance": 0.3985,
+      "victim_rate": 0.018443499999999998,
+      "fifo_same": true
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_293237",
+      "victim_strength": 0.9339963461762798,
+      "victim_salience": 0.628,
+      "victim_importance": 0.314,
+      "victim_rate": 0.020894,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_447961",
+      "victim_strength": 0.9348930854923205,
+      "victim_salience": 0.8015,
+      "victim_importance": 0.40075,
+      "victim_rate": 0.018378250000000002,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "21018039",
+      "victim_strength": 0.938874870725648,
+      "victim_salience": 0.944,
+      "victim_importance": 0.472,
+      "victim_rate": 0.016312,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "616fdd27",
+      "victim_strength": 0.9350393484579879,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "sharegpt_nh3eDLi_5",
+      "victim_strength": 0.9357208337213432,
+      "victim_salience": 0.8505,
+      "victim_importance": 0.42525,
+      "victim_rate": 0.01766775,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "bb2180e9_1",
+      "victim_strength": 0.9303738448206076,
+      "victim_salience": 0.9925,
+      "victim_importance": 0.49625,
+      "victim_rate": 0.015608749999999998,
+      "fifo_same": true
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_74904",
+      "victim_strength": 0.9304467487669772,
+      "victim_salience": 0.4525,
+      "victim_importance": 0.22625,
+      "victim_rate": 0.023438749999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "afc5ff54_1",
+      "victim_strength": 0.9308317514725823,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_248709",
+      "victim_strength": 0.935124102252493,
+      "victim_salience": 0.2945,
+      "victim_importance": 0.14725,
+      "victim_rate": 0.02572975,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "4ed321f9",
+      "victim_strength": 0.9310822694165898,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_413665",
+      "victim_strength": 0.9303955400671287,
+      "victim_salience": 0.7325,
+      "victim_importance": 0.36625,
+      "victim_rate": 0.01937875,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "sharegpt_130siyQ_0",
+      "victim_strength": 0.9345942377224915,
+      "victim_salience": 0.119,
+      "victim_importance": 0.0595,
+      "victim_rate": 0.028274499999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "sharegpt_gn1eaM9_0",
+      "victim_strength": 0.9330647511600986,
+      "victim_salience": 0.2555,
+      "victim_importance": 0.12775,
+      "victim_rate": 0.02629525,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "6f55019d",
+      "victim_strength": 0.9319445661507818,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "sharegpt_qlWOb4x_0",
+      "victim_strength": 0.9191330218201513,
+      "victim_salience": 0.294,
+      "victim_importance": 0.147,
+      "victim_rate": 0.025737,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_492664",
+      "victim_strength": 0.9202222527598579,
+      "victim_salience": 0.694,
+      "victim_importance": 0.347,
+      "victim_rate": 0.019937,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_119346",
+      "victim_strength": 0.9159276013965639,
+      "victim_salience": 0.3365,
+      "victim_importance": 0.16825,
+      "victim_rate": 0.025120749999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_76546",
+      "victim_strength": 0.9182912251001559,
+      "victim_salience": 0.876,
+      "victim_importance": 0.438,
+      "victim_rate": 0.017298,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_426070",
+      "victim_strength": 0.9183566741755641,
+      "victim_salience": 0.2965,
+      "victim_importance": 0.14825,
+      "victim_rate": 0.025700749999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_142535",
+      "victim_strength": 0.9171549941751796,
+      "victim_salience": 0.5165,
+      "victim_importance": 0.25825,
+      "victim_rate": 0.02251075,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "f598d30f_2",
+      "victim_strength": 0.9130687525521373,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "sharegpt_Cr3vPTz_22",
+      "victim_strength": 0.9147033861751931,
+      "victim_salience": 0.759,
+      "victim_importance": 0.3795,
+      "victim_rate": 0.0189945,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ab4643a2_4",
+      "victim_strength": 0.9156252973927946,
+      "victim_salience": 0.9215,
+      "victim_importance": 0.46075,
+      "victim_rate": 0.01663825,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "2ea6fda4_1",
+      "victim_strength": 0.9128623842943205,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_540339",
+      "victim_strength": 0.918311234501327,
+      "victim_salience": 0.546,
+      "victim_importance": 0.273,
+      "victim_rate": 0.022083,
+      "fifo_same": false
+    },
+    {
+      "question_id": "ec81a493",
+      "victim_id": "ultrachat_27488",
+      "victim_strength": 0.9181526542507749,
+      "victim_salience": 0.493,
+      "victim_importance": 0.2465,
+      "victim_rate": 0.0228515,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "sharegpt_SM8NnLU_13",
+      "victim_strength": 0.5193729091614254,
+      "victim_salience": 0.1605,
+      "victim_importance": 0.08025,
+      "victim_rate": 0.02767275,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "a13abca5_2",
+      "victim_strength": 0.5908316795403458,
+      "victim_salience": 0.7265,
+      "victim_importance": 0.36325,
+      "victim_rate": 0.019465749999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "0ba46bdc_2",
+      "victim_strength": 0.6430279973796796,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "41782aae_1",
+      "victim_strength": 0.6884347598612168,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "ultrachat_384353",
+      "victim_strength": 0.7225757566933425,
+      "victim_salience": 0.3495,
+      "victim_importance": 0.17475,
+      "victim_rate": 0.02493225,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "c28aed33",
+      "victim_strength": 0.7704114504961233,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "12418807",
+      "victim_strength": 0.7775594779458748,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "bc1f1051_4",
+      "victim_strength": 0.7892636465921633,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "ultrachat_355204",
+      "victim_strength": 0.7916991832292825,
+      "victim_salience": 0.458,
+      "victim_importance": 0.229,
+      "victim_rate": 0.023359,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "0c16f890",
+      "victim_strength": 0.799989285567562,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "ultrachat_190837",
+      "victim_strength": 0.8248362958031569,
+      "victim_salience": 0.742,
+      "victim_importance": 0.371,
+      "victim_rate": 0.019241,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "ultrachat_436013",
+      "victim_strength": 0.8446240481481103,
+      "victim_salience": 0.2775,
+      "victim_importance": 0.13875,
+      "victim_rate": 0.02597625,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "d8e33f5c_2",
+      "victim_strength": 0.906449022299341,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "c3f945f3_1",
+      "victim_strength": 0.9552532222649401,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "sharegpt_TqtOEpr_0",
+      "victim_strength": 0.9873554814666681,
+      "victim_salience": 0.2815,
+      "victim_importance": 0.14075,
+      "victim_rate": 0.02591825,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "sharegpt_YdITaOl_21",
+      "victim_strength": 0.9882679201544151,
+      "victim_salience": 0.6535,
+      "victim_importance": 0.32675,
+      "victim_rate": 0.02052425,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "sharegpt_hFTJbO5_3",
+      "victim_strength": 0.9892759637922097,
+      "victim_salience": 0.075,
+      "victim_importance": 0.0375,
+      "victim_rate": 0.0289125,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "ultrachat_153798",
+      "victim_strength": 0.9895163834540439,
+      "victim_salience": 0.5045,
+      "victim_importance": 0.25225,
+      "victim_rate": 0.02268475,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "ultrachat_524214",
+      "victim_strength": 0.9878582841220055,
+      "victim_salience": 0.2875,
+      "victim_importance": 0.14375,
+      "victim_rate": 0.025831249999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "answer_c18d480b_1",
+      "victim_strength": 0.9884529487771824,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "sharegpt_z2MpvCJ_0",
+      "victim_strength": 0.9885609436757974,
+      "victim_salience": 0.7295,
+      "victim_importance": 0.36475,
+      "victim_rate": 0.01942225,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "sharegpt_FYqt26U_0",
+      "victim_strength": 0.9869778965539002,
+      "victim_salience": 0.2955,
+      "victim_importance": 0.14775,
+      "victim_rate": 0.02571525,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "3d17c489_3",
+      "victim_strength": 0.9875383667509643,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "sharegpt_52aZHgc_0",
+      "victim_strength": 0.988855266112935,
+      "victim_salience": 0.049,
+      "victim_importance": 0.0245,
+      "victim_rate": 0.0292895,
+      "fifo_same": false
+    },
+    {
+      "question_id": "5e1b23de",
+      "victim_id": "ultrachat_42811",
+      "victim_strength": 0.9878547132608668,
+      "victim_salience": 0.4595,
+      "victim_importance": 0.22975,
+      "victim_rate": 0.02333725,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "ultrachat_203993",
+      "victim_strength": 0.8968028958608267,
+      "victim_salience": 0.333,
+      "victim_importance": 0.1665,
+      "victim_rate": 0.0251715,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "sharegpt_JeaDWry_0",
+      "victim_strength": 0.9003104226142923,
+      "victim_salience": 0.344,
+      "victim_importance": 0.172,
+      "victim_rate": 0.025012,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "b7e64b5c_1",
+      "victim_strength": 0.9118777796242449,
+      "victim_salience": 0.7955,
+      "victim_importance": 0.39775,
+      "victim_rate": 0.01846525,
+      "fifo_same": true
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "ultrachat_466772",
+      "victim_strength": 0.9319795066371939,
+      "victim_salience": 0.309,
+      "victim_importance": 0.1545,
+      "victim_rate": 0.0255195,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "4d1b9b0d_2",
+      "victim_strength": 0.9357378906380288,
+      "victim_salience": 0.9485,
+      "victim_importance": 0.47425,
+      "victim_rate": 0.016246749999999997,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "e50b3e90_7",
+      "victim_strength": 0.9262915129565865,
+      "victim_salience": 0.673,
+      "victim_importance": 0.3365,
+      "victim_rate": 0.0202415,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "3f21f20b",
+      "victim_strength": 0.9262641430548922,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "ultrachat_223231",
+      "victim_strength": 0.9079336011750688,
+      "victim_salience": 0.469,
+      "victim_importance": 0.2345,
+      "victim_rate": 0.0231995,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "d49b1a24_3",
+      "victim_strength": 0.9063305810710492,
+      "victim_salience": 0.38,
+      "victim_importance": 0.19,
+      "victim_rate": 0.02449,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "ultrachat_318491",
+      "victim_strength": 0.9082803167230987,
+      "victim_salience": 0.33,
+      "victim_importance": 0.165,
+      "victim_rate": 0.025214999999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "22ce6625_2",
+      "victim_strength": 0.9136586332499657,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "10bd5f16_2",
+      "victim_strength": 0.9117036583070693,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "3124bb28_1",
+      "victim_strength": 0.9110856188414704,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "61a46ff7_3",
+      "victim_strength": 0.9067515371815448,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "sharegpt_eeXYVP5_0",
+      "victim_strength": 0.8926415636303547,
+      "victim_salience": 0.3775,
+      "victim_importance": 0.18875,
+      "victim_rate": 0.02452625,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "ultrachat_483838",
+      "victim_strength": 0.8916864711630291,
+      "victim_salience": 0.33,
+      "victim_importance": 0.165,
+      "victim_rate": 0.025214999999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "cc380119_3",
+      "victim_strength": 0.9135012944788001,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "ultrachat_70598",
+      "victim_strength": 0.9091146500374091,
+      "victim_salience": 0.8475,
+      "victim_importance": 0.42375,
+      "victim_rate": 0.017711249999999998,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "ultrachat_155107",
+      "victim_strength": 0.9129618972647757,
+      "victim_salience": 0.5625,
+      "victim_importance": 0.28125,
+      "victim_rate": 0.02184375,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "ultrachat_559568",
+      "victim_strength": 0.9120902193294181,
+      "victim_salience": 0.5515,
+      "victim_importance": 0.27575,
+      "victim_rate": 0.022003250000000002,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "ultrachat_76941",
+      "victim_strength": 0.9047541680264336,
+      "victim_salience": 0.236,
+      "victim_importance": 0.118,
+      "victim_rate": 0.026578,
+      "fifo_same": false
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "1bc08e44",
+      "victim_strength": 0.9104287984802197,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "67a8ef5f",
+      "victim_strength": 0.9145146372343703,
+      "victim_salience": 1.0,
+      "victim_importance": 0.5,
+      "victim_rate": 0.0155,
+      "fifo_same": true
+    },
+    {
+      "question_id": "d24813b1",
+      "victim_id": "sharegpt_isu7xFc_0",
+      "victim_strength": 0.9156356467195099,
+      "victim_salience": 0.7795,
+      "victim_importance": 0.38975,
+      "victim_rate": 0.01869725,
+      "fifo_same": false
+    }
+  ],
+  "note": "Scores sampled before insertion, no recall events; importance depends only on word-count salience. FIFO comparison is within adaptive state, not full independent FIFO trajectory."
+}
