@@ -1,0 +1,19 @@
+{
+  "scope": "first 50 development questions; non-abstention session occurrences; cached model chunks only",
+  "missing_session_occurrences": {
+    "evidence": 5,
+    "background": 90
+  },
+  "groups": {
+    "evidence": {
+      "n": 90,
+      "mean": 14.155555555555555,
+      "median": 15.0
+    },
+    "background": {
+      "n": 1969,
+      "mean": 10.055358049771458,
+      "median": 10
+    }
+  }
+}

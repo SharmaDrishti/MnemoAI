@@ -1,0 +1,8 @@
+{
+  "model_initialization_seconds": 2.7358050830080174,
+  "add_seconds": 0.09573995901155286,
+  "search_with_query_embedding_seconds": 0.005687500000931323,
+  "result_count": 1,
+  "sqlite_bytes": 159744,
+  "conditions": "Apple Silicon CPU; cached model; one single-run fictional memory; no network; process already started"
+}

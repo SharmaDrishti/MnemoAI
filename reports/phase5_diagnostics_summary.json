@@ -1,0 +1,117 @@
+{
+  "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "scope": "first 50 development questions only; labels used post hoc; not held-out",
+  "new_memory_initial_strength": 1.0,
+  "groups": {
+    "evicted_evidence": {
+      "length_words": {
+        "n": 41,
+        "mean": 2175.170731707317,
+        "median": 2174
+      },
+      "chunks": {
+        "n": 41,
+        "mean": 13.682926829268293,
+        "median": 14
+      },
+      "age_days": {
+        "n": 41,
+        "mean": 16.66788617886179,
+        "median": 5.71875
+      },
+      "importance": {
+        "n": 41,
+        "mean": 0.4595487804878049,
+        "median": 0.5
+      },
+      "strength": {
+        "n": 41,
+        "mean": 0.8300147914718667,
+        "median": 0.9122239680053316
+      }
+    },
+    "evicted_other": {
+      "length_words": {
+        "n": 1197,
+        "mean": 1538.5747702589808,
+        "median": 1533
+      },
+      "chunks": {
+        "n": 1197,
+        "mean": 9.334168755221388,
+        "median": 9
+      },
+      "age_days": {
+        "n": 1197,
+        "mean": 11.794434581824932,
+        "median": 4.440972222222222
+      },
+      "importance": {
+        "n": 1197,
+        "mean": 0.3416608187134503,
+        "median": 0.38325
+      },
+      "strength": {
+        "n": 1197,
+        "mean": 0.8481963600969495,
+        "median": 0.91781824076206
+      }
+    },
+    "retained_evidence": {
+      "length_words": {
+        "n": 57,
+        "mean": 2351.122807017544,
+        "median": 2385
+      },
+      "chunks": {
+        "n": 57,
+        "mean": 14.210526315789474,
+        "median": 14
+      },
+      "age_days": {
+        "n": 57,
+        "mean": 5.3864278752436645,
+        "median": 1.2319444444444445
+      },
+      "importance": {
+        "n": 57,
+        "mean": 0.48887719298245613,
+        "median": 0.5
+      },
+      "strength": {
+        "n": 57,
+        "mean": 0.9319586825154114,
+        "median": 0.9810860183688682
+      }
+    },
+    "retained_other": {
+      "length_words": {
+        "n": 919,
+        "mean": 1809.3427638737758,
+        "median": 1950
+      },
+      "chunks": {
+        "n": 919,
+        "mean": 11.059847660500544,
+        "median": 12
+      },
+      "age_days": {
+        "n": 919,
+        "mean": 3.3189986095998067,
+        "median": 1.0590277777777777
+      },
+      "importance": {
+        "n": 919,
+        "mean": 0.3916697497279652,
+        "median": 0.4875
+      },
+      "strength": {
+        "n": 919,
+        "mean": 0.9483589796453852,
+        "median": 0.9805199605398108
+      }
+    }
+  },
+  "within_adaptive_fifo_same": 554,
+  "evictions": 1238
+}

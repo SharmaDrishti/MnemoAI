@@ -1,0 +1,58 @@
+{
+  "question_id": "c4ea545c",
+  "method": "Actual spans and metadata; placeholder vectors only for distinct embedding-key counts; 8-byte integer estimate. Physical storage and model vector bytes come from benchmark.",
+  "representations": {
+    "session": {
+      "unit_count": 46,
+      "unique_payload_count": 46,
+      "metadata_logical_estimate_bytes": 133162,
+      "legacy_target_bytes": 499064,
+      "legacy_payload_bytes": 499064,
+      "target_span_occurrence_bytes": 494450,
+      "context_span_occurrence_bytes": 0,
+      "context_exact_unique_bytes": 0,
+      "unique_target_only_bytes": 494426,
+      "unique_context_only_bytes": 0,
+      "unique_shared_text_bytes": 0
+    },
+    "turn": {
+      "unit_count": 490,
+      "unique_payload_count": 490,
+      "metadata_logical_estimate_bytes": 456478,
+      "legacy_target_bytes": 498620,
+      "legacy_payload_bytes": 653747,
+      "target_span_occurrence_bytes": 494450,
+      "context_span_occurrence_bytes": 131135,
+      "context_exact_unique_bytes": 122045,
+      "unique_target_only_bytes": 484765,
+      "unique_context_only_bytes": 112384,
+      "unique_shared_text_bytes": 9661
+    },
+    "pair": {
+      "unit_count": 246,
+      "unique_payload_count": 246,
+      "metadata_logical_estimate_bytes": 278914,
+      "legacy_target_bytes": 498864,
+      "legacy_payload_bytes": 569073,
+      "target_span_occurrence_bytes": 494450,
+      "context_span_occurrence_bytes": 59159,
+      "context_exact_unique_bytes": 58975,
+      "unique_target_only_bytes": 486344,
+      "unique_context_only_bytes": 50893,
+      "unique_shared_text_bytes": 8082
+    },
+    "passage": {
+      "unit_count": 6566,
+      "unique_payload_count": 6561,
+      "metadata_logical_estimate_bytes": 7626141,
+      "legacy_target_bytes": 554832,
+      "legacy_payload_bytes": 3719397,
+      "target_span_occurrence_bytes": 486176,
+      "context_span_occurrence_bytes": 2529960,
+      "context_exact_unique_bytes": 587605,
+      "unique_target_only_bytes": 1777,
+      "unique_context_only_bytes": 118647,
+      "unique_shared_text_bytes": 468958
+    }
+  }
+}

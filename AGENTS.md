@@ -4,39 +4,22 @@
 
 - Undergraduate Data Science and Artificial Intelligence student at Florida International University.
 - Has foundational Python knowledge and is learning advanced AI and machine learning.
-- Is building a strong technical portfolio for Summer 2027 AI engineering internships.
-- Wants to understand everything implemented, not simply generate code.
+- Is building a technical portfolio for Summer 2027 AI engineering internships and wants to understand what is implemented.
 
-## Project: MnemoAI — Biologically Inspired Adaptive Memory
+## MnemoAI — Resource-Efficient Reversible Long-Term Memory for AI Agents
 
-The research objective is to investigate whether adaptive selective forgetting improves AI memory accuracy and storage efficiency.
+MnemoAI is a configurable local memory engine emphasizing compact dormant storage, source-linked retrieval, memory reactivation, explainable events and reproducible benchmarking. MnemoCore is the Python engine, MnemoBench is the evaluation tooling, and MnemoStudio is a future visualization interface.
 
-The proposed architecture combines:
+Biologically inspired adaptive decay, associative reinforcement and adaptive admission remain experimental options. Do not claim these mechanisms outperform conventional approaches without supporting evidence. Preserve v1, v2 and historical research artifacts.
 
-1. Adaptive memory decay.
-2. Associative memory reinforcement.
-3. Contradiction-aware updating.
-4. Dynamic Memory Importance Scoring.
-5. Semantic memory retrieval using embeddings.
-
-**Research dataset:** LongMemEval-S.
-
-**Experimental baselines:**
-
-- Unlimited memory.
-- First-in, first-out deletion.
-- Conventional time-based decay.
-- The proposed adaptive memory architecture.
-
-**Evaluation metrics:** Retrieval accuracy, storage consumption, latency, and outdated information retrieval rate.
+LongMemEval-S is research data. The 98 held-out questions must not be used until the owner separately approves a final configuration and evaluation protocol. Never use future evaluation questions, reference answers or evidence labels as retention inputs.
 
 ## Development requirements
 
-- Explain concepts in beginner-friendly language.
-- Develop incrementally.
-- Use free and local technologies wherever possible.
-- Keep code modular and well documented.
-- Never fabricate experimental results.
-- Do not claim research novelty without supporting evidence.
+- Explain concepts in beginner-friendly language and develop incrementally.
+- Prefer free, local technologies; keep code modular, documented and compatible with CPU use.
+- Never fabricate results or claim unsupported novelty.
 - Explain important architectural decisions before implementing them.
-- Maintain `PROJECT_CONTEXT.md` to document progress and research decisions.
+- Keep datasets, credentials, model caches and generated per-question files out of Git.
+- Maintain `PROJECT_CONTEXT.md` with progress, research decisions and limitations.
+- The owner approved the MIT license, copyright 2026 Drishti Sharma. Do not change that license or publish externally without owner approval.

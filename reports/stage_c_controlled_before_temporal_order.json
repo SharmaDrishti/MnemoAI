@@ -1,0 +1,435 @@
+{
+  "kind": "controlled fictional predetermined access stream; not benchmark results",
+  "stream": [
+    [
+      0,
+      "add",
+      "health",
+      "My medical appointment is in June.",
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      1,
+      "add",
+      "interest",
+      "I enjoy astronomy and telescopes.",
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      2,
+      "add",
+      "ad1",
+      "Sale advertisement coupon one.",
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      3,
+      "add",
+      "ad2",
+      "Sale advertisement coupon two.",
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      4,
+      "ask",
+      "health",
+      "medical appointment",
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      10,
+      "add",
+      "related",
+      "I bought a telescope for astronomy.",
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      10,
+      "link",
+      "interest",
+      "related",
+      null
+    ],
+    [
+      20,
+      "add",
+      "interest2",
+      "I now prefer photography over astronomy.",
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      21,
+      "ask",
+      "interest2",
+      "prefer photography",
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    [
+      70,
+      "add",
+      "ad3",
+      "Sale advertisement coupon three.",
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      100,
+      "ask",
+      "health",
+      "medical appointment",
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      101,
+      "ask",
+      "related",
+      "bought telescope",
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  ],
+  "policies": {
+    "fifo": {
+      "retrievals": [
+        {
+          "day": 4,
+          "target": "health",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 21,
+          "target": "interest2",
+          "retrieved": true,
+          "fallback": false,
+          "recovered": false
+        },
+        {
+          "day": 100,
+          "target": "health",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 101,
+          "target": "related",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        }
+      ],
+      "correct": 4,
+      "requests": 4,
+      "regeneration_count_search_only": 3,
+      "regeneration_seconds_search_only": 1.6250123735517263e-06,
+      "temporal": {
+        "historical": [
+          "Miami"
+        ],
+        "current": [
+          "Boston"
+        ]
+      },
+      "sizes": {
+        "active_index_bytes": 80,
+        "total_sqlite_bytes": 167936,
+        "active_sessions": 1,
+        "dormant_sessions": 6,
+        "embedding_bytes": 16,
+        "event_count": 82
+      },
+      "events": {
+        "demotion": 9,
+        "recovery": 3,
+        "reinforcement": 0,
+        "associative_reinforcement": 0,
+        "probation": 0,
+        "permanent_deletion": 0
+      }
+    },
+    "lru": {
+      "retrievals": [
+        {
+          "day": 4,
+          "target": "health",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 21,
+          "target": "interest2",
+          "retrieved": true,
+          "fallback": false,
+          "recovered": false
+        },
+        {
+          "day": 100,
+          "target": "health",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 101,
+          "target": "related",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        }
+      ],
+      "correct": 4,
+      "requests": 4,
+      "regeneration_count_search_only": 3,
+      "regeneration_seconds_search_only": 9.990180842578411e-07,
+      "temporal": {
+        "historical": [
+          "Miami"
+        ],
+        "current": [
+          "Boston"
+        ]
+      },
+      "sizes": {
+        "active_index_bytes": 80,
+        "total_sqlite_bytes": 167936,
+        "active_sessions": 1,
+        "dormant_sessions": 6,
+        "embedding_bytes": 16,
+        "event_count": 82
+      },
+      "events": {
+        "demotion": 9,
+        "recovery": 3,
+        "reinforcement": 0,
+        "associative_reinforcement": 0,
+        "probation": 0,
+        "permanent_deletion": 0
+      }
+    },
+    "lfu": {
+      "retrievals": [
+        {
+          "day": 4,
+          "target": "health",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 21,
+          "target": "interest2",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 100,
+          "target": "health",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 101,
+          "target": "related",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        }
+      ],
+      "correct": 4,
+      "requests": 4,
+      "regeneration_count_search_only": 4,
+      "regeneration_seconds_search_only": 1.333013642579317e-06,
+      "temporal": {
+        "historical": [
+          "Miami"
+        ],
+        "current": [
+          "Boston"
+        ]
+      },
+      "sizes": {
+        "active_index_bytes": 80,
+        "total_sqlite_bytes": 167936,
+        "active_sessions": 1,
+        "dormant_sessions": 6,
+        "embedding_bytes": 16,
+        "event_count": 88
+      },
+      "events": {
+        "demotion": 10,
+        "recovery": 4,
+        "reinforcement": 0,
+        "associative_reinforcement": 0,
+        "probation": 0,
+        "permanent_deletion": 0
+      }
+    },
+    "probation": {
+      "retrievals": [
+        {
+          "day": 4,
+          "target": "health",
+          "retrieved": true,
+          "fallback": false,
+          "recovered": false
+        },
+        {
+          "day": 21,
+          "target": "interest2",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 100,
+          "target": "health",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 101,
+          "target": "related",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        }
+      ],
+      "correct": 4,
+      "requests": 4,
+      "regeneration_count_search_only": 3,
+      "regeneration_seconds_search_only": 9.580107871443033e-07,
+      "temporal": {
+        "historical": [
+          "Miami"
+        ],
+        "current": [
+          "Boston"
+        ]
+      },
+      "sizes": {
+        "active_index_bytes": 80,
+        "total_sqlite_bytes": 167936,
+        "active_sessions": 1,
+        "dormant_sessions": 6,
+        "embedding_bytes": 16,
+        "event_count": 88
+      },
+      "events": {
+        "demotion": 9,
+        "recovery": 3,
+        "reinforcement": 0,
+        "associative_reinforcement": 0,
+        "probation": 6,
+        "permanent_deletion": 0
+      }
+    },
+    "adaptive": {
+      "retrievals": [
+        {
+          "day": 4,
+          "target": "health",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 21,
+          "target": "interest2",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 100,
+          "target": "health",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        },
+        {
+          "day": 101,
+          "target": "related",
+          "retrieved": true,
+          "fallback": true,
+          "recovered": true
+        }
+      ],
+      "correct": 4,
+      "requests": 4,
+      "regeneration_count_search_only": 4,
+      "regeneration_seconds_search_only": 1.0840012691915035e-06,
+      "temporal": {
+        "historical": [
+          "Miami"
+        ],
+        "current": [
+          "Boston"
+        ]
+      },
+      "sizes": {
+        "active_index_bytes": 80,
+        "total_sqlite_bytes": 172032,
+        "active_sessions": 1,
+        "dormant_sessions": 6,
+        "embedding_bytes": 16,
+        "event_count": 98
+      },
+      "events": {
+        "demotion": 10,
+        "recovery": 4,
+        "reinforcement": 4,
+        "associative_reinforcement": 1,
+        "probation": 5,
+        "permanent_deletion": 0
+      }
+    }
+  }
+}

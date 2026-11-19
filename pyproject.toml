@@ -1,13 +1,16 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "mnemoai"
 version = "0.1.0"
-description = "A research prototype for adaptive AI memory"
+description = "Resource-efficient reversible long-term memory for AI agents"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
-dependencies = ["sentence-transformers>=3,<6"]
+dependencies = ["numpy>=1.24,<3", "sentence-transformers>=3,<6"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,98 +1,73 @@
 # MnemoAI
 
-MnemoAI is a research prototype investigating adaptive selective forgetting. This first increment stores text in memory and retrieves it using semantic embeddings; it does **not** yet implement forgetting, contradiction handling, persistence, a website, or research evaluation.
+**MnemoAI — Resource-Efficient Reversible Long-Term Memory for AI Agents** is an experimental local Python memory library. It keeps source-linked text in SQLite, can move memories out of the active search set without deleting their text, and can regenerate embeddings when dormant memories are recovered. Memory events make these decisions inspectable.
 
-## How this increment works
+MnemoAI is not a language model and does not generate answers. Biologically inspired decay, reinforcement and adaptive admission are experimental options; the project does not claim they outperform conventional memory management.
 
-1. A Sentence Transformer converts each text into an embedding: a list of numbers representing its meaning.
-2. `MemoryStore` retains the text and embedding in RAM. Closing the process clears the store.
-3. A query is embedded with the same model. Cosine similarity compares its direction with each stored vector; results are sorted from most to least similar. A similarity score is not a probability or a measure of factual correctness.
-4. The embedding interface is separate from storage, so deterministic test vectors can verify the store without pretending to be real semantic embeddings.
+## Install
 
-The default model is `sentence-transformers/all-MiniLM-L6-v2`, a lightweight pretrained model run on CPU. The first run normally downloads model files and therefore needs internet access; later runs can use the local cache. Model availability and installation depend on Python and package versions. Python 3.11 or 3.12 is a sensible starting point if the default Python encounters dependency compatibility issues.
+Python **3.10 or newer** is declared. The current local verification was performed on macOS Apple Silicon with Python 3.14.2; CI is configured for Python 3.11 and 3.12 but has not yet been run on GitHub. A working SQLite build with FTS5 is required.
 
-## Setup
-
-From the project directory, using a compatible Python installation:
-
-```sh
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e .
+python -m pip install .
 ```
 
-Try real semantic retrieval:
+The default free CPU model is `sentence-transformers/all-MiniLM-L6-v2`, pinned to revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`. Its first use can download model files; subsequent runs can use the local cache. No paid API, account or GPU is required. Use `local_files_only=True` to prevent model downloads once the model is cached.
+
+## Quick start: MnemoCore
 
 ```python
-from mnemoai.embeddings import SentenceTransformerEmbedder
-from mnemoai.memory import MemoryStore
+from mnemoai import MnemoCore
 
-store = MemoryStore(SentenceTransformerEmbedder())
-store.add("My favorite drink is green tea.")
-store.add("My bicycle is blue.")
-for result in store.search("What beverage do I enjoy?"):
-    print(result.memory.text, result.similarity)
+with MnemoCore(active_bytes=250_000, total_bytes=1_600_000) as memory:
+    identity = memory.add('I prefer mango tea.', {'source': 'conversation'})
+    response = memory.search('What drink do I like?')
+    for result in response.results:
+        print(result.text, result.metadata, result.source_spans)
+
+    # Confirm only after your application observes that the result was useful.
+    if any(result.id == identity for result in response.results):
+        memory.confirm_use(identity)
+    print(memory.inspect(identity))
+    print(memory.stats())
+    memory.save('memory.sqlite')
+
+with MnemoCore.load('memory.sqlite', local_files_only=True) as memory:
+    print(memory.search('mango tea').results)
 ```
 
-Run unit tests without installing model dependencies (from the project root):
+`save()` writes an atomic SQLite snapshot; changes after the last save are not automatically persisted. Use `memory.delete(id)` for explicit deletion, `memory.list_memories()` for inspection and `memory.events()` for recorded decisions. A search returns stored source windows, not a generated answer or calibrated confidence. A useful-result confirmation may reactivate a dormant memory; direct reinforcement is disabled by default and can be enabled with `reinforcement=True`.
 
-```sh
-PYTHONPATH=src python3 -m unittest discover -s tests -v
+Set `admission='fifo'`, `'lru'`, `'lfu'`, `'probation'` or `'adaptive'`. Adaptive admission, decay and association reinforcement are experimental and do not have a demonstrated retrieval advantage. `total_bytes` covers the whole SQLite image, including retained text, indexes, metadata and events. `active_bytes` limits a **logical count of active embedding and memory-ID bytes**; it is not a cap on all active text or RAM. Model weights, temporary tensors and snapshot-writing memory are outside the database budget. Dormant keyword recovery can miss paraphrases; regeneration costs CPU time. If an operation cannot fit, `BudgetError` is raised and the public API restores the prior in-memory state.
+
+For custom embeddings, pass an object with `embed(text)` and optionally `embed_chunks(text)`, plus a stable `encoder_id`. Supply the same encoder and identity to `MnemoCore.load`. See [architecture and API notes](docs/architecture.md) for examples and constraints.
+
+## Local agent integration
+
+```bash
+python examples/local_memory_agent.py --demo
 ```
 
-After installing dependencies, run the optional real-model smoke test (it may download the model):
+This working example uses the real local embedding model for memory retrieval and a small rule-based agent to select store or search actions. It is not an LLM. Add `--allow-download` on first use if the model is not cached. Without `--demo`, it runs interactively.
 
-```sh
-MNEMOAI_REAL_MODEL_TEST=1 python -m unittest discover -s tests -v
+## MnemoBench and evidence
+
+MnemoBench's paired-checkpoint helpers are available in `mnemoai.bench`. The research scripts and historical reports are kept separately; the dataset, split manifests, cache and per-question results are not included in the package. See [the release validation](docs/release_validation.md) and [historical research README](docs/README_research_history.md).
+
+In the fixed 13-history development comparison, compact dormant storage lowered mean stored embedding bytes from **425,811 to 238,732** (43.9% less), retained **15.77 versus 10.31** dormant sessions on average, and had **208 versus 279** permanent-deletion events. Evidence-session **retention increased from 79.2% to 91.7%**, while evidence-session **retrieval remained 79.2%** in both conditions among 12 eligible questions. Marked-turn partial retrieval was **74.0% versus 72.4%**; these measures describe source evidence and are not answer accuracy. Mean total SQLite size increased from **1.508 MB to 1.549 MB** as the compact condition retained more material. Mean search time rose from **11.2 ms to 105.2 ms**, excluding the approximately 12.0 ms shared query-embedding mean. These exploratory results come from a small, previously used development sample and are not a held-out result or a guarantee for other workloads. The 98 held-out questions remain untouched.
+
+## MnemoStudio
+
+MnemoStudio is a future visualization interface. The library exposes events, but no frontend is included.
+
+## Tests
+
+```bash
+python -m unittest discover -s tests -v
+# Optional real cached-model smoke test:
+MNEMOAI_REAL_MODEL_TEST=1 HF_HUB_OFFLINE=1 python -m unittest discover -s tests -v
 ```
 
-This smoke test checks one example, not benchmark accuracy. LongMemEval-S integration and experimental comparisons remain future work; no results have been measured.
-
-## Interactive terminal playground
-
-Activate the environment and start the playground from the project folder:
-
-```sh
-source .venv/bin/activate
-python -m mnemoai.playground
-```
-
-Type `add` to enter a memory, `search` to find related memories, `list` to view what you added, and `quit` to exit. The model may take a moment to load. Memories disappear when you exit; this prototype does not yet identify contradictions or update old memories. Search returns the closest stored texts, even if none is a good answer.
-
-## Phase 2: persistent storage and baseline policies
-
-The SQLite-backed `PersistentMemoryStore` and independent retention policies are described in [docs/phase2.md](docs/phase2.md). The original terminal playground still uses the earlier session-only store; it has not yet been connected to SQLite.
-
-Run the fictional policy demonstration with:
-
-```sh
-PYTHONPATH=src python experiments/baselines.py
-```
-
-It uses fixed illustrative vectors because it demonstrates eviction rather than semantic retrieval; its output is not a benchmark. Use a separate database per policy and supply the same embedding-space identifier and policy settings when reopening it.
-
-## Reproducing the chunked pilot
-
-The tested environment's package versions are captured in `requirements-lock.txt` for this Mac. From an activated environment, install them with `python -m pip install -r requirements-lock.txt`, then install this project with `python -m pip install --no-deps -e .`. The embedding model is pinned to revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`. First use of that revision may require an internet connection; subsequent cached use can run offline.
-
-With the dataset and split manifests prepared, run:
-
-```sh
-HF_HUB_OFFLINE=1 python scripts/chunked_benchmark.py
-```
-
-This runs the 10-question pilot and the first five development IDs only. It uses a 20-session capacity, three random seeds, a timestamp cutoff, and a cache keyed by model revision and preprocessing/chunking configuration. Results are written to `data/results/chunked_pilot_dev.json`. Each retained session may have many chunks, so a session capacity does not impose an equal byte budget. See [methodology audit](docs/methodology_audit.md) and [proposed Phase 3 design](docs/phase3_design.md).
-
-## Adaptive memory prototype
-
-`mnemoai.adaptive.AdaptiveMemoryStore` adds adaptive decay and an explicit recall event to the persistent engine. Use a fresh database and the same configuration when reopening it. For a remembered item returned by `store.add(...)`, call `store.reinforce(item.id)` only when an observable earlier recall event occurs. `store.search(...)` does not automatically reinforce: this keeps evaluation questions from affecting retention. The equations, default assumptions, and current limitations are explained in [Phase 3 design](docs/phase3_design.md).
-
-The separate `scripts/phase3_benchmark.py` reproduces the chunked baseline configuration plus adaptive retention and writes `data/results/phase3_pilot_dev.json`. It does not change or overwrite previous results. Its evaluation supplies no pre-test recall events and therefore does not measure reinforcement.
-
-## Phase 4 cognitive prototypes
-
-`AdaptiveConfig(..., ingestion_boost=0.1)` enables an optional boost to similar existing memories as new information arrives; its default is zero. It is separate from `store.reinforce(memory_id)`, which represents an explicit recall event. `store.events()` exposes recorded events for a future visualization.
-
-`mnemoai.temporal.TemporalFactStore` accepts explicitly structured facts with provenance and timezone-aware timestamps. A caller-confirmed update moves a conflicting current fact into history; an unconfirmed conflict stays under review. Use `lookup(subject, attribute, as_of=timestamp)` for an as-of structured query. This is not yet a natural-language question-answering or contradiction classifier. See [Phase 4 notes](docs/phase4.md) for examples, controlled scenarios, and limitations.
-
-Run the Phase 4 real-data development experiment at a chosen capacity with `HF_HUB_OFFLINE=1 python scripts/phase4_benchmark.py --capacity 20 --output data/results/phase4_c20.json`; use a new output path to preserve earlier results. `python experiments/cognitive_scenarios.py` runs the separate fictional controlled scenarios. Never use held-out questions for development choices.
+MnemoAI is available under the [MIT License](LICENSE), copyright 2026 Drishti Sharma. See also [third-party terms](docs/third_party_terms.md).

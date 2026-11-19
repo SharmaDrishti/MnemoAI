@@ -1,0 +1,255 @@
+{
+  "note": "Fictional vectors and assigned salience; controlled behavior, not benchmark results.",
+  "scenarios": {
+    "repeated_recall": {
+      "v1": {
+        "retained": [
+          "irrelevant",
+          "other"
+        ],
+        "target_retained": false,
+        "target_strength_before_competition": 0.7867610018301032
+      },
+      "v2": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": 0.7429465236707427
+      },
+      "v2_no_consolidation": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": 0.7250565583102828
+      },
+      "v2_no_association": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": 0.7429465236707427
+      },
+      "fifo": {
+        "retained": [
+          "irrelevant",
+          "other"
+        ],
+        "target_retained": false,
+        "target_strength_before_competition": 1.0
+      },
+      "salience": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": 1.0
+      }
+    },
+    "older_important": {
+      "v1": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "v2": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "v2_no_consolidation": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "v2_no_association": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "fifo": {
+        "retained": [
+          "irrelevant",
+          "other"
+        ],
+        "target_retained": false,
+        "target_strength_before_competition": null
+      },
+      "salience": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      }
+    },
+    "irrelevant_repetition": {
+      "v1": {
+        "retained": [
+          "irrelevant",
+          "irrelevant"
+        ],
+        "target_retained": false,
+        "target_strength_before_competition": null
+      },
+      "v2": {
+        "retained": [
+          "important",
+          "irrelevant"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "v2_no_consolidation": {
+        "retained": [
+          "important",
+          "irrelevant"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "v2_no_association": {
+        "retained": [
+          "important",
+          "irrelevant"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "fifo": {
+        "retained": [
+          "irrelevant",
+          "irrelevant"
+        ],
+        "target_retained": false,
+        "target_strength_before_competition": null
+      },
+      "salience": {
+        "retained": [
+          "important",
+          "irrelevant"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      }
+    },
+    "associative_reinforcement": {
+      "v1": {
+        "retained": [
+          "related",
+          "other"
+        ],
+        "target_retained": false,
+        "target_strength_before_competition": null
+      },
+      "v2": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "v2_no_consolidation": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "v2_no_association": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "fifo": {
+        "retained": [
+          "related",
+          "other"
+        ],
+        "target_retained": false,
+        "target_strength_before_competition": null
+      },
+      "salience": {
+        "retained": [
+          "important",
+          "other"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      }
+    },
+    "interference": {
+      "v1": {
+        "retained": [
+          "related",
+          "related"
+        ],
+        "target_retained": false,
+        "target_strength_before_competition": null
+      },
+      "v2": {
+        "retained": [
+          "important",
+          "related"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "v2_no_consolidation": {
+        "retained": [
+          "important",
+          "related"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "v2_no_association": {
+        "retained": [
+          "important",
+          "related"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      },
+      "fifo": {
+        "retained": [
+          "related",
+          "related"
+        ],
+        "target_retained": false,
+        "target_strength_before_competition": null
+      },
+      "salience": {
+        "retained": [
+          "important",
+          "related"
+        ],
+        "target_retained": true,
+        "target_strength_before_competition": null
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# LongMemEval-S development schema and label audit
+
+Inspection covers only the 392 existing development IDs. The 98 held-out records were not analyzed; the JSON file is decoded as a whole and filtering reads question IDs to select development records. Source file SHA-256 is `d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442`. Aggregate schema output: `reports/e0_schema_summary.json`; detailed development case IDs: ignored `data/results/e0_schema.json`.
+
+| Field | Type and interpretation |
+|---|---|
+| `question_id` | Unique question identifier; `_abs` marks an abstention/false-premise case. |
+| `question_type` | Question category, such as temporal reasoning or knowledge update. |
+| `question` | Natural-language question; evaluation-time only. |
+| `answer` | Reference answer; in development, 370 strings and 22 integers; evaluation-time only. |
+| `question_date` | Question timestamp string `YYYY/MM/DD (weekday) HH:MM`, no timezone. |
+| `answer_session_ids` | List of session IDs labeled as evidence locations; session-level evaluation label. |
+| `haystack_dates` | Session timestamps in the same format, aligned by index with session IDs and histories. |
+| `haystack_session_ids` | Session identifiers; 10 development questions repeat a session ID within a history, so an occurrence needs its own internal ID. |
+| `haystack_sessions` | List of session lists. Each turn is a dictionary with `role` and `content`; some have `has_answer` boolean. |
+
+Across 193,474 development turns, the optional `has_answer` field appears 8,757 times: 709 true and 8,048 false; the rest omit it. A true value marks an annotated evidence turn in the [official documentation](https://github.com/xiaowu0162/LongMemEval#-dataset-format). `answer_session_ids` denotes evidence sessions. The labels are question-specific evidence locations, not scores for universal importance, factual truth, or a guarantee that every useful paraphrase is annotated. A missing or false turn flag is not proof that its entire session is irrelevant.
+
+In 26 non-abstention development questions, at least one session listed in `answer_session_ids` has no turn marked true; all 366 non-abstention questions have at least one true-marked turn somewhere. Another 26 abstention cases show session/turn mismatch. Across development, 759 labeled evidence-session occurrences correspond to 678 sessions containing a true flag; no true-flagged session was outside the session label set in this audit. The labels are therefore not interchangeable. The authors describe human screening and editing of generated evidence sessions, but that does not prove exhaustive or error-free labeling of the cleaned file ([paper, data construction](https://arxiv.org/html/2410.10813)).
+
+There are 35 development questions with at least one evidence session dated after the question, of which 33 are non-abstention. Strictly excluding such sessions makes that evidence unavailable; this is a deliberate conservative protocol and differs from the authors' description of answering after all provided history. Timestamps lack timezone and are minute-granular; our code uses UTC as a computational convention, not a fact established by the data. In 172 development histories the supplied dates are not chronological, so a chronological simulation must sort them. There were no misaligned session/date/history list lengths.
+
+All 759 development evidence-session occurrences have an `answer_` ID prefix. Of non-evidence occurrences, 4,800 use `sharegpt_`, 4,682 use `ultrachat_`, and 8,427 use other prefixes. Prefixes alone do not prove the provenance of every other session. The [benchmark paper](https://arxiv.org/html/2410.10813) describes LLM-simulated, human-screened evidence sessions and background from simulated attributes plus ShareGPT and UltraChat. This mixture can create observable artifacts. The `answer_` identifier itself directly reveals the supplied session label: feeding it into a memory scorer would be leakage. MnemoAI's audited E0 policy receives conversation text, timestamp and source ID for bookkeeping, but does not use the source ID as a scoring or retrieval feature; gold IDs are accessed only by the evaluator and the explicitly labeled oracle/matching diagnostics.
+
+Existing session-level experiments use `answer_session_ids` and exclude abstentions, which matches the intended session-label level, but their strict time cutoff is not official full-history evaluation. Turn-level experiments use `has_answer: true`; they therefore do not automatically count evidence in the 26 non-abstention cases with an evidence session lacking a true turn label. Extractive-span experiments count source-turn overlap, which can overstate retained evidence when a span omits the relevant words. Literal answer substring coverage is not answer accuracy. A previous diagnostic replay also duplicated a stored occurrence through source-ID reconstruction; E0's corrected replay uses unique database IDs and enforces the 20-occurrence limit.

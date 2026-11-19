@@ -2,7 +2,12 @@
 __pycache__/
 *.py[cod]
 *.egg-info/
+build/
+dist/
 .pytest_cache/
+.mypy_cache/
+node_modules/
+*.whl
 
 # Research data and generated split manifests
 /data/raw/
@@ -13,8 +18,13 @@ __pycache__/
 .env
 .env.*
 !.env.example
+.netrc
+.pypirc
+credentials.json
+service-account*.json
 *.pem
 *.key
+*.p8
 *.p12
 *.pfx
 *.sqlite

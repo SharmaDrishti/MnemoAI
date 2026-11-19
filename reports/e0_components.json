@@ -1,0 +1,14 @@
+{
+  "scope": "development only; no held-out evidence or histories",
+  "questions": 392,
+  "evidence_components": 389,
+  "component_size_counts": {
+    "1": 386,
+    "2": 3
+  },
+  "largest_component": 2,
+  "session_ids_shared_across_components": 2588,
+  "exact_content_hashes_shared_across_components": 2923,
+  "session_ids_evidence_in_one_component_background_in_another": 0,
+  "limitation": "Components avoid only exact shared evidence IDs, not same facts or any overlap with held-out."
+}

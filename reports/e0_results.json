@@ -1,0 +1,676 @@
+{
+  "reproducibility": {
+    "python": "3.14.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "diagnostic_script_sha256": "4032df09ca475d5dbf736dba4ecdb8f9ba61bd44b096db19efe7f715e68a1851"
+  },
+  "paired_policy_comparisons": {
+    "length_minus_fifo_recall5": {
+      "components": 46,
+      "questions": 46,
+      "mean": 0.263768115942029,
+      "interval": [
+        0.13333333333333333,
+        0.39855072463768115
+      ],
+      "bootstrap_replicates": 2000,
+      "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+    },
+    "v1_minus_fifo_recall5": {
+      "components": 46,
+      "questions": 46,
+      "mean": 0.04565217391304348,
+      "interval": [
+        -0.0021739130434782618,
+        0.09782608695652174
+      ],
+      "bootstrap_replicates": 2000,
+      "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+    },
+    "v2_minus_fifo_recall5": {
+      "components": 46,
+      "questions": 46,
+      "mean": 0.22826086956521738,
+      "interval": [
+        0.11666666666666667,
+        0.3521739130434783
+      ],
+      "bootstrap_replicates": 2000,
+      "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+    }
+  },
+  "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "config": {
+    "development_count": 392,
+    "e0_questions": [
+      "5831f84d",
+      "edced276",
+      "gpt4_93159ced",
+      "gpt4_d6585ce8",
+      "gpt4_2655b836",
+      "ba358f49_abs",
+      "8979f9ec",
+      "gpt4_d6585ce9",
+      "982b5123_abs",
+      "6cb6f249",
+      "dccbc061",
+      "gpt4_4edbafa2",
+      "1da05512",
+      "a89d7624",
+      "8752c811",
+      "gpt4_18c2b244",
+      "0bc8ad93",
+      "85fa3a3f",
+      "37f165cf",
+      "gpt4_2312f94c",
+      "e56a43b9",
+      "gpt4_7f6b06db",
+      "1c549ce4",
+      "gpt4_45189cb4",
+      "gpt4_7a0daae1",
+      "0edc2aef",
+      "0ddfec37_abs",
+      "gpt4_98f46fc6",
+      "c19f7a0b",
+      "0db4c65d",
+      "gpt4_1d4ab0c9",
+      "10d9b85a",
+      "4adc0475",
+      "1d4da289",
+      "60036106",
+      "d6233ab6",
+      "80ec1f4f_abs",
+      "9a707b82",
+      "3d86fd0a",
+      "8a2466db",
+      "0ddfec37",
+      "gpt4_7fce9456",
+      "a346bb18",
+      "89941a94",
+      "720133ac",
+      "2318644b",
+      "a3332713",
+      "4dfccbf8",
+      "76d63226",
+      "d3ab962e"
+    ],
+    "session_budget": 20,
+    "seeds": [
+      17,
+      42,
+      77,
+      101,
+      2027
+    ],
+    "bootstrap_replicates": 2000,
+    "model_space": {
+      "aggregation": "max-cosine",
+      "chunking": "nonoverlap-token-254-decode-verified-v1",
+      "limit": 256,
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "preprocessing": "role-colon-space-content-newline-v1",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    },
+    "cutoff": "session date <= question date",
+    "length_match_uses_labels": "diagnostic only",
+    "oracle": "diagnostic retention only"
+  },
+  "component_analysis": {
+    "development_questions": 392,
+    "components": 389,
+    "largest_component": 2,
+    "component_size_counts": {
+      "1": 386,
+      "2": 3
+    },
+    "shared_background_session_ids_across_components": 2588,
+    "note": "No held-out evidence or histories inspected; shared background and semantic/fact overlap remain."
+  },
+  "length_analysis": {
+    "evidence": {
+      "n": 709,
+      "words": {
+        "mean": 2257.418899858956,
+        "median": 2317
+      },
+      "tokens": {
+        "mean": 3223.574047954866,
+        "median": 3306
+      },
+      "theoretical_chunks": {
+        "mean": 13.19605077574048,
+        "median": 14
+      }
+    },
+    "background": {
+      "n": 16707,
+      "words": {
+        "mean": 1632.995211587957,
+        "median": 1663
+      },
+      "tokens": {
+        "mean": 2279.5242114083917,
+        "median": 2214
+      },
+      "theoretical_chunks": {
+        "mean": 9.477045549769558,
+        "median": 9
+      }
+    },
+    "pooled_word_auc": 0.7181251273188278,
+    "paired_median_word_difference": {
+      "components": 363,
+      "questions": 366,
+      "mean": 523.5204918032787,
+      "interval": [
+        454.9546703296703,
+        593.0806010928961
+      ],
+      "bootstrap_replicates": 2000,
+      "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+    },
+    "matched_control": {
+      "questions": 366,
+      "mean_pair_absolute_word_gap": 47.60300546448087,
+      "length_recall": 0.5204462659380692,
+      "fifo_recall": 0.5418032786885246,
+      "random_recall": 0.49536429872495447,
+      "length_minus_random_ci": {
+        "components": 363,
+        "questions": 366,
+        "mean": 0.02508196721311475,
+        "interval": [
+          -0.009918256130790191,
+          0.061785714285714284
+        ],
+        "bootstrap_replicates": 2000,
+        "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+      },
+      "warning": "Gold labels used only to create diagnostic balanced matched pools; not a deployable policy."
+    }
+  },
+  "paired_length_minus_random": {
+    "components": 46,
+    "questions": 46,
+    "mean": 0.31579710144927536,
+    "interval": [
+      0.19681159420289854,
+      0.4371014492753623
+    ],
+    "bootstrap_replicates": 2000,
+    "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+  },
+  "paired_fifo_max_minus_mean": {
+    "components": 46,
+    "questions": 46,
+    "mean": 0.010869565217391304,
+    "interval": [
+      0.0,
+      0.03260869565217391
+    ],
+    "bootstrap_replicates": 2000,
+    "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+  },
+  "policies": {
+    "fifo": {
+      "max": {
+        "n": 46,
+        "retention": 0.4420289855072464,
+        "recall5": 0.42028985507246375,
+        "mrr5": 0.5496376811594202,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5,
+          "retained_not_top5": 0.021739130434782608,
+          "retrieved": 0.42028985507246375
+        },
+        "text_bytes": 206559.23913043478,
+        "embedding_json_bytes": 1703840.0652173914
+      },
+      "mean": {
+        "n": 46,
+        "retention": 0.4420289855072464,
+        "recall5": 0.40942028985507245,
+        "mrr5": 0.5344202898550725,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5,
+          "retained_not_top5": 0.03260869565217391,
+          "retrieved": 0.40942028985507245
+        },
+        "text_bytes": 206559.23913043478,
+        "embedding_json_bytes": 1703840.0652173914
+      },
+      "top3": {
+        "n": 46,
+        "retention": 0.4420289855072464,
+        "recall5": 0.42028985507246375,
+        "mrr5": 0.5434782608695652,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5,
+          "retained_not_top5": 0.021739130434782608,
+          "retrieved": 0.42028985507246375
+        },
+        "text_bytes": 206559.23913043478,
+        "embedding_json_bytes": 1703840.0652173914
+      }
+    },
+    "length": {
+      "max": {
+        "n": 46,
+        "retention": 0.7239130434782609,
+        "recall5": 0.6840579710144927,
+        "mrr5": 0.7192028985507246,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.21811594202898552,
+          "retained_not_top5": 0.03985507246376811,
+          "retrieved": 0.6840579710144927
+        },
+        "text_bytes": 295749.6956521739,
+        "embedding_json_bytes": 2461402.7608695654
+      },
+      "mean": {
+        "n": 46,
+        "retention": 0.7239130434782609,
+        "recall5": 0.6804347826086956,
+        "mrr5": 0.7246376811594203,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.21811594202898552,
+          "retained_not_top5": 0.043478260869565216,
+          "retrieved": 0.6804347826086956
+        },
+        "text_bytes": 295749.6956521739,
+        "embedding_json_bytes": 2461402.7608695654
+      },
+      "top3": {
+        "n": 46,
+        "retention": 0.7239130434782609,
+        "recall5": 0.691304347826087,
+        "mrr5": 0.7264492753623188,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.21811594202898552,
+          "retained_not_top5": 0.03260869565217391,
+          "retrieved": 0.691304347826087
+        },
+        "text_bytes": 295749.6956521739,
+        "embedding_json_bytes": 2461402.7608695654
+      }
+    },
+    "oracle": {
+      "max": {
+        "n": 46,
+        "retention": 0.9420289855072463,
+        "recall5": 0.8804347826086957,
+        "mrr5": 0.875,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.0,
+          "retained_not_top5": 0.06159420289855073,
+          "retrieved": 0.8804347826086957
+        },
+        "text_bytes": 211583.41304347827,
+        "embedding_json_bytes": 1749113.0869565217
+      },
+      "mean": {
+        "n": 46,
+        "retention": 0.9420289855072463,
+        "recall5": 0.8804347826086957,
+        "mrr5": 0.8278985507246377,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.0,
+          "retained_not_top5": 0.06159420289855073,
+          "retrieved": 0.8804347826086957
+        },
+        "text_bytes": 211583.41304347827,
+        "embedding_json_bytes": 1749113.0869565217
+      },
+      "top3": {
+        "n": 46,
+        "retention": 0.9420289855072463,
+        "recall5": 0.8876811594202898,
+        "mrr5": 0.8731884057971014,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.0,
+          "retained_not_top5": 0.05434782608695652,
+          "retrieved": 0.8876811594202898
+        },
+        "text_bytes": 211583.41304347827,
+        "embedding_json_bytes": 1749113.0869565217
+      }
+    },
+    "random_101": {
+      "max": {
+        "n": 46,
+        "retention": 0.408695652173913,
+        "recall5": 0.3869565217391304,
+        "mrr5": 0.5539855072463769,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5333333333333333,
+          "retained_not_top5": 0.021739130434782608,
+          "retrieved": 0.3869565217391304
+        },
+        "text_bytes": 208798.89130434784,
+        "embedding_json_bytes": 1715383.4130434783
+      },
+      "mean": {
+        "n": 46,
+        "retention": 0.408695652173913,
+        "recall5": 0.3978260869565217,
+        "mrr5": 0.5507246376811594,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5333333333333333,
+          "retained_not_top5": 0.010869565217391304,
+          "retrieved": 0.3978260869565217
+        },
+        "text_bytes": 208798.89130434784,
+        "embedding_json_bytes": 1715383.4130434783
+      },
+      "top3": {
+        "n": 46,
+        "retention": 0.408695652173913,
+        "recall5": 0.3869565217391304,
+        "mrr5": 0.5670289855072463,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5333333333333333,
+          "retained_not_top5": 0.021739130434782608,
+          "retrieved": 0.3869565217391304
+        },
+        "text_bytes": 208798.89130434784,
+        "embedding_json_bytes": 1715383.4130434783
+      }
+    },
+    "random_17": {
+      "max": {
+        "n": 46,
+        "retention": 0.38333333333333336,
+        "recall5": 0.3615942028985507,
+        "mrr5": 0.5126811594202898,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.558695652173913,
+          "retained_not_top5": 0.021739130434782608,
+          "retrieved": 0.3615942028985507
+        },
+        "text_bytes": 209154.47826086957,
+        "embedding_json_bytes": 1713786.9782608696
+      },
+      "mean": {
+        "n": 46,
+        "retention": 0.38333333333333336,
+        "recall5": 0.3507246376811594,
+        "mrr5": 0.47101449275362317,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.558695652173913,
+          "retained_not_top5": 0.03260869565217391,
+          "retrieved": 0.3507246376811594
+        },
+        "text_bytes": 209154.47826086957,
+        "embedding_json_bytes": 1713786.9782608696
+      },
+      "top3": {
+        "n": 46,
+        "retention": 0.38333333333333336,
+        "recall5": 0.3615942028985507,
+        "mrr5": 0.5126811594202898,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.558695652173913,
+          "retained_not_top5": 0.021739130434782608,
+          "retrieved": 0.3615942028985507
+        },
+        "text_bytes": 209154.47826086957,
+        "embedding_json_bytes": 1713786.9782608696
+      }
+    },
+    "random_2027": {
+      "max": {
+        "n": 46,
+        "retention": 0.37028985507246376,
+        "recall5": 0.35942028985507246,
+        "mrr5": 0.5688405797101449,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5717391304347826,
+          "retained_not_top5": 0.010869565217391304,
+          "retrieved": 0.35942028985507246
+        },
+        "text_bytes": 204526,
+        "embedding_json_bytes": 1677072.7608695652
+      },
+      "mean": {
+        "n": 46,
+        "retention": 0.37028985507246376,
+        "recall5": 0.34855072463768116,
+        "mrr5": 0.5652173913043478,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5717391304347826,
+          "retained_not_top5": 0.021739130434782608,
+          "retrieved": 0.34855072463768116
+        },
+        "text_bytes": 204526,
+        "embedding_json_bytes": 1677072.7608695652
+      },
+      "top3": {
+        "n": 46,
+        "retention": 0.37028985507246376,
+        "recall5": 0.35942028985507246,
+        "mrr5": 0.5833333333333334,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5717391304347826,
+          "retained_not_top5": 0.010869565217391304,
+          "retrieved": 0.35942028985507246
+        },
+        "text_bytes": 204526,
+        "embedding_json_bytes": 1677072.7608695652
+      }
+    },
+    "random_42": {
+      "max": {
+        "n": 46,
+        "retention": 0.44565217391304346,
+        "recall5": 0.44565217391304346,
+        "mrr5": 0.6394927536231884,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.4963768115942029,
+          "retained_not_top5": 0.0,
+          "retrieved": 0.44565217391304346
+        },
+        "text_bytes": 209256.02173913043,
+        "embedding_json_bytes": 1725319.2826086956
+      },
+      "mean": {
+        "n": 46,
+        "retention": 0.44565217391304346,
+        "recall5": 0.43478260869565216,
+        "mrr5": 0.5931159420289855,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.4963768115942029,
+          "retained_not_top5": 0.010869565217391304,
+          "retrieved": 0.43478260869565216
+        },
+        "text_bytes": 209256.02173913043,
+        "embedding_json_bytes": 1725319.2826086956
+      },
+      "top3": {
+        "n": 46,
+        "retention": 0.44565217391304346,
+        "recall5": 0.44565217391304346,
+        "mrr5": 0.6340579710144928,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.4963768115942029,
+          "retained_not_top5": 0.0,
+          "retrieved": 0.44565217391304346
+        },
+        "text_bytes": 209256.02173913043,
+        "embedding_json_bytes": 1725319.2826086956
+      }
+    },
+    "random_77": {
+      "max": {
+        "n": 46,
+        "retention": 0.4326086956521739,
+        "recall5": 0.4144927536231884,
+        "mrr5": 0.6376811594202898,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5094202898550725,
+          "retained_not_top5": 0.018115942028985508,
+          "retrieved": 0.4144927536231884
+        },
+        "text_bytes": 205181.1739130435,
+        "embedding_json_bytes": 1684241.5
+      },
+      "mean": {
+        "n": 46,
+        "retention": 0.4326086956521739,
+        "recall5": 0.4108695652173913,
+        "mrr5": 0.5833333333333334,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5094202898550725,
+          "retained_not_top5": 0.021739130434782608,
+          "retrieved": 0.4108695652173913
+        },
+        "text_bytes": 205181.1739130435,
+        "embedding_json_bytes": 1684241.5
+      },
+      "top3": {
+        "n": 46,
+        "retention": 0.4326086956521739,
+        "recall5": 0.4217391304347826,
+        "mrr5": 0.6268115942028986,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.5094202898550725,
+          "retained_not_top5": 0.010869565217391304,
+          "retrieved": 0.4217391304347826
+        },
+        "text_bytes": 205181.1739130435,
+        "embedding_json_bytes": 1684241.5
+      }
+    },
+    "v1": {
+      "max": {
+        "n": 46,
+        "retention": 0.5057971014492754,
+        "recall5": 0.46594202898550724,
+        "mrr5": 0.6268115942028986,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.43623188405797103,
+          "retained_not_top5": 0.03985507246376811,
+          "retrieved": 0.46594202898550724
+        },
+        "text_bytes": 223777.73913043478,
+        "embedding_json_bytes": 1846829.6304347827
+      },
+      "mean": {
+        "n": 46,
+        "retention": 0.5057971014492754,
+        "recall5": 0.45507246376811594,
+        "mrr5": 0.5960144927536232,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.43623188405797103,
+          "retained_not_top5": 0.05072463768115942,
+          "retrieved": 0.45507246376811594
+        },
+        "text_bytes": 223777.73913043478,
+        "embedding_json_bytes": 1846829.6304347827
+      },
+      "top3": {
+        "n": 46,
+        "retention": 0.5057971014492754,
+        "recall5": 0.48405797101449277,
+        "mrr5": 0.6286231884057971,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.43623188405797103,
+          "retained_not_top5": 0.021739130434782608,
+          "retrieved": 0.48405797101449277
+        },
+        "text_bytes": 223777.73913043478,
+        "embedding_json_bytes": 1846829.6304347827
+      }
+    },
+    "v2": {
+      "max": {
+        "n": 46,
+        "retention": 0.6811594202898551,
+        "recall5": 0.6485507246376812,
+        "mrr5": 0.7355072463768116,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.2608695652173913,
+          "retained_not_top5": 0.03260869565217391,
+          "retrieved": 0.6485507246376812
+        },
+        "text_bytes": 280582.0652173913,
+        "embedding_json_bytes": 2325413.282608696
+      },
+      "mean": {
+        "n": 46,
+        "retention": 0.6811594202898551,
+        "recall5": 0.6376811594202898,
+        "mrr5": 0.7083333333333334,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.2608695652173913,
+          "retained_not_top5": 0.043478260869565216,
+          "retrieved": 0.6376811594202898
+        },
+        "text_bytes": 280582.0652173913,
+        "embedding_json_bytes": 2325413.282608696
+      },
+      "top3": {
+        "n": 46,
+        "retention": 0.6811594202898551,
+        "recall5": 0.6594202898550725,
+        "mrr5": 0.7427536231884058,
+        "loss_components": {
+          "cutoff": 0.057971014492753624,
+          "evicted": 0.2608695652173913,
+          "retained_not_top5": 0.021739130434782608,
+          "retrieved": 0.6594202898550725
+        },
+        "text_bytes": 280582.0652173913,
+        "embedding_json_bytes": 2325413.282608696
+      }
+    }
+  },
+  "background_chunk_count_score_correlations": {
+    "max": {
+      "n_questions": 46,
+      "mean_within_question_spearman": 0.33435805442535615,
+      "median_within_question_spearman": 0.360198148093688
+    },
+    "mean": {
+      "n_questions": 46,
+      "mean_within_question_spearman": 0.08728676136543077,
+      "median_within_question_spearman": 0.09112031488024061
+    },
+    "top3": {
+      "n_questions": 46,
+      "mean_within_question_spearman": 0.3765488281064423,
+      "median_within_question_spearman": 0.39330377264607763
+    }
+  },
+  "correlation_warning": "Within-question associations among retained non-evidence sessions; relevance, source and content may confound them; not a causal measurement of maximum pooling."
+}

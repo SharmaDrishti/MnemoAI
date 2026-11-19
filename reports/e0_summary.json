@@ -1,0 +1,175 @@
+{
+  "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "config": {
+    "development_count": 392,
+    "e0_questions": [
+      "5831f84d",
+      "edced276",
+      "gpt4_93159ced",
+      "gpt4_d6585ce8",
+      "gpt4_2655b836",
+      "ba358f49_abs",
+      "8979f9ec",
+      "gpt4_d6585ce9",
+      "982b5123_abs",
+      "6cb6f249",
+      "dccbc061",
+      "gpt4_4edbafa2",
+      "1da05512",
+      "a89d7624",
+      "8752c811",
+      "gpt4_18c2b244",
+      "0bc8ad93",
+      "85fa3a3f",
+      "37f165cf",
+      "gpt4_2312f94c",
+      "e56a43b9",
+      "gpt4_7f6b06db",
+      "1c549ce4",
+      "gpt4_45189cb4",
+      "gpt4_7a0daae1",
+      "0edc2aef",
+      "0ddfec37_abs",
+      "gpt4_98f46fc6",
+      "c19f7a0b",
+      "0db4c65d",
+      "gpt4_1d4ab0c9",
+      "10d9b85a",
+      "4adc0475",
+      "1d4da289",
+      "60036106",
+      "d6233ab6",
+      "80ec1f4f_abs",
+      "9a707b82",
+      "3d86fd0a",
+      "8a2466db",
+      "0ddfec37",
+      "gpt4_7fce9456",
+      "a346bb18",
+      "89941a94",
+      "720133ac",
+      "2318644b",
+      "a3332713",
+      "4dfccbf8",
+      "76d63226",
+      "d3ab962e"
+    ],
+    "session_budget": 20,
+    "seeds": [
+      17,
+      42,
+      77,
+      101,
+      2027
+    ],
+    "bootstrap_replicates": 2000,
+    "model_space": {
+      "aggregation": "max-cosine",
+      "chunking": "nonoverlap-token-254-decode-verified-v1",
+      "limit": 256,
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "preprocessing": "role-colon-space-content-newline-v1",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    },
+    "cutoff": "session date <= question date",
+    "length_match_uses_labels": "diagnostic only",
+    "oracle": "diagnostic retention only"
+  },
+  "component_analysis": {
+    "development_questions": 392,
+    "components": 389,
+    "largest_component": 2,
+    "component_size_counts": {
+      "1": 386,
+      "2": 3
+    },
+    "shared_background_session_ids_across_components": 2588,
+    "note": "No held-out evidence or histories inspected; shared background and semantic/fact overlap remain."
+  },
+  "length_analysis": {
+    "evidence": {
+      "n": 709,
+      "words": {
+        "mean": 2257.418899858956,
+        "median": 2317
+      },
+      "tokens": {
+        "mean": 3223.574047954866,
+        "median": 3306
+      },
+      "theoretical_chunks": {
+        "mean": 13.19605077574048,
+        "median": 14
+      }
+    },
+    "background": {
+      "n": 16707,
+      "words": {
+        "mean": 1632.995211587957,
+        "median": 1663
+      },
+      "tokens": {
+        "mean": 2279.5242114083917,
+        "median": 2214
+      },
+      "theoretical_chunks": {
+        "mean": 9.477045549769558,
+        "median": 9
+      }
+    },
+    "pooled_word_auc": 0.7181251273188278,
+    "paired_median_word_difference": {
+      "components": 363,
+      "questions": 366,
+      "mean": 523.5204918032787,
+      "interval": [
+        454.9546703296703,
+        593.0806010928961
+      ],
+      "bootstrap_replicates": 2000,
+      "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+    },
+    "matched_control": {
+      "questions": 366,
+      "mean_pair_absolute_word_gap": 47.60300546448087,
+      "length_recall": 0.5204462659380692,
+      "fifo_recall": 0.5418032786885246,
+      "random_recall": 0.49536429872495447,
+      "length_minus_random_ci": {
+        "components": 363,
+        "questions": 366,
+        "mean": 0.02508196721311475,
+        "interval": [
+          -0.009918256130790191,
+          0.061785714285714284
+        ],
+        "bootstrap_replicates": 2000,
+        "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+      },
+      "warning": "Gold labels used only to create diagnostic balanced matched pools; not a deployable policy."
+    }
+  },
+  "paired_length_minus_random": {
+    "components": 46,
+    "questions": 46,
+    "mean": 0.31579710144927536,
+    "interval": [
+      0.19681159420289854,
+      0.4371014492753623
+    ],
+    "bootstrap_replicates": 2000,
+    "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+  },
+  "paired_fifo_max_minus_mean": {
+    "components": 46,
+    "questions": 46,
+    "mean": 0.010869565217391304,
+    "interval": [
+      0.0,
+      0.03260869565217391
+    ],
+    "bootstrap_replicates": 2000,
+    "note": "Component bootstrap assumes independence across evidence components; shared background violates that assumption."
+  },
+  "duration_seconds": 134.1643974579929
+}

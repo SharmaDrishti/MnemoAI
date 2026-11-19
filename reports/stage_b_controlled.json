@@ -1,0 +1,235 @@
+{
+  "kind": "controlled fictional scenarios, not benchmark results",
+  "permanent": {
+    "old_after_pressure": "deleted",
+    "old_returned": false,
+    "dormant_recovered": false,
+    "after_confirm": null,
+    "after_two_confirms": null,
+    "old_after_irrelevant_stream": "deleted",
+    "sizes": {
+      "active_index_bytes": 76,
+      "total_sqlite_bytes": 114688,
+      "active_sessions": 1,
+      "dormant_sessions": 0,
+      "embedding_bytes": 12,
+      "event_count": 16
+    },
+    "event_types": [
+      "memory_creation",
+      "accessibility_decay",
+      "memory_creation",
+      "permanent_deletion",
+      "accessibility_decay",
+      "memory_creation",
+      "permanent_deletion",
+      "accessibility_decay",
+      "memory_creation",
+      "permanent_deletion",
+      "accessibility_decay",
+      "memory_creation",
+      "permanent_deletion",
+      "accessibility_decay",
+      "memory_creation",
+      "permanent_deletion"
+    ]
+  },
+  "cache": {
+    "old_after_pressure": "dormant",
+    "old_returned": true,
+    "dormant_recovered": true,
+    "after_confirm": {
+      "status": "active",
+      "recalls": 0,
+      "storage_strength": 0.9440804079967569
+    },
+    "after_two_confirms": {
+      "status": "active",
+      "recalls": 0,
+      "storage_strength": 0.9440804079967569
+    },
+    "old_after_irrelevant_stream": "dormant",
+    "sizes": {
+      "active_index_bytes": 76,
+      "total_sqlite_bytes": 122880,
+      "active_sessions": 1,
+      "dormant_sessions": 5,
+      "embedding_bytes": 24,
+      "event_count": 35
+    },
+    "event_types": [
+      "memory_creation",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "recovery",
+      "demotion",
+      "dormancy",
+      "reactivation",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy"
+    ]
+  },
+  "reversible_without_reinforcement": {
+    "old_after_pressure": "dormant",
+    "old_returned": true,
+    "dormant_recovered": true,
+    "after_confirm": {
+      "status": "active",
+      "recalls": 0,
+      "storage_strength": 0.9440804079967569
+    },
+    "after_two_confirms": {
+      "status": "active",
+      "recalls": 0,
+      "storage_strength": 0.9440804079967569
+    },
+    "old_after_irrelevant_stream": "dormant",
+    "sizes": {
+      "active_index_bytes": 76,
+      "total_sqlite_bytes": 122880,
+      "active_sessions": 1,
+      "dormant_sessions": 5,
+      "embedding_bytes": 24,
+      "event_count": 35
+    },
+    "event_types": [
+      "memory_creation",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "recovery",
+      "demotion",
+      "dormancy",
+      "reactivation",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy"
+    ]
+  },
+  "reversible_with_reinforcement": {
+    "old_after_pressure": "dormant",
+    "old_returned": true,
+    "dormant_recovered": true,
+    "after_confirm": {
+      "status": "active",
+      "recalls": 1,
+      "storage_strength": 0.9496723671970811
+    },
+    "after_two_confirms": {
+      "status": "active",
+      "recalls": 2,
+      "storage_strength": 0.954705130477373
+    },
+    "old_after_irrelevant_stream": "dormant",
+    "sizes": {
+      "active_index_bytes": 76,
+      "total_sqlite_bytes": 122880,
+      "active_sessions": 1,
+      "dormant_sessions": 5,
+      "embedding_bytes": 24,
+      "event_count": 37
+    },
+    "event_types": [
+      "memory_creation",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "recovery",
+      "reinforcement",
+      "demotion",
+      "dormancy",
+      "reactivation",
+      "reinforcement",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "accessibility_decay",
+      "memory_creation",
+      "demotion",
+      "dormancy"
+    ]
+  },
+  "associative": {
+    "neighbor_strength_before": 0.55,
+    "neighbor_strength_after": 0.5860000000000001
+  },
+  "temporal": {
+    "historical": [
+      "Miami"
+    ],
+    "current": [
+      "Boston"
+    ],
+    "integration": "separate existing temporal store, no automatic fact extraction"
+  }
+}

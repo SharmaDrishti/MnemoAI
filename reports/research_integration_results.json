@@ -1,0 +1,330 @@
+{
+  "session_budget": {
+    "conditions": {
+      "fifo": {
+        "eligible": 14,
+        "retention_recall": 0.4142857142857143,
+        "retrieval_recall_at_5": 0.37857142857142856,
+        "literal_answer_coverage": 0.2857142857142857,
+        "embedding_bytes": 1739614.7333333334,
+        "ingestion_seconds": 0.23716416946845129,
+        "retrieval_seconds": 0.021988619334297254
+      },
+      "learned": {
+        "eligible": 14,
+        "retention_recall": 0.6,
+        "retrieval_recall_at_5": 0.6,
+        "literal_answer_coverage": 0.2857142857142857,
+        "embedding_bytes": 2265269.066666667,
+        "ingestion_seconds": 0.2656327778609314,
+        "retrieval_seconds": 0.025619552600740766
+      },
+      "length": {
+        "eligible": 14,
+        "retention_recall": 0.7142857142857143,
+        "retrieval_recall_at_5": 0.6428571428571429,
+        "literal_answer_coverage": 0.2857142857142857,
+        "embedding_bytes": 2534497.8666666667,
+        "ingestion_seconds": 0.22988225006847643,
+        "retrieval_seconds": 0.028002474998356775
+      },
+      "uniform": {
+        "eligible": 14,
+        "retention_recall": 0.4142857142857143,
+        "retrieval_recall_at_5": 0.37857142857142856,
+        "literal_answer_coverage": 0.2857142857142857,
+        "embedding_bytes": 1739614.7333333334,
+        "ingestion_seconds": 0.22745662220404483,
+        "retrieval_seconds": 0.020771141732499623
+      },
+      "v1": {
+        "eligible": 14,
+        "retention_recall": 0.4642857142857143,
+        "retrieval_recall_at_5": 0.39285714285714285,
+        "literal_answer_coverage": 0.14285714285714285,
+        "embedding_bytes": 1891968.5333333334,
+        "ingestion_seconds": 0.590167552663479,
+        "retrieval_seconds": 0.023112219331475597
+      },
+      "v2": {
+        "eligible": 14,
+        "retention_recall": 0.7142857142857143,
+        "retrieval_recall_at_5": 0.6428571428571429,
+        "literal_answer_coverage": 0.2857142857142857,
+        "embedding_bytes": 2414172.533333333,
+        "ingestion_seconds": 0.5090572973402838,
+        "retrieval_seconds": 0.02690888906751449
+      }
+    },
+    "training": {
+      "features": [
+        "preference",
+        "personal_fact",
+        "commitment",
+        "goal",
+        "event",
+        "temporal",
+        "length"
+      ],
+      "weights": [
+        0.1435623481008524,
+        0.05699138489245291,
+        0.02933995252328537,
+        0.139508413386361,
+        0.21709872520802231,
+        0.22622357840017135,
+        0.1872755974888546
+      ],
+      "seed": 2027,
+      "candidates": 2000,
+      "fit_question_ids": [
+        "5831f84d",
+        "edced276",
+        "gpt4_93159ced",
+        "gpt4_d6585ce8",
+        "gpt4_2655b836",
+        "ba358f49_abs",
+        "8979f9ec",
+        "gpt4_d6585ce9",
+        "982b5123_abs",
+        "6cb6f249",
+        "dccbc061",
+        "gpt4_4edbafa2",
+        "1da05512",
+        "a89d7624",
+        "8752c811",
+        "gpt4_18c2b244",
+        "0bc8ad93",
+        "85fa3a3f",
+        "37f165cf",
+        "gpt4_2312f94c",
+        "e56a43b9",
+        "gpt4_7f6b06db",
+        "1c549ce4",
+        "gpt4_45189cb4",
+        "gpt4_7a0daae1"
+      ],
+      "selection_question_ids": [
+        "0edc2aef",
+        "0ddfec37_abs",
+        "gpt4_98f46fc6",
+        "c19f7a0b",
+        "0db4c65d",
+        "gpt4_1d4ab0c9",
+        "10d9b85a",
+        "4adc0475",
+        "1d4da289",
+        "60036106"
+      ],
+      "comparison_question_ids": [
+        "d6233ab6",
+        "80ec1f4f_abs",
+        "9a707b82",
+        "3d86fd0a",
+        "8a2466db",
+        "0ddfec37",
+        "gpt4_7fce9456",
+        "a346bb18",
+        "89941a94",
+        "720133ac",
+        "2318644b",
+        "a3332713",
+        "4dfccbf8",
+        "76d63226",
+        "d3ab962e"
+      ],
+      "fit_eligible": 23,
+      "selection_eligible": 9,
+      "fit_evidence_retention": 0.6565217391304348,
+      "selection_evidence_retention": 0.6111111111111112,
+      "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+      "supervision": "Offline gold session evidence only; input features use history text and are query/label-free. Fit objective top-20 retained evidence; not answer accuracy."
+    },
+    "embedding_byte_budget": null
+  },
+  "embedding_byte_budget": {
+    "conditions": {
+      "fifo": {
+        "eligible": 14,
+        "retention_recall": 0.35,
+        "retrieval_recall_at_5": 0.3142857142857143,
+        "literal_answer_coverage": 0.2857142857142857,
+        "embedding_bytes": 1424258.3333333333,
+        "ingestion_seconds": 0.53119186120263,
+        "retrieval_seconds": 0.022053424930588032
+      },
+      "learned": {
+        "eligible": 14,
+        "retention_recall": 0.33571428571428574,
+        "retrieval_recall_at_5": 0.33571428571428574,
+        "literal_answer_coverage": 0.21428571428571427,
+        "embedding_bytes": 1446277.2,
+        "ingestion_seconds": 0.5857740609984224,
+        "retrieval_seconds": 0.02189734173589386
+      },
+      "length": {
+        "eligible": 14,
+        "retention_recall": 0.4142857142857143,
+        "retrieval_recall_at_5": 0.37857142857142856,
+        "literal_answer_coverage": 0.2857142857142857,
+        "embedding_bytes": 1452477,
+        "ingestion_seconds": 0.5225241028645542,
+        "retrieval_seconds": 0.02201519186492078
+      },
+      "uniform": {
+        "eligible": 14,
+        "retention_recall": 0.35,
+        "retrieval_recall_at_5": 0.3142857142857143,
+        "literal_answer_coverage": 0.2857142857142857,
+        "embedding_bytes": 1424258.3333333333,
+        "ingestion_seconds": 0.5261561251323049,
+        "retrieval_seconds": 0.022632258338853718
+      },
+      "v1": {
+        "eligible": 14,
+        "retention_recall": 0.4,
+        "retrieval_recall_at_5": 0.36428571428571427,
+        "literal_answer_coverage": 0.2857142857142857,
+        "embedding_bytes": 1436623.9333333333,
+        "ingestion_seconds": 0.9712015610013622,
+        "retrieval_seconds": 0.0219920582700676
+      },
+      "v2": {
+        "eligible": 14,
+        "retention_recall": 0.4142857142857143,
+        "retrieval_recall_at_5": 0.37857142857142856,
+        "literal_answer_coverage": 0.21428571428571427,
+        "embedding_bytes": 1453049.4,
+        "ingestion_seconds": 0.782158827605114,
+        "retrieval_seconds": 0.020797175002129128
+      }
+    },
+    "training": {
+      "features": [
+        "preference",
+        "personal_fact",
+        "commitment",
+        "goal",
+        "event",
+        "temporal",
+        "length"
+      ],
+      "weights": [
+        0.1435623481008524,
+        0.05699138489245291,
+        0.02933995252328537,
+        0.139508413386361,
+        0.21709872520802231,
+        0.22622357840017135,
+        0.1872755974888546
+      ],
+      "seed": 2027,
+      "candidates": 2000,
+      "fit_question_ids": [
+        "5831f84d",
+        "edced276",
+        "gpt4_93159ced",
+        "gpt4_d6585ce8",
+        "gpt4_2655b836",
+        "ba358f49_abs",
+        "8979f9ec",
+        "gpt4_d6585ce9",
+        "982b5123_abs",
+        "6cb6f249",
+        "dccbc061",
+        "gpt4_4edbafa2",
+        "1da05512",
+        "a89d7624",
+        "8752c811",
+        "gpt4_18c2b244",
+        "0bc8ad93",
+        "85fa3a3f",
+        "37f165cf",
+        "gpt4_2312f94c",
+        "e56a43b9",
+        "gpt4_7f6b06db",
+        "1c549ce4",
+        "gpt4_45189cb4",
+        "gpt4_7a0daae1"
+      ],
+      "selection_question_ids": [
+        "0edc2aef",
+        "0ddfec37_abs",
+        "gpt4_98f46fc6",
+        "c19f7a0b",
+        "0db4c65d",
+        "gpt4_1d4ab0c9",
+        "10d9b85a",
+        "4adc0475",
+        "1d4da289",
+        "60036106"
+      ],
+      "comparison_question_ids": [
+        "d6233ab6",
+        "80ec1f4f_abs",
+        "9a707b82",
+        "3d86fd0a",
+        "8a2466db",
+        "0ddfec37",
+        "gpt4_7fce9456",
+        "a346bb18",
+        "89941a94",
+        "720133ac",
+        "2318644b",
+        "a3332713",
+        "4dfccbf8",
+        "76d63226",
+        "d3ab962e"
+      ],
+      "fit_eligible": 23,
+      "selection_eligible": 9,
+      "fit_evidence_retention": 0.6565217391304348,
+      "selection_evidence_retention": 0.6111111111111112,
+      "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+      "supervision": "Offline gold session evidence only; input features use history text and are query/label-free. Fit objective top-20 retained evidence; not answer accuracy."
+    },
+    "embedding_byte_budget": 1500000
+  },
+  "turn_retrieval": {
+    "config": {
+      "split": "development[35:50]",
+      "context_budget_utf8_bytes": 8000,
+      "top_k": 5,
+      "ranking": [
+        "dense_max_chunk",
+        "bm25",
+        "rrf_k60"
+      ],
+      "cutoff": "session timestamp <= question timestamp",
+      "unit": "verbatim turn",
+      "note": "Full turn must fit; if it does not fit, skip it. This is a context byte budget, not a total index/disk budget."
+    },
+    "cached_prepare_seconds": 0.037056833010865375,
+    "methods": {
+      "dense": {
+        "eligible": 14,
+        "turn_evidence_recall_at_5": 0.44047619047619047,
+        "literal_answer_coverage": 0.35714285714285715,
+        "ranking_seconds": 0.05057445259881206,
+        "raw_index_text_bytes": 493360.3333333333,
+        "dense_vector_float_bytes": 2342502.4
+      },
+      "bm25": {
+        "eligible": 14,
+        "turn_evidence_recall_at_5": 0.6190476190476191,
+        "literal_answer_coverage": 0.35714285714285715,
+        "ranking_seconds": 0.012712713796645403,
+        "raw_index_text_bytes": 493360.3333333333,
+        "dense_vector_float_bytes": 2342502.4
+      },
+      "hybrid": {
+        "eligible": 14,
+        "turn_evidence_recall_at_5": 0.6190476190476191,
+        "literal_answer_coverage": 0.2857142857142857,
+        "ranking_seconds": 0.06344028026020775,
+        "raw_index_text_bytes": 493360.3333333333,
+        "dense_vector_float_bytes": 2342502.4
+      }
+    }
+  }
+}

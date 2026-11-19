@@ -1,0 +1,51 @@
+{
+  "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "scope": "development only",
+  "development_questions": 392,
+  "top_level_field_occurrences": {
+    "question_id": 392,
+    "question_type": 392,
+    "question": 392,
+    "question_date": 392,
+    "answer": 392,
+    "answer_session_ids": 392,
+    "haystack_dates": 392,
+    "haystack_session_ids": 392,
+    "haystack_sessions": 392
+  },
+  "turn_field_occurrences": {
+    "role": 193474,
+    "content": 193474,
+    "has_answer": 8757
+  },
+  "has_answer_values_when_present": {
+    "False": 8048,
+    "True": 709
+  },
+  "speaker_roles": {
+    "user": 95992,
+    "assistant": 97482
+  },
+  "reference_answer_types": {
+    "str": 370,
+    "int": 22
+  },
+  "counts": {
+    "unaligned": 0,
+    "nonchronological_histories": 172,
+    "nonabstention_without_true_turn_label": 0,
+    "questions_with_duplicate_session_id": 10,
+    "abstention": 26,
+    "session_with_answer_id": 759,
+    "question_future_evidence": 35,
+    "question_future_nonabstention": 33,
+    "flagged_sessions": 678
+  },
+  "source_prefix_counts": {
+    "background:sharegpt": 4800,
+    "background:other": 8427,
+    "background:ultrachat": 4682,
+    "evidence:answer": 759
+  },
+  "timestamp_format": "YYYY/MM/DD (weekday) HH:MM; no timezone in data"
+}

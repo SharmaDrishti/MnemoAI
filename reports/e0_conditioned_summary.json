@@ -1,0 +1,166 @@
+{
+  "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "method": "Macro-average question-level fractions; available denominator = gold_count - cutoff_gold. Zero-available questions are excluded only from the conditional view.",
+  "summary": {
+    "fifo": {
+      "eligible_questions_all_gold": 46,
+      "questions_with_available_gold": 44,
+      "excluded_zero_available": 2,
+      "all_gold": {
+        "cutoff": 0.057971014492753624,
+        "evicted": 0.5,
+        "retained_not_top5": 0.021739130434782608,
+        "retrieved": 0.42028985507246375
+      },
+      "available_only": {
+        "evicted": 0.5227272727272727,
+        "retained_not_top5": 0.022727272727272728,
+        "retrieved": 0.45454545454545453
+      }
+    },
+    "length": {
+      "eligible_questions_all_gold": 46,
+      "questions_with_available_gold": 44,
+      "excluded_zero_available": 2,
+      "all_gold": {
+        "cutoff": 0.057971014492753624,
+        "evicted": 0.21811594202898552,
+        "retained_not_top5": 0.03985507246376811,
+        "retrieved": 0.6840579710144927
+      },
+      "available_only": {
+        "evicted": 0.22803030303030303,
+        "retained_not_top5": 0.041666666666666664,
+        "retrieved": 0.7303030303030303
+      }
+    },
+    "oracle": {
+      "eligible_questions_all_gold": 46,
+      "questions_with_available_gold": 44,
+      "excluded_zero_available": 2,
+      "all_gold": {
+        "cutoff": 0.057971014492753624,
+        "evicted": 0.0,
+        "retained_not_top5": 0.06159420289855073,
+        "retrieved": 0.8804347826086957
+      },
+      "available_only": {
+        "evicted": 0.0,
+        "retained_not_top5": 0.06439393939393939,
+        "retrieved": 0.9356060606060606
+      }
+    },
+    "random_101": {
+      "eligible_questions_all_gold": 46,
+      "questions_with_available_gold": 44,
+      "excluded_zero_available": 2,
+      "all_gold": {
+        "cutoff": 0.057971014492753624,
+        "evicted": 0.5333333333333333,
+        "retained_not_top5": 0.021739130434782608,
+        "retrieved": 0.3869565217391304
+      },
+      "available_only": {
+        "evicted": 0.5575757575757576,
+        "retained_not_top5": 0.022727272727272728,
+        "retrieved": 0.4196969696969697
+      }
+    },
+    "random_17": {
+      "eligible_questions_all_gold": 46,
+      "questions_with_available_gold": 44,
+      "excluded_zero_available": 2,
+      "all_gold": {
+        "cutoff": 0.057971014492753624,
+        "evicted": 0.558695652173913,
+        "retained_not_top5": 0.021739130434782608,
+        "retrieved": 0.3615942028985507
+      },
+      "available_only": {
+        "evicted": 0.5840909090909091,
+        "retained_not_top5": 0.022727272727272728,
+        "retrieved": 0.3931818181818182
+      }
+    },
+    "random_2027": {
+      "eligible_questions_all_gold": 46,
+      "questions_with_available_gold": 44,
+      "excluded_zero_available": 2,
+      "all_gold": {
+        "cutoff": 0.057971014492753624,
+        "evicted": 0.5717391304347826,
+        "retained_not_top5": 0.010869565217391304,
+        "retrieved": 0.35942028985507246
+      },
+      "available_only": {
+        "evicted": 0.5977272727272728,
+        "retained_not_top5": 0.011363636363636364,
+        "retrieved": 0.39090909090909093
+      }
+    },
+    "random_42": {
+      "eligible_questions_all_gold": 46,
+      "questions_with_available_gold": 44,
+      "excluded_zero_available": 2,
+      "all_gold": {
+        "cutoff": 0.057971014492753624,
+        "evicted": 0.4963768115942029,
+        "retained_not_top5": 0.0,
+        "retrieved": 0.44565217391304346
+      },
+      "available_only": {
+        "evicted": 0.5189393939393939,
+        "retained_not_top5": 0.0,
+        "retrieved": 0.4810606060606061
+      }
+    },
+    "random_77": {
+      "eligible_questions_all_gold": 46,
+      "questions_with_available_gold": 44,
+      "excluded_zero_available": 2,
+      "all_gold": {
+        "cutoff": 0.057971014492753624,
+        "evicted": 0.5094202898550725,
+        "retained_not_top5": 0.018115942028985508,
+        "retrieved": 0.4144927536231884
+      },
+      "available_only": {
+        "evicted": 0.5325757575757576,
+        "retained_not_top5": 0.01893939393939394,
+        "retrieved": 0.4484848484848485
+      }
+    },
+    "v1": {
+      "eligible_questions_all_gold": 46,
+      "questions_with_available_gold": 44,
+      "excluded_zero_available": 2,
+      "all_gold": {
+        "cutoff": 0.057971014492753624,
+        "evicted": 0.43623188405797103,
+        "retained_not_top5": 0.03985507246376811,
+        "retrieved": 0.46594202898550724
+      },
+      "available_only": {
+        "evicted": 0.45606060606060606,
+        "retained_not_top5": 0.041666666666666664,
+        "retrieved": 0.5022727272727273
+      }
+    },
+    "v2": {
+      "eligible_questions_all_gold": 46,
+      "questions_with_available_gold": 44,
+      "excluded_zero_available": 2,
+      "all_gold": {
+        "cutoff": 0.057971014492753624,
+        "evicted": 0.2608695652173913,
+        "retained_not_top5": 0.03260869565217391,
+        "retrieved": 0.6485507246376812
+      },
+      "available_only": {
+        "evicted": 0.2727272727272727,
+        "retained_not_top5": 0.03409090909090909,
+        "retrieved": 0.6931818181818182
+      }
+    }
+  }
+}
