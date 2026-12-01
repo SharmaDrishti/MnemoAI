@@ -1,0 +1,274 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "accounts": 6,
+  "active_bytes": 12000,
+  "history_frames": 8,
+  "budgets": {
+    "196608": {
+      "stock": {
+        "categories": {
+          "older_paraphrase": {
+            "found": 0,
+            "first": 0,
+            "queries": 6
+          },
+          "implied_current": {
+            "found": 5,
+            "first": 2,
+            "queries": 6
+          },
+          "historical": {
+            "found": 0,
+            "first": 0,
+            "queries": 6
+          },
+          "older_unmarked": {
+            "found": 0,
+            "first": 0,
+            "queries": 6
+          },
+          "recent_unmarked": {
+            "found": 6,
+            "first": 6,
+            "queries": 6
+          }
+        },
+        "registry_bytes": 19996672,
+        "live_image_bytes": 1173504,
+        "stored_history_bytes": 18733056,
+        "retained_notes": 144,
+        "rejected_writes": 0,
+        "search_and_reopen_ms": {
+          "mean": 13.855148562773442,
+          "p50": 13.511333003407344,
+          "p95": 16.17224997607991
+        },
+        "journal_bytes": 0,
+        "exact_undo_redo": 6
+      },
+      "stock_compact": {
+        "categories": {
+          "older_paraphrase": {
+            "found": 0,
+            "first": 0,
+            "queries": 6
+          },
+          "implied_current": {
+            "found": 5,
+            "first": 2,
+            "queries": 6
+          },
+          "historical": {
+            "found": 0,
+            "first": 0,
+            "queries": 6
+          },
+          "older_unmarked": {
+            "found": 0,
+            "first": 0,
+            "queries": 6
+          },
+          "recent_unmarked": {
+            "found": 6,
+            "first": 6,
+            "queries": 6
+          }
+        },
+        "registry_bytes": 20033536,
+        "live_image_bytes": 1179648,
+        "stored_history_bytes": 18757632,
+        "retained_notes": 252,
+        "rejected_writes": 0,
+        "search_and_reopen_ms": {
+          "mean": 25.341076467884704,
+          "p50": 16.51085398043506,
+          "p95": 41.401666996534914
+        },
+        "journal_bytes": 0,
+        "exact_undo_redo": 6
+      },
+      "combined": {
+        "categories": {
+          "older_paraphrase": {
+            "found": 5,
+            "first": 5,
+            "queries": 6
+          },
+          "implied_current": {
+            "found": 3,
+            "first": 3,
+            "queries": 6
+          },
+          "historical": {
+            "found": 6,
+            "first": 6,
+            "queries": 6
+          },
+          "older_unmarked": {
+            "found": 0,
+            "first": 0,
+            "queries": 6
+          },
+          "recent_unmarked": {
+            "found": 6,
+            "first": 6,
+            "queries": 6
+          }
+        },
+        "registry_bytes": 8617984,
+        "live_image_bytes": 1118208,
+        "stored_history_bytes": 7428328,
+        "retained_notes": 174,
+        "rejected_writes": 0,
+        "search_and_reopen_ms": {
+          "mean": 21.631151395073783,
+          "p50": 17.582625529030338,
+          "p95": 56.63658300181851
+        },
+        "journal_bytes": 0,
+        "exact_undo_redo": 6,
+        "unmarked_change_vs_stock": {
+          "lost": 0,
+          "gained": 18
+        },
+        "unmarked_change_vs_stock_compact": {
+          "lost": 90,
+          "gained": 0
+        }
+      }
+    },
+    "327680": {
+      "stock": {
+        "categories": {
+          "older_paraphrase": {
+            "found": 0,
+            "first": 0,
+            "queries": 6
+          },
+          "implied_current": {
+            "found": 5,
+            "first": 2,
+            "queries": 6
+          },
+          "historical": {
+            "found": 0,
+            "first": 0,
+            "queries": 6
+          },
+          "older_unmarked": {
+            "found": 0,
+            "first": 0,
+            "queries": 6
+          },
+          "recent_unmarked": {
+            "found": 6,
+            "first": 6,
+            "queries": 6
+          }
+        },
+        "registry_bytes": 33353728,
+        "live_image_bytes": 1959936,
+        "stored_history_bytes": 31270912,
+        "retained_notes": 330,
+        "rejected_writes": 0,
+        "search_and_reopen_ms": {
+          "mean": 25.21426666644402,
+          "p50": 21.739062009146437,
+          "p95": 39.630207989830524
+        },
+        "journal_bytes": 0,
+        "exact_undo_redo": 6
+      },
+      "stock_compact": {
+        "categories": {
+          "older_paraphrase": {
+            "found": 3,
+            "first": 3,
+            "queries": 6
+          },
+          "implied_current": {
+            "found": 5,
+            "first": 2,
+            "queries": 6
+          },
+          "historical": {
+            "found": 1,
+            "first": 1,
+            "queries": 6
+          },
+          "older_unmarked": {
+            "found": 4,
+            "first": 4,
+            "queries": 6
+          },
+          "recent_unmarked": {
+            "found": 6,
+            "first": 6,
+            "queries": 6
+          }
+        },
+        "registry_bytes": 25010176,
+        "live_image_bytes": 1527808,
+        "stored_history_bytes": 23380992,
+        "retained_notes": 378,
+        "rejected_writes": 0,
+        "search_and_reopen_ms": {
+          "mean": 23.517516672533628,
+          "p50": 17.699458519928157,
+          "p95": 37.34716598410159
+        },
+        "journal_bytes": 0,
+        "exact_undo_redo": 6
+      },
+      "combined": {
+        "categories": {
+          "older_paraphrase": {
+            "found": 4,
+            "first": 4,
+            "queries": 6
+          },
+          "implied_current": {
+            "found": 3,
+            "first": 3,
+            "queries": 6
+          },
+          "historical": {
+            "found": 6,
+            "first": 6,
+            "queries": 6
+          },
+          "older_unmarked": {
+            "found": 6,
+            "first": 6,
+            "queries": 6
+          },
+          "recent_unmarked": {
+            "found": 6,
+            "first": 6,
+            "queries": 6
+          }
+        },
+        "registry_bytes": 5931008,
+        "live_image_bytes": 1741824,
+        "stored_history_bytes": 4125364,
+        "retained_notes": 378,
+        "rejected_writes": 0,
+        "search_and_reopen_ms": {
+          "mean": 21.878881930994492,
+          "p50": 21.550499979639426,
+          "p95": 25.06854198873043
+        },
+        "journal_bytes": 0,
+        "exact_undo_redo": 6,
+        "unmarked_change_vs_stock": {
+          "lost": 0,
+          "gained": 36
+        },
+        "unmarked_change_vs_stock_compact": {
+          "lost": 0,
+          "gained": 0
+        }
+      }
+    }
+  }
+}

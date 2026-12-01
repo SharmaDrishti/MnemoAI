@@ -7,13 +7,13 @@ from dataclasses import asdict, dataclass
 from datetime import datetime
 import json
 import math
-import struct
 import time
 from pathlib import Path
 import numpy as np
 
+from .operations import BudgetError
 from .stage_a_compact import CompactStore
-from .stage_a_correction import retrieve, tokens
+from .stage_a_correction import _prepare_windows, _rank_windows, _unit_scores, tokens
 
 
 @dataclass(frozen=True)
@@ -42,9 +42,9 @@ class ReversibleConfig:
 
 class ReversibleMemory:
     """Owns a compact in-memory SQLite store; all durable state is in its image."""
-    def __init__(self, config):
+    def __init__(self, config, *, page_size=None):
         self.config = config
-        self.store = CompactStore()
+        self.store = CompactStore(page_size=page_size)
         self.db = self.store.db
         self.db.executescript('''
         CREATE TABLE nodes (node_id TEXT PRIMARY KEY, memory_id TEXT NOT NULL REFERENCES units(memory_id) ON DELETE CASCADE,
@@ -67,7 +67,7 @@ class ReversibleMemory:
         self.last_result_ids = set()
         if config.total_bytes is not None and self.store.physical_bytes() > config.total_bytes:
             self.store.close()
-            raise ValueError('Total budget cannot fit the empty schema')
+            raise BudgetError('Total budget cannot fit the empty schema')
 
     def close(self):
         self.store.close()
@@ -226,7 +226,7 @@ class ReversibleMemory:
                 self.db.execute('VACUUM')
                 if self.store.physical_bytes() <= cap:
                     return
-                raise RuntimeError('Total budget cannot fit mandatory metadata and events')
+                raise BudgetError('Total budget cannot fit mandatory metadata and events')
             self._delete(row['node_id'], 'total_storage_pressure')
             self.db.execute('VACUUM')
 
@@ -249,20 +249,30 @@ class ReversibleMemory:
             item['spans'] = spans; result.append(item)
         return result
 
+    def _dormant_candidates(self, query_terms, reasons, vector):
+        if not reasons or not query_terms:
+            return []
+        expression = ' OR '.join('"' + term + '"' for term in sorted(query_terms))
+        candidates = self.db.execute('''SELECT u.memory_id FROM keyword_index
+          JOIN units u ON u.seq=keyword_index.rowid JOIN nodes n ON n.memory_id=u.memory_id AND n.is_session=1
+          WHERE keyword_index MATCH ? AND n.status='dormant' ORDER BY bm25(keyword_index),u.seq LIMIT ?''',
+          (expression, self.config.fallback_limit)).fetchall()
+        return [row['memory_id'] for row in candidates]
+
     def search(self, query, vector):
         """Search active first; use at most fallback_limit indexed dormant hits."""
         if self.now is None:
             raise ValueError('No clock time')
         search_start = time.perf_counter()
         active = self._rows(status='active')
-        active_results, _, _ = retrieve(active, query, vector)
-        q = np.asarray(vector, dtype=float)
-        best = -1.0
-        for row in active:
-            blob = row['embedding']; width = struct.unpack('<I', blob[:4])[0]
-            matrix = np.frombuffer(blob[4:], dtype='<f4').reshape(-1, width).astype(float)
-            scores = matrix @ q / np.maximum(np.linalg.norm(matrix, axis=1) * np.linalg.norm(q), 1e-12)
-            best = max(best, float(np.max(scores)))
+        q = np.asarray(vector)
+        scores = _unit_scores(active, q)
+        prepared_active = _prepare_windows(active)
+        active_ranking = _rank_windows(active, query, scores, prepared=prepared_active)
+        active_results = active_ranking[0]
+        # Preserve the fallback gate's original float64 precision for custom vectors.
+        threshold_scores = scores if q.dtype == np.float64 else _unit_scores(active, q.astype(float))
+        best = max([-1.0, *threshold_scores])
         query_terms = set(tokens(query))
         overlap = any(query_terms.intersection(tokens(item['text'])) for item in active_results)
         reasons = []
@@ -271,16 +281,16 @@ class ReversibleMemory:
         if active and not overlap: reasons.append('no_query_token_overlap')
         active_end = time.perf_counter()
         dormant_ids = []
-        if reasons and self.config.mode not in ('permanent', 'full') and query_terms:
-            expression = ' OR '.join('"' + term + '"' for term in sorted(query_terms))
-            candidates = self.db.execute('''SELECT u.memory_id FROM keyword_index
-              JOIN units u ON u.seq=keyword_index.rowid JOIN nodes n ON n.memory_id=u.memory_id AND n.is_session=1
-              WHERE keyword_index MATCH ? AND n.status='dormant' ORDER BY bm25(keyword_index),u.seq LIMIT ?''',
-              (expression, self.config.fallback_limit)).fetchall()
-            dormant_ids = [r['memory_id'] for r in candidates]
-        rows = active + self._rows(ids=dormant_ids)
+        if self.config.mode not in ('permanent', 'full'):
+            dormant_ids = self._dormant_candidates(query_terms, reasons, q)
+        dormant = self._rows(ids=dormant_ids)
         fallback_end = time.perf_counter()
-        results, output_bytes, windows = retrieve(rows, query, vector)
+        if dormant:
+            results, output_bytes, windows = _rank_windows(
+                active + dormant, query, scores + _unit_scores(dormant, q),
+                prepared=prepared_active + _prepare_windows(dormant))
+        else:
+            results, output_bytes, windows = active_ranking
         ranking_end = time.perf_counter()
         recovered = sorted({item['row']['memory_id'] for item in results}.intersection(dormant_ids))
         for memory_id in recovered:

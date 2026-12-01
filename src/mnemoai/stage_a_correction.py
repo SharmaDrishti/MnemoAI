@@ -19,36 +19,61 @@ def tokens(text):return re.findall(r'[a-z0-9]+',text.casefold())
 
 
 def bm25(query,docs):
-    counts=[Counter(tokens(text)) for text in docs];df=Counter()
+    return _bm25_counts(query, [Counter(tokens(text)) for text in docs])
+
+
+def _bm25_counts(query, counts):
+    df=Counter()
     for c in counts:df.update(c.keys())
     n=len(counts);avg=sum(sum(c.values()) for c in counts)/max(n,1);scores=[]
+    query_terms=set(tokens(query))
     for doc in counts:
         total=sum(doc.values());score=0.0
-        for term in set(tokens(query)):
+        for term in query_terms:
             frequency=doc[term]
             if frequency:score+=math.log(1+(n-df[term]+.5)/(df[term]+.5))*frequency*2.2/(frequency+1.2*(.25+.75*total/max(avg,1)))
         scores.append(score)
     return scores
 
 
-def retrieve(rows,query,query_vector,*,limit=5,output_budget=8000,window_bytes=1500):
-    """RRF of parent-unit cosine rank and local-window BM25 rank.
-
-    Only supplied retained rows are used. No source/archive callback exists.
-    """
-    q=np.asarray(query_vector);units=[];fragments=[]
+def _unit_scores(rows, query_vector):
+    """Compute each retained unit's best chunk cosine."""
+    if not rows:
+        return []
+    q = np.asarray(query_vector)
+    q_norm = np.linalg.norm(q)
+    scores = []
     for row in rows:
-        encoded=row['embedding']
-        if isinstance(encoded,(bytes,bytearray,memoryview)):
-            width=struct.unpack('<I',encoded[:4])[0]
-            matrix=np.frombuffer(encoded[4:],dtype='<f4').reshape(-1,width).astype(np.float64)
+        encoded = row['embedding']
+        if isinstance(encoded, (bytes, bytearray, memoryview)):
+            width = struct.unpack('<I', encoded[:4])[0]
+            matrix = np.frombuffer(encoded, dtype='<f4', offset=4).reshape(-1, width).astype(np.float64)
         else:
-            matrix=np.asarray(__import__('json').loads(encoded))
-        sims=matrix@q/np.maximum(np.linalg.norm(matrix,axis=1)*np.linalg.norm(q),1e-12)
-        units.append(float(np.max(sims)))
-        for start,end,text in windows(row['payload'],window_bytes):fragments.append({'row':row,'start':start,'end':end,'text':text})
+            matrix = np.asarray(__import__('json').loads(encoded))
+        similarity = matrix @ q / np.maximum(np.linalg.norm(matrix, axis=1) * q_norm, 1e-12)
+        scores.append(float(np.max(similarity)))
+    return scores
+
+
+def retrieve(rows, query, query_vector, *, limit=5, output_budget=8000, window_bytes=1500):
+    """Pack RRF-ranked windows from retained rows and their embeddings."""
+    return _rank_windows(rows, query, _unit_scores(rows, query_vector), limit=limit,
+                         output_budget=output_budget, window_bytes=window_bytes)
+
+
+def _prepare_windows(rows, window_bytes=1500):
+    return [
+        ({'row': row, 'start': start, 'end': end, 'text': text}, Counter(tokens(text)))
+        for row in rows for start, end, text in windows(row['payload'], window_bytes)
+    ]
+
+
+def _rank_windows(rows, query, units, *, limit=5, output_budget=8000, window_bytes=1500, prepared=None):
+    if prepared is None:
+        prepared = _prepare_windows(rows, window_bytes)
+    fragments = [fragment for fragment, _ in prepared]
     unit_order=sorted(range(len(rows)),key=lambda i:(-units[i],rows[i]['seq']));rank={rows[i]['memory_id']:r for r,i in enumerate(unit_order,1)}
-    sparse=bm25(query,[f['text'] for f in fragments]);order=sorted(range(len(fragments)),key=lambda i:(-sparse[i],fragments[i]['row']['seq'],fragments[i]['start']))
+    sparse=_bm25_counts(query,[counts for _,counts in prepared]);order=sorted(range(len(fragments)),key=lambda i:(-sparse[i],fragments[i]['row']['seq'],fragments[i]['start']))
     sparse_rank={idx:r for r,idx in enumerate(order,1)}
     final=sorted(range(len(fragments)),key=lambda i:(-(1/(60+rank[fragments[i]['row']['memory_id']])+1/(60+sparse_rank[i])),fragments[i]['row']['seq'],fragments[i]['start']))
     chosen=[];used=0

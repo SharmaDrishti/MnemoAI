@@ -1,0 +1,163 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "runs": {
+    "previous_cases": {
+      "196608": {
+        "previous": {
+          "older_paraphrase": {
+            "first": 5,
+            "retained_outside_top_five": 1
+          },
+          "implied_current": {
+            "first": 3,
+            "retained_outside_top_five": 3
+          },
+          "historical": {
+            "first": 6
+          },
+          "older_unmarked": {
+            "removed": 6
+          },
+          "recent_unmarked": {
+            "first": 6
+          }
+        },
+        "candidate": {
+          "older_paraphrase": {
+            "first": 5,
+            "retained_outside_top_five": 1
+          },
+          "implied_current": {
+            "first": 6
+          },
+          "historical": {
+            "first": 6
+          },
+          "older_unmarked": {
+            "removed": 6
+          },
+          "recent_unmarked": {
+            "first": 6
+          }
+        }
+      },
+      "327680": {
+        "previous": {
+          "older_paraphrase": {
+            "first": 4,
+            "retained_outside_top_five": 2
+          },
+          "implied_current": {
+            "first": 3,
+            "retained_outside_top_five": 3
+          },
+          "historical": {
+            "first": 6
+          },
+          "older_unmarked": {
+            "first": 6
+          },
+          "recent_unmarked": {
+            "first": 6
+          }
+        },
+        "candidate": {
+          "older_paraphrase": {
+            "first": 4,
+            "retained_outside_top_five": 2
+          },
+          "implied_current": {
+            "first": 6
+          },
+          "historical": {
+            "first": 6
+          },
+          "older_unmarked": {
+            "first": 6
+          },
+          "recent_unmarked": {
+            "first": 6
+          }
+        }
+      }
+    },
+    "fresh_cases": {
+      "196608": {
+        "previous": {
+          "older_paraphrase": {
+            "first": 6
+          },
+          "implied_current": {
+            "retained_outside_top_five": 1,
+            "first": 5
+          },
+          "historical": {
+            "first": 6
+          },
+          "older_unmarked": {
+            "removed": 6
+          },
+          "recent_unmarked": {
+            "first": 6
+          }
+        },
+        "candidate": {
+          "older_paraphrase": {
+            "first": 6
+          },
+          "implied_current": {
+            "in_top_five_below_first": 1,
+            "first": 5
+          },
+          "historical": {
+            "first": 6
+          },
+          "older_unmarked": {
+            "removed": 6
+          },
+          "recent_unmarked": {
+            "first": 6
+          }
+        }
+      },
+      "327680": {
+        "previous": {
+          "older_paraphrase": {
+            "first": 6
+          },
+          "implied_current": {
+            "retained_outside_top_five": 1,
+            "first": 5
+          },
+          "historical": {
+            "first": 6
+          },
+          "older_unmarked": {
+            "first": 6
+          },
+          "recent_unmarked": {
+            "first": 6
+          }
+        },
+        "candidate": {
+          "older_paraphrase": {
+            "first": 6
+          },
+          "implied_current": {
+            "in_top_five_below_first": 1,
+            "first": 5
+          },
+          "historical": {
+            "first": 6
+          },
+          "older_unmarked": {
+            "first": 6
+          },
+          "recent_unmarked": {
+            "first": 6
+          }
+        }
+      }
+    }
+  }
+}

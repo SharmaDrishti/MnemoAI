@@ -1,0 +1,472 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "active_bytes": 250000,
+  "live_budget_bytes": 1200000,
+  "histories": [
+    {
+      "development_index": 65,
+      "expected_sources": 2,
+      "same_missing_sources_in_every_policy": true,
+      "sources_kept_by_some_policies": [],
+      "modes": {
+        "fifo": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 1,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1172480,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        },
+        "classifier": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 1,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1168384,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        },
+        "classifier_with_reserve": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 1,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1168384,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        },
+        "classifier_with_exact_repeats": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 1,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1168384,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        }
+      }
+    },
+    {
+      "development_index": 66,
+      "expected_sources": 1,
+      "same_missing_sources_in_every_policy": true,
+      "sources_kept_by_some_policies": [],
+      "modes": {
+        "fifo": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 0,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1190912,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        },
+        "classifier": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 0,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1195008,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        },
+        "classifier_with_reserve": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 0,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1179648,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        },
+        "classifier_with_exact_repeats": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 0,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1179648,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        }
+      }
+    },
+    {
+      "development_index": 67,
+      "expected_sources": 1,
+      "same_missing_sources_in_every_policy": false,
+      "sources_kept_by_some_policies": [
+        {
+          "classifier_high_at_ingestion": true,
+          "retained_by": [
+            "fifo"
+          ],
+          "last_eviction": {
+            "classifier": {
+              "tier": "dormant",
+              "priority_notes_in_tier": 21,
+              "ordinary_notes_in_tier": 0
+            },
+            "classifier_with_reserve": {
+              "tier": "dormant",
+              "priority_notes_in_tier": 21,
+              "ordinary_notes_in_tier": 0
+            },
+            "classifier_with_exact_repeats": {
+              "tier": "dormant",
+              "priority_notes_in_tier": 21,
+              "ordinary_notes_in_tier": 0
+            }
+          }
+        }
+      ],
+      "modes": {
+        "fifo": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 0,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1188864,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        },
+        "classifier": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 1,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 0,
+            "returned_first": 0
+          },
+          "first_result_matches_evidence": false,
+          "first_result_matches_before_last_ranking_pass": false,
+          "live_bytes_after_search": 1186816,
+          "meaning_only_first_correct": false,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 2
+          },
+          "first_evidence_result_ranks": null
+        },
+        "classifier_with_reserve": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 1,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 0,
+            "returned_first": 0
+          },
+          "first_result_matches_evidence": false,
+          "first_result_matches_before_last_ranking_pass": false,
+          "live_bytes_after_search": 1191936,
+          "meaning_only_first_correct": false,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 2
+          },
+          "first_evidence_result_ranks": null
+        },
+        "classifier_with_exact_repeats": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 1,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 0,
+            "returned_first": 0
+          },
+          "first_result_matches_evidence": false,
+          "first_result_matches_before_last_ranking_pass": false,
+          "live_bytes_after_search": 1191936,
+          "meaning_only_first_correct": false,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 2
+          },
+          "first_evidence_result_ranks": null
+        }
+      }
+    },
+    {
+      "development_index": 68,
+      "expected_sources": 2,
+      "same_missing_sources_in_every_policy": false,
+      "sources_kept_by_some_policies": [
+        {
+          "classifier_high_at_ingestion": true,
+          "retained_by": [
+            "classifier",
+            "classifier_with_reserve",
+            "classifier_with_exact_repeats"
+          ],
+          "last_eviction": {
+            "fifo": {
+              "tier": "dormant",
+              "priority_notes_in_tier": 0,
+              "ordinary_notes_in_tier": 20
+            }
+          }
+        }
+      ],
+      "modes": {
+        "fifo": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 1,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 0,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1199104,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        },
+        "classifier": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 1,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1169408,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        },
+        "classifier_with_reserve": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 1,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1169408,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        },
+        "classifier_with_exact_repeats": {
+          "evidence_stages": {
+            "not_available_at_cutoff": 0,
+            "deleted_before_search": 0,
+            "retained_outside_shortlist": 0,
+            "shortlisted_but_not_returned": 0,
+            "returned_below_first": 1,
+            "returned_first": 1
+          },
+          "first_result_matches_evidence": true,
+          "first_result_matches_before_last_ranking_pass": true,
+          "live_bytes_after_search": 1169408,
+          "meaning_only_first_correct": true,
+          "first_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          },
+          "first_evidence_result_ranks": {
+            "meaning_rank": 1,
+            "word_match_rank": 1
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "fifo": {
+      "evidence_stages": {
+        "not_available_at_cutoff": 0,
+        "deleted_before_search": 1,
+        "retained_outside_shortlist": 0,
+        "shortlisted_but_not_returned": 0,
+        "returned_below_first": 1,
+        "returned_first": 4
+      },
+      "standard_first_hit_count": 4,
+      "meaning_only_first_hit_count_on_same_results": 4
+    },
+    "classifier": {
+      "evidence_stages": {
+        "not_available_at_cutoff": 0,
+        "deleted_before_search": 1,
+        "retained_outside_shortlist": 0,
+        "shortlisted_but_not_returned": 0,
+        "returned_below_first": 2,
+        "returned_first": 3
+      },
+      "standard_first_hit_count": 3,
+      "meaning_only_first_hit_count_on_same_results": 3
+    },
+    "classifier_with_reserve": {
+      "evidence_stages": {
+        "not_available_at_cutoff": 0,
+        "deleted_before_search": 1,
+        "retained_outside_shortlist": 0,
+        "shortlisted_but_not_returned": 0,
+        "returned_below_first": 2,
+        "returned_first": 3
+      },
+      "standard_first_hit_count": 3,
+      "meaning_only_first_hit_count_on_same_results": 3
+    },
+    "classifier_with_exact_repeats": {
+      "evidence_stages": {
+        "not_available_at_cutoff": 0,
+        "deleted_before_search": 1,
+        "retained_outside_shortlist": 0,
+        "shortlisted_but_not_returned": 0,
+        "returned_below_first": 2,
+        "returned_first": 3
+      },
+      "standard_first_hit_count": 3,
+      "meaning_only_first_hit_count_on_same_results": 3
+    }
+  }
+}

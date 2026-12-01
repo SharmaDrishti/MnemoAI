@@ -1,0 +1,48 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "reopens_per_mode": 15,
+  "workloads": {
+    "short_notes": {
+      "notes_added": 32,
+      "edits": 8,
+      "undo_frames": 8,
+      "modes": {
+        "full": {
+          "registry_bytes": 3641344,
+          "live_bytes": 207872,
+          "stored_history_bytes": 3402752,
+          "reopen_median_ms": 8.250374987255782,
+          "undo_and_redo_exact": true
+        },
+        "compact": {
+          "registry_bytes": 692224,
+          "live_bytes": 207872,
+          "stored_history_bytes": 463628,
+          "reopen_median_ms": 7.9819170059636235,
+          "undo_and_redo_exact": true
+        }
+      }
+    },
+    "larger_notebook": {
+      "notes_added": 240,
+      "edits": 24,
+      "undo_frames": 12,
+      "modes": {
+        "full": {
+          "registry_bytes": 31268864,
+          "live_bytes": 1222656,
+          "stored_history_bytes": 29957120,
+          "reopen_median_ms": 50.48179201548919,
+          "undo_and_redo_exact": true
+        },
+        "compact": {
+          "registry_bytes": 3792896,
+          "live_bytes": 1216512,
+          "stored_history_bytes": 2545956,
+          "reopen_median_ms": 44.49508304242045,
+          "undo_and_redo_exact": true
+        }
+      }
+    }
+  }
+}

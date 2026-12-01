@@ -1,0 +1,356 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "frozen_sha256": {
+    "benchmarks/combined_memory.py": "cbfdd32488c757a4dbf25360c14ff58ee57dc038439eb316980988b5b7699e5a",
+    "benchmarks/current_memory_recall.py": "a84d8595cb6f21da5638f1d54db4a3cac14332c8ffe548b7e38f88b019fc4690",
+    "benchmarks/undo_page_delta.py": "11a50d5174b825d9be276394f75564cad8b00973fe64b6d6308a3256d536d3b6",
+    "scripts/dormant_recall.py": "3607ef965982bf8dd3a309f604c4aced0844b6ac52bedc850b9ff483885bd7bf",
+    "scripts/linked_memory_recall.py": "87e30ea2491aaf5a089dc65941910ce92091e1ab909c2e9ba65dcef505f4124c",
+    "src/mnemoai/configuration.py": "22d797f47a0ba6b581885e9c7e0c085efaa9fc307ee45be2d82d8aee041ec5af",
+    "src/mnemoai/session_codec.py": "fb2aba010089fef1c2055b7a3c42e845cb58f26707088e82a7e116533d2dc1bc",
+    "src/mnemoai/reversible.py": "cddcb743b0294080067e113efe6cf2a3a664df9a5e2e750dc0f00d89ce865c2a"
+  },
+  "accounts": 12,
+  "active_bytes": 12000,
+  "history_frames": 8,
+  "budgets": {
+    "196608": {
+      "modes": {
+        "stock": {
+          "categories": {
+            "chain_current": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            },
+            "chain_middle_date": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            },
+            "chain_original": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            },
+            "recent_ordinary": {
+              "questions": 12,
+              "retained": 12,
+              "found": 12,
+              "first": 12
+            },
+            "lookalike_current": {
+              "questions": 8,
+              "retained": 8,
+              "found": 8,
+              "first": 5
+            },
+            "lookalike_historical": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            },
+            "old_ordinary_revisited": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            }
+          },
+          "registry_bytes": 39964672,
+          "journal_bytes": 0,
+          "exact_undo_redo": 12,
+          "rejected_writes": 0
+        },
+        "stock_compact": {
+          "categories": {
+            "chain_current": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            },
+            "chain_middle_date": {
+              "questions": 4,
+              "retained": 4,
+              "found": 0,
+              "first": 0
+            },
+            "chain_original": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            },
+            "recent_ordinary": {
+              "questions": 12,
+              "retained": 12,
+              "found": 12,
+              "first": 12
+            },
+            "lookalike_current": {
+              "questions": 8,
+              "retained": 8,
+              "found": 8,
+              "first": 5
+            },
+            "lookalike_historical": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            },
+            "old_ordinary_revisited": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            }
+          },
+          "registry_bytes": 40153088,
+          "journal_bytes": 0,
+          "exact_undo_redo": 12,
+          "rejected_writes": 0
+        },
+        "combined": {
+          "categories": {
+            "chain_current": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            },
+            "chain_middle_date": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 0
+            },
+            "chain_original": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            },
+            "recent_ordinary": {
+              "questions": 12,
+              "retained": 12,
+              "found": 12,
+              "first": 12
+            },
+            "lookalike_current": {
+              "questions": 8,
+              "retained": 8,
+              "found": 8,
+              "first": 7
+            },
+            "lookalike_historical": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            },
+            "old_ordinary_revisited": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            }
+          },
+          "registry_bytes": 17211392,
+          "journal_bytes": 0,
+          "exact_undo_redo": 12,
+          "rejected_writes": 0
+        }
+      },
+      "unmarked_notes_vs_controls": {
+        "stock": {
+          "lost": 0,
+          "gained": 41
+        },
+        "stock_compact": {
+          "lost": 168,
+          "gained": 0
+        }
+      },
+      "checks": {
+        "whole_file_smaller_than_both_controls": true,
+        "all_recovery_checks_passed": true,
+        "all_requested_intermediate_versions_rank_first": false
+      }
+    },
+    "327680": {
+      "modes": {
+        "stock": {
+          "categories": {
+            "chain_current": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            },
+            "chain_middle_date": {
+              "questions": 4,
+              "retained": 4,
+              "found": 0,
+              "first": 0
+            },
+            "chain_original": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            },
+            "recent_ordinary": {
+              "questions": 12,
+              "retained": 12,
+              "found": 12,
+              "first": 12
+            },
+            "lookalike_current": {
+              "questions": 8,
+              "retained": 8,
+              "found": 8,
+              "first": 5
+            },
+            "lookalike_historical": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            },
+            "old_ordinary_revisited": {
+              "questions": 4,
+              "retained": 0,
+              "found": 0,
+              "first": 0
+            }
+          },
+          "registry_bytes": 66478080,
+          "journal_bytes": 0,
+          "exact_undo_redo": 12,
+          "rejected_writes": 0
+        },
+        "stock_compact": {
+          "categories": {
+            "chain_current": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            },
+            "chain_middle_date": {
+              "questions": 4,
+              "retained": 4,
+              "found": 0,
+              "first": 0
+            },
+            "chain_original": {
+              "questions": 4,
+              "retained": 4,
+              "found": 0,
+              "first": 0
+            },
+            "recent_ordinary": {
+              "questions": 12,
+              "retained": 12,
+              "found": 12,
+              "first": 12
+            },
+            "lookalike_current": {
+              "questions": 8,
+              "retained": 8,
+              "found": 8,
+              "first": 5
+            },
+            "lookalike_historical": {
+              "questions": 4,
+              "retained": 4,
+              "found": 0,
+              "first": 0
+            },
+            "old_ordinary_revisited": {
+              "questions": 4,
+              "retained": 4,
+              "found": 1,
+              "first": 1
+            }
+          },
+          "registry_bytes": 51408896,
+          "journal_bytes": 0,
+          "exact_undo_redo": 12,
+          "rejected_writes": 0
+        },
+        "combined": {
+          "categories": {
+            "chain_current": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            },
+            "chain_middle_date": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 0
+            },
+            "chain_original": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            },
+            "recent_ordinary": {
+              "questions": 12,
+              "retained": 12,
+              "found": 12,
+              "first": 12
+            },
+            "lookalike_current": {
+              "questions": 8,
+              "retained": 8,
+              "found": 8,
+              "first": 7
+            },
+            "lookalike_historical": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            },
+            "old_ordinary_revisited": {
+              "questions": 4,
+              "retained": 4,
+              "found": 4,
+              "first": 4
+            }
+          },
+          "registry_bytes": 12165120,
+          "journal_bytes": 0,
+          "exact_undo_redo": 12,
+          "rejected_writes": 0
+        }
+      },
+      "unmarked_notes_vs_controls": {
+        "stock": {
+          "lost": 0,
+          "gained": 118
+        },
+        "stock_compact": {
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "checks": {
+        "whole_file_smaller_than_both_controls": true,
+        "all_recovery_checks_passed": true,
+        "all_requested_intermediate_versions_rank_first": false
+      }
+    }
+  }
+}

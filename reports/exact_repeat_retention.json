@@ -1,0 +1,465 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "frozen_sha256": {
+    "benchmarks/automatic_retention.py": "de22b2aede86461d8ce5e3b5625b9241e08234b57343b6787f01a8d01a99497a",
+    "benchmarks/diverse_retention.py": "104fca200315d0ad1aa169d723ea31b56c52469be63c80f4ac7413479ea0f04d",
+    "benchmarks/retention_independent_smoke.py": "047b33e73a260462da502aa068fcc938d142d03a8ee8bb558ef019ad016b2734",
+    "scripts/dormant_recall.py": "3607ef965982bf8dd3a309f604c4aced0844b6ac52bedc850b9ff483885bd7bf"
+  },
+  "runtime_seconds": 10.272090915997978,
+  "development_indices": [
+    65,
+    66,
+    67,
+    68
+  ],
+  "external_limit_bytes": 1200000,
+  "external": {
+    "fifo": {
+      "histories": 4,
+      "with_expected_sources": 4,
+      "evidence_sources": 6,
+      "retained_evidence": 5,
+      "returned_evidence": 5,
+      "first_source_is_evidence": 4,
+      "max_live_sqlite_bytes": 1199104,
+      "mean_search_ms": 6.035500278812833,
+      "priority_exclusions": 0
+    },
+    "classifier": {
+      "histories": 4,
+      "with_expected_sources": 4,
+      "evidence_sources": 6,
+      "retained_evidence": 5,
+      "returned_evidence": 5,
+      "first_source_is_evidence": 3,
+      "max_live_sqlite_bytes": 1195008,
+      "mean_search_ms": 6.6158539993921295,
+      "priority_exclusions": 0
+    },
+    "classifier_with_reserve": {
+      "histories": 4,
+      "with_expected_sources": 4,
+      "evidence_sources": 6,
+      "retained_evidence": 5,
+      "returned_evidence": 5,
+      "first_source_is_evidence": 3,
+      "max_live_sqlite_bytes": 1191936,
+      "mean_search_ms": 6.598697742447257,
+      "priority_exclusions": 0
+    },
+    "classifier_with_exact_repeats": {
+      "histories": 4,
+      "with_expected_sources": 4,
+      "evidence_sources": 6,
+      "retained_evidence": 5,
+      "returned_evidence": 5,
+      "first_source_is_evidence": 3,
+      "max_live_sqlite_bytes": 1191936,
+      "mean_search_ms": 6.705323001369834,
+      "priority_exclusions": 0
+    }
+  },
+  "distinct_similar_notes": {
+    "important_distinct_facts": 3,
+    "minimum_pair_similarity": 0.8633259252126976,
+    "modes": {
+      "fifo": {
+        "retained": 0,
+        "found": 0,
+        "first": 0,
+        "classified_high": 0
+      },
+      "classifier": {
+        "retained": 3,
+        "found": 3,
+        "first": 3,
+        "classified_high": 3
+      },
+      "classifier_with_reserve": {
+        "retained": 3,
+        "found": 3,
+        "first": 3,
+        "classified_high": 3
+      },
+      "classifier_with_exact_repeats": {
+        "retained": 3,
+        "found": 3,
+        "first": 3,
+        "classified_high": 3
+      }
+    }
+  },
+  "controlled_limit_bytes": 196608,
+  "controlled_questions_per_mode": 18,
+  "true_repeats": {
+    "fifo": {
+      "found": 9,
+      "priority_exclusions": 0,
+      "categories": {
+        "lasting": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "similar_lasting": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "open_commitment": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "ordinary_early": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "ordinary_later": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "recent": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        }
+      }
+    },
+    "classifier": {
+      "found": 15,
+      "priority_exclusions": 0,
+      "categories": {
+        "lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "similar_lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "open_commitment": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "ordinary_early": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "ordinary_later": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "recent": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        }
+      }
+    },
+    "classifier_with_reserve": {
+      "found": 15,
+      "priority_exclusions": 0,
+      "categories": {
+        "lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "similar_lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "open_commitment": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "ordinary_early": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "ordinary_later": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "recent": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        }
+      }
+    },
+    "classifier_with_diversity": {
+      "found": 15,
+      "priority_exclusions": 220,
+      "categories": {
+        "lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "similar_lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "open_commitment": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "ordinary_early": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "ordinary_later": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "recent": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        }
+      }
+    },
+    "classifier_with_exact_repeats": {
+      "found": 15,
+      "priority_exclusions": 232,
+      "categories": {
+        "lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "similar_lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "open_commitment": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "ordinary_early": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "ordinary_later": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "recent": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        }
+      }
+    }
+  },
+  "independent_events": {
+    "fifo": {
+      "found": 9,
+      "priority_exclusions": 0,
+      "categories": {
+        "lasting": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "similar_lasting": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "open_commitment": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "ordinary_early": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "ordinary_later": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "recent": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        }
+      }
+    },
+    "classifier": {
+      "found": 15,
+      "priority_exclusions": 0,
+      "categories": {
+        "lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "similar_lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "open_commitment": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "ordinary_early": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "ordinary_later": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "recent": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        }
+      }
+    },
+    "classifier_with_reserve": {
+      "found": 15,
+      "priority_exclusions": 0,
+      "categories": {
+        "lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "similar_lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "open_commitment": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "ordinary_early": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "ordinary_later": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "recent": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        }
+      }
+    },
+    "classifier_with_diversity": {
+      "found": 15,
+      "priority_exclusions": 220,
+      "categories": {
+        "lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "similar_lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "open_commitment": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "ordinary_early": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "ordinary_later": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "recent": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        }
+      }
+    },
+    "classifier_with_exact_repeats": {
+      "found": 15,
+      "priority_exclusions": 0,
+      "categories": {
+        "lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "similar_lasting": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "open_commitment": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "ordinary_early": {
+          "retained": 0,
+          "found": 0,
+          "first": 0
+        },
+        "ordinary_later": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        },
+        "recent": {
+          "retained": 3,
+          "found": 3,
+          "first": 3
+        }
+      }
+    }
+  },
+  "checks": {
+    "beat_fifo_on_externally_authored_sources": false,
+    "did_not_lose_distinct_projector_facts": true,
+    "did_not_group_independent_events": true,
+    "true_repeats_found_more_than_reserve_only": false
+  }
+}

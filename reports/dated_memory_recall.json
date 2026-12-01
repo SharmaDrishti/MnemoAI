@@ -1,0 +1,179 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "runs": {
+    "196608": {
+      "replay": {
+        "chain_current": {
+          "questions": 4,
+          "retained": 4,
+          "previous_found": 4,
+          "dated_found": 4,
+          "previous_first": 4,
+          "dated_first": 4,
+          "unchanged_order": 4
+        },
+        "chain_middle_date": {
+          "questions": 4,
+          "retained": 4,
+          "previous_found": 4,
+          "dated_found": 4,
+          "previous_first": 0,
+          "dated_first": 4,
+          "unchanged_order": 0
+        },
+        "chain_original": {
+          "questions": 4,
+          "retained": 4,
+          "previous_found": 4,
+          "dated_found": 4,
+          "previous_first": 4,
+          "dated_first": 4,
+          "unchanged_order": 4
+        },
+        "recent_ordinary": {
+          "questions": 4,
+          "retained": 4,
+          "previous_found": 4,
+          "dated_found": 4,
+          "previous_first": 4,
+          "dated_first": 4,
+          "unchanged_order": 4
+        }
+      },
+      "fresh": {
+        "exact_date": {
+          "questions": 3,
+          "retained": 3,
+          "previous_found": 3,
+          "dated_found": 3,
+          "previous_first": 1,
+          "dated_first": 3,
+          "unchanged_order": 1
+        },
+        "ambiguous": {
+          "questions": 3,
+          "retained": 0,
+          "previous_found": 0,
+          "dated_found": 0,
+          "previous_first": 0,
+          "dated_first": 0,
+          "unchanged_order": 3
+        },
+        "current": {
+          "questions": 3,
+          "retained": 3,
+          "previous_found": 3,
+          "dated_found": 3,
+          "previous_first": 3,
+          "dated_first": 3,
+          "unchanged_order": 3
+        },
+        "explicit_month": {
+          "questions": 3,
+          "retained": 3,
+          "previous_found": 3,
+          "dated_found": 3,
+          "previous_first": 1,
+          "dated_first": 3,
+          "unchanged_order": 1
+        },
+        "original": {
+          "questions": 3,
+          "retained": 3,
+          "previous_found": 3,
+          "dated_found": 3,
+          "previous_first": 3,
+          "dated_first": 3,
+          "unchanged_order": 3
+        }
+      }
+    },
+    "327680": {
+      "replay": {
+        "chain_current": {
+          "questions": 4,
+          "retained": 4,
+          "previous_found": 4,
+          "dated_found": 4,
+          "previous_first": 4,
+          "dated_first": 4,
+          "unchanged_order": 4
+        },
+        "chain_middle_date": {
+          "questions": 4,
+          "retained": 4,
+          "previous_found": 4,
+          "dated_found": 4,
+          "previous_first": 0,
+          "dated_first": 4,
+          "unchanged_order": 0
+        },
+        "chain_original": {
+          "questions": 4,
+          "retained": 4,
+          "previous_found": 4,
+          "dated_found": 4,
+          "previous_first": 4,
+          "dated_first": 4,
+          "unchanged_order": 4
+        },
+        "recent_ordinary": {
+          "questions": 4,
+          "retained": 4,
+          "previous_found": 4,
+          "dated_found": 4,
+          "previous_first": 4,
+          "dated_first": 4,
+          "unchanged_order": 4
+        }
+      },
+      "fresh": {
+        "exact_date": {
+          "questions": 3,
+          "retained": 3,
+          "previous_found": 3,
+          "dated_found": 3,
+          "previous_first": 1,
+          "dated_first": 3,
+          "unchanged_order": 1
+        },
+        "ambiguous": {
+          "questions": 3,
+          "retained": 0,
+          "previous_found": 0,
+          "dated_found": 0,
+          "previous_first": 0,
+          "dated_first": 0,
+          "unchanged_order": 3
+        },
+        "current": {
+          "questions": 3,
+          "retained": 3,
+          "previous_found": 3,
+          "dated_found": 3,
+          "previous_first": 3,
+          "dated_first": 3,
+          "unchanged_order": 3
+        },
+        "explicit_month": {
+          "questions": 3,
+          "retained": 3,
+          "previous_found": 3,
+          "dated_found": 3,
+          "previous_first": 1,
+          "dated_first": 3,
+          "unchanged_order": 1
+        },
+        "original": {
+          "questions": 3,
+          "retained": 3,
+          "previous_found": 3,
+          "dated_found": 3,
+          "previous_first": 3,
+          "dated_first": 3,
+          "unchanged_order": 3
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "recovery": {
+    "full": {
+      "registry_bytes": 995328,
+      "journal_bytes": 0,
+      "live_image_bytes": 97280,
+      "history_image_bytes": 867328,
+      "manifest_bytes": 4370,
+      "source_text_bytes": 59,
+      "embedding_bytes": 3080,
+      "event_field_bytes": 912,
+      "undo_transitions": [
+        "search",
+        "add",
+        "delete"
+      ],
+      "identical_recovered_context": true,
+      "redo_after_restart": true,
+      "historical_receipts_replayed": true,
+      "scopes_isolated": true
+    },
+    "delta": {
+      "registry_bytes": 413696,
+      "journal_bytes": 0,
+      "live_image_bytes": 97280,
+      "history_image_bytes": 284756,
+      "manifest_bytes": 4501,
+      "source_text_bytes": 59,
+      "embedding_bytes": 3080,
+      "event_field_bytes": 912,
+      "undo_transitions": [
+        "search",
+        "add",
+        "delete"
+      ],
+      "identical_recovered_context": true,
+      "redo_after_restart": true,
+      "historical_receipts_replayed": true,
+      "scopes_isolated": true
+    }
+  },
+  "search_replay": {
+    "questions": 60,
+    "matching_checkpoints": 360,
+    "retrieval_counts_match": true
+  },
+  "search_reference_sha256": "314bdbdb69fa5a419db048287fbeb17ef45f49bf99d32cda9313a19821d108bf"
+}

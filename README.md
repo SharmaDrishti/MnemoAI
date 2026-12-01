@@ -1,12 +1,12 @@
 # MnemoAI
 
-**MnemoAI — Resource-Efficient Reversible Long-Term Memory for AI Agents** is an experimental local Python memory library. It keeps source-linked text in SQLite, can move memories out of the active search set without deleting their text, and can regenerate embeddings when dormant memories are recovered. Memory events make these decisions inspectable.
+**MnemoAI is resource-aware, recoverable memory infrastructure for AI agents.** Set an active embedding budget and a total SQLite budget, preserve source-linked text as records go dormant, and regenerate their embeddings when the engine recovers them. MnemoCore provides local embedding generation, configurable admission and archive policies, inspectable lifecycle events, snapshots, and a reusable Python API.
 
-MnemoAI is not a language model and does not generate answers. Biologically inspired decay, reinforcement and adaptive admission are experimental options; the project does not claim they outperform conventional memory management.
+Biologically inspired decay, reinforcement, adaptive admission and automatic importance scoring remain experimental. Automatic importance scoring improved some fictional workloads and tied oldest-first on source recall in a short LongMemEval-S development check. [Retention trace](reports/retention_miss_trace.json)
 
 ## Install
 
-Python **3.10 or newer** is declared. The current local verification was performed on macOS Apple Silicon with Python 3.14.2; CI is configured for Python 3.11 and 3.12 but has not yet been run on GitHub. A working SQLite build with FTS5 is required.
+Python **3.11 or newer** is required. The package metadata now matches MnemoCore’s existing dependency on SQLite serialization and deserialization, which Python added in 3.11. Use a build with FTS5 and both snapshot methods. The current local verification used Apple Silicon and Python 3.14.2. CI is configured for Python 3.11 and 3.12. [Python sqlite3 documentation](https://docs.python.org/3.11/library/sqlite3.html#sqlite3.Connection.serialize)
 
 ```bash
 python3 -m venv .venv
@@ -44,6 +44,11 @@ Set `admission='fifo'`, `'lru'`, `'lfu'`, `'probation'` or `'adaptive'`. Adaptiv
 
 For custom embeddings, pass an object with `embed(text)` and optionally `embed_chunks(text)`, plus a stable `encoder_id`. Supply the same encoder and identity to `MnemoCore.load`. See [architecture and API notes](docs/architecture.md) for examples and constraints.
 
+
+Use `duplicate_policy="reuse"` to return the same ID for an exact match, or `"reject"` for an explicit duplicate error. Python defaults to `"allow"`. Use `add_result()` with an idempotency key to distinguish a new write, reuse and a replay. `search_with_receipt()` and `confirm_use_result()` support retry-safe feedback. See the [Python and HTTP operation contracts](docs/backend_milestone_2.md).
+
+Opt-in history supports undo and redo for memory mutations, metadata edits and reversible deletion. See the [memory management and history contract](docs/backend_milestone_3.md).
+
 ## Local agent integration
 
 ```bash
@@ -52,15 +57,36 @@ python examples/local_memory_agent.py --demo
 
 This working example uses the real local embedding model for memory retrieval and a small rule-based agent to select store or search actions. It is not an LLM. Add `--allow-download` on first use if the model is not cached. Without `--demo`, it runs interactively.
 
+Use `AgentMemory.open_session()` to give an existing application scoped, durable memory without changing its model provider. It returns bounded, source-linked context and supports manual adds, opt-in turn ingestion, application filters and external extractors. Confirm useful recall explicitly. Each user/agent scope keeps its own budgets and retry receipts.
+
+```bash
+python examples/agent_minimal.py
+python examples/agent_chatbot.py
+python examples/agent_multisession.py
+```
+
+The examples use the cached local encoder. The chatbot defaults to a deterministic callback and can optionally use local Ollama. The [integration guide](docs/agent_integration.md) covers the public API, trust boundary, persistence, retry behavior and legacy adapter compatibility.
+
+## Storage defaults
+
+New scopes keep FP32 vectors by default (`compact_dormant=False`). The defaults are 250,000 active-index bytes and 1,600,000 live SQLite bytes. The active cap should fit the working set you need to search routinely. Start with at least 512 KiB of live SQLite space for workloads like the release short-note fixture. A 192 KiB cap can create a scope and store some data, but it did not hold the full fixture. Choose `compact_dormant=True` when dormant vector bytes matter and you can tolerate regeneration. Existing saved scopes keep their settings.
+
+See the [release candidate report](docs/RELEASE_CANDIDATE.md) for matched retrieval, measured storage overhead and verification.
+
 ## MnemoBench and evidence
 
 MnemoBench's paired-checkpoint helpers are available in `mnemoai.bench`. The research scripts and historical reports are kept separately; the dataset, split manifests, cache and per-question results are not included in the package. See [the release validation](docs/release_validation.md) and [historical research README](docs/README_research_history.md).
 
-In the fixed 13-history development comparison, compact dormant storage lowered mean stored embedding bytes from **425,811 to 238,732** (43.9% less), retained **15.77 versus 10.31** dormant sessions on average, and had **208 versus 279** permanent-deletion events. Evidence-session **retention increased from 79.2% to 91.7%**, while evidence-session **retrieval remained 79.2%** in both conditions among 12 eligible questions. Marked-turn partial retrieval was **74.0% versus 72.4%**; these measures describe source evidence and are not answer accuracy. Mean total SQLite size increased from **1.508 MB to 1.549 MB** as the compact condition retained more material. Mean search time rose from **11.2 ms to 105.2 ms**, excluding the approximately 12.0 ms shared query-embedding mean. These exploratory results come from a small, previously used development sample and are not a held-out result or a guarantee for other workloads. The 98 held-out questions remain untouched.
+In the fixed 13-history development comparison, compact dormant storage lowered mean stored embedding bytes from **425,811 to 238,732** (43.9% less), retained **15.77 versus 10.31** dormant sessions on average, and had **208 versus 279** permanent-deletion events. Evidence-session **retention increased from 79.2% to 91.7%**, while evidence-session **retrieval remained 79.2%** in both conditions among 12 eligible questions. Marked-turn partial retrieval was **74.0% versus 72.4%**; these measures describe source evidence and are not answer accuracy. Mean total SQLite size increased from **1.508 MB to 1.549 MB** as the compact condition retained more material. Mean search time rose from **11.2 ms to 105.2 ms**, excluding the approximately 12.0 ms shared query-embedding mean. These exploratory results come from a small, previously used development sample and are not a held-out result or a guarantee for other workloads. The 98 held-out questions remain untouched. See the separate [retrieval engineering replay](docs/product_search_profile.md) and [expanded evaluation protocol](docs/product_evaluation_protocol.md).
+
+
+For current engineering measurements and the optional in-process regeneration cache, see [retrieval performance](docs/backend_milestone_6.md). The [product qualification](docs/product_value_results.md) evaluates conventional SQLite alternatives and shows where they were more effective under the measured budgets. The [developer evaluation guide](docs/developer_evaluation.md) walks through adoption tasks for applications that need durable scopes, source inspection, and reversible changes.
 
 ## MnemoStudio
 
-MnemoStudio is a future visualization interface. The library exposes events, but no frontend is included.
+MnemoStudio is a local visual workbench with a guided demonstration, a live compact/noncompact comparison, and a developer sandbox. See the [local startup guide](studio/README.md).
+
+Set `MNEMOAI_SESSION_DIR` to opt into saved Studio sessions. The Python `SessionStore` API uses the same atomic checkpoint with durable revisions, retry receipts and bounded undo/redo. New saved sessions can opt into smaller undo history in Studio or with `compact_history=True` in Python. See the [durable session guide](docs/backend_milestone_4.md).
 
 ## Tests
 

@@ -1,0 +1,1983 @@
+{
+  "date": "2026-11-21",
+  "public_development": {
+    "histories": 13,
+    "eligible": 12,
+    "compact_regeneration_histories": 4,
+    "machine": "arm64",
+    "system": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "sqlite": "3.50.4",
+    "active_cap": 250000,
+    "sqlite_cap": 1600000,
+    "model_load_ms": 96.75245801918209,
+    "query_encoding_ms": {
+      "mean": 6.888374921310549,
+      "p50": 6.7667909897863865,
+      "p95": 9.493207995546982
+    },
+    "modes": {
+      "plain_dense": {
+        "retained": 1.0,
+        "evidence": 1.0,
+        "coverage": 0.9327804336782671,
+        "sqlite_bytes": 1387913.8461538462,
+        "embedding_bytes": 737350.1538461539,
+        "dormant": null,
+        "engine_ms": {
+          "mean": 13.442185924549658,
+          "p50": 13.435333006782457,
+          "p95": 14.143250009510666
+        },
+        "warm_ms": {
+          "mean": 13.397136077401228,
+          "p50": 13.457187480526045,
+          "p95": 14.042583017726429
+        },
+        "first_ms": {
+          "mean": 13.569480846994198,
+          "p50": 13.435333006782457,
+          "p95": 14.477709017228335
+        },
+        "compact_regeneration_subset_ms": {
+          "mean": 13.26497924310388,
+          "p50": 13.252958495286293,
+          "p95": 13.594833988463506
+        },
+        "candidate_count": 0,
+        "regenerations": 0,
+        "recovered": 0,
+        "identical_ranked_windows_to_compact": 2,
+        "phases_ms": {}
+      },
+      "fts5": {
+        "retained": 0.9583333333333334,
+        "evidence": 0.9583333333333334,
+        "coverage": 0.8216693225671561,
+        "sqlite_bytes": 1587672.6153846155,
+        "embedding_bytes": 0,
+        "dormant": null,
+        "engine_ms": {
+          "mean": 1.039628311096189,
+          "p50": 1.0101250081788749,
+          "p95": 1.8104170158039778
+        },
+        "warm_ms": {
+          "mean": 1.0313606550111076,
+          "p50": 0.9795829973882064,
+          "p95": 1.846562503487803
+        },
+        "first_ms": {
+          "mean": 1.0687470068940177,
+          "p50": 1.0101250081788749,
+          "p95": 1.788791996659711
+        },
+        "compact_regeneration_subset_ms": {
+          "mean": 0.877385500643868,
+          "p50": 0.8973335061455145,
+          "p95": 1.022209005896002
+        },
+        "candidate_count": 0,
+        "regenerations": 0,
+        "recovered": 0,
+        "identical_ranked_windows_to_compact": 0,
+        "phases_ms": {}
+      },
+      "noncompact": {
+        "retained": 0.7916666666666666,
+        "evidence": 0.7916666666666666,
+        "coverage": 0.7395212554628526,
+        "sqlite_bytes": 1508273.2307692308,
+        "embedding_bytes": 425810.76923076925,
+        "dormant": 10.307692307692308,
+        "engine_ms": {
+          "mean": 5.3784006158821285,
+          "p50": 4.9555829900782555,
+          "p95": 6.914333993336186
+        },
+        "warm_ms": {
+          "mean": 5.383347803637242,
+          "p50": 5.087916491902433,
+          "p95": 6.9242714962456375
+        },
+        "first_ms": {
+          "mean": 5.489541692301058,
+          "p50": 5.098333989735693,
+          "p95": 7.383000018307939
+        },
+        "compact_regeneration_subset_ms": {
+          "mean": 6.651874988165218,
+          "p50": 6.677145487628877,
+          "p95": 6.914333993336186
+        },
+        "candidate_count": 12,
+        "regenerations": 0,
+        "recovered": 6,
+        "identical_ranked_windows_to_compact": 10,
+        "phases_ms": {
+          "active_search_seconds": {
+            "mean": 4.584676310724507,
+            "p50": 4.501542018260807,
+            "p95": 5.194875004235655
+          },
+          "fallback_lookup_seconds": {
+            "mean": 0.13078538065131468,
+            "p50": 0.0011249794624745846,
+            "p95": 0.4524999822024256
+          },
+          "final_ranking_seconds": {
+            "mean": 0.5304839220256187,
+            "p50": 0.00012500095181167126,
+            "p95": 1.9673749920912087
+          },
+          "event_budget_seconds": {
+            "mean": 0.020333082200242922,
+            "p50": 0.00695799826644361,
+            "p95": 0.12829099432565272
+          },
+          "regeneration_seconds": {
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0
+          }
+        }
+      },
+      "compact": {
+        "retained": 0.9166666666666666,
+        "evidence": 0.7916666666666666,
+        "coverage": 0.7244471003449338,
+        "sqlite_bytes": 1549863.3846153845,
+        "embedding_bytes": 238732,
+        "dormant": 15.76923076923077,
+        "engine_ms": {
+          "mean": 101.2038526935682,
+          "p50": 4.912958014756441,
+          "p95": 385.8429589890875
+        },
+        "warm_ms": {
+          "mean": 101.87286384797727,
+          "p50": 4.920874998788349,
+          "p95": 386.5741459885612
+        },
+        "first_ms": {
+          "mean": 101.49765692319936,
+          "p50": 5.219374987063929,
+          "p95": 385.8429589890875
+        },
+        "compact_regeneration_subset_ms": {
+          "mean": 318.0647917470196,
+          "p50": 339.3832290021237,
+          "p95": 385.8429589890875
+        },
+        "candidate_count": 12,
+        "regenerations": 12,
+        "recovered": 6,
+        "identical_ranked_windows_to_compact": 13,
+        "phases_ms": {
+          "active_search_seconds": {
+            "mean": 4.656237156058733,
+            "p50": 4.649750015232712,
+            "p95": 4.996040981495753
+          },
+          "fallback_lookup_seconds": {
+            "mean": 95.83965054032608,
+            "p50": 0.00104197533801198,
+            "p95": 379.4311670062598
+          },
+          "final_ranking_seconds": {
+            "mean": 0.5977211537985847,
+            "p50": 0.00012500095181167126,
+            "p95": 2.316166996024549
+          },
+          "event_budget_seconds": {
+            "mean": 0.033003081066104084,
+            "p50": 0.007374997949227691,
+            "p95": 0.24612501147203147
+          },
+          "regeneration_seconds": {
+            "mean": 95.53849038247091,
+            "p50": 0.0,
+            "p95": 378.04008400416933
+          }
+        }
+      },
+      "dormant_int8": {
+        "retained": 0.8333333333333334,
+        "evidence": 0.7916666666666666,
+        "coverage": 0.7244471003449338,
+        "sqlite_bytes": 1502916.923076923,
+        "embedding_bytes": 297934.76923076925,
+        "dormant": 12.923076923076923,
+        "engine_ms": {
+          "mean": 5.418897454197017,
+          "p50": 4.97712500509806,
+          "p95": 7.176749990321696
+        },
+        "warm_ms": {
+          "mean": 5.377498460942521,
+          "p50": 5.018125011702068,
+          "p95": 7.137791995774023
+        },
+        "first_ms": {
+          "mean": 5.698961772185822,
+          "p50": 5.134416016517207,
+          "p95": 7.89008301217109
+        },
+        "compact_regeneration_subset_ms": {
+          "mean": 6.758166491636075,
+          "p50": 6.760582997230813,
+          "p95": 7.176749990321696
+        },
+        "candidate_count": 12,
+        "regenerations": 0,
+        "recovered": 6,
+        "identical_ranked_windows_to_compact": 10,
+        "phases_ms": {
+          "active_search_seconds": {
+            "mean": 4.605971151389754,
+            "p50": 4.5639580057468265,
+            "p95": 5.198458005907014
+          },
+          "fallback_lookup_seconds": {
+            "mean": 0.14861537671934527,
+            "p50": 0.0013750104699283838,
+            "p95": 0.5363330128602684
+          },
+          "final_ranking_seconds": {
+            "mean": 0.5459487706852647,
+            "p50": 0.00012500095181167126,
+            "p95": 2.2493749856948853
+          },
+          "event_budget_seconds": {
+            "mean": 0.012567004887387156,
+            "p50": 0.006707996362820268,
+            "p95": 0.028166017727926373
+          },
+          "regeneration_seconds": {
+            "mean": 0.0,
+            "p50": 0.0,
+            "p95": 0.0
+          }
+        }
+      }
+    }
+  },
+  "independent_fictional": {
+    "model": null,
+    "development_smoke": false,
+    "modes": {
+      "no_memory": {
+        "evidence": 0,
+        "conflicting_context": 0,
+        "irrelevant_unknown": 0,
+        "answer_exact": null,
+        "recall_by_kind": {
+          "preference": 0,
+          "old_fact": 0,
+          "updated": 0,
+          "historical": 0
+        },
+        "latency_ms": {
+          "mean": 0.0005292247806210071,
+          "p50": 0.0004999892553314567,
+          "p95": 0.0007920025382190943
+        },
+        "regenerations": 0
+      },
+      "plain_dense": {
+        "evidence": 0.75,
+        "conflicting_context": 1,
+        "irrelevant_unknown": 1,
+        "answer_exact": null,
+        "recall_by_kind": {
+          "preference": 0,
+          "old_fact": 1,
+          "updated": 1,
+          "historical": 1
+        },
+        "latency_ms": {
+          "mean": 6.536359253368573,
+          "p50": 6.204541496117599,
+          "p95": 8.627959003206342
+        },
+        "regenerations": 0
+      },
+      "mnemoai_noncompact": {
+        "evidence": 0,
+        "conflicting_context": 0,
+        "irrelevant_unknown": 1,
+        "answer_exact": null,
+        "recall_by_kind": {
+          "preference": 0,
+          "old_fact": 0,
+          "updated": 0,
+          "historical": 0
+        },
+        "latency_ms": {
+          "mean": 21.280406276491703,
+          "p50": 20.22568699612748,
+          "p95": 27.123084000777453
+        },
+        "regenerations": 0
+      }
+    },
+    "users": 8,
+    "questions_per_user": 5,
+    "paired_evidence_difference_bootstrap_95": [
+      -0.75,
+      -0.75
+    ],
+    "storage": {
+      "plain_db_bytes": 147456,
+      "durable_registry_bytes": 221184,
+      "journal_at_rest_bytes": 0,
+      "mnemo_live_bytes": 192512,
+      "plain_retained": 68,
+      "mnemo_retained": 2,
+      "mnemo_budget_rejections": 24
+    }
+  },
+  "product_decision": "PIVOT",
+  "budget_diagnostic_unscored": {
+    "plain_db_bytes": 147456,
+    "durable_registry_bytes": 221184,
+    "journal_at_rest_bytes": 0,
+    "mnemo_live_bytes": 192512,
+    "plain_retained": 68,
+    "mnemo_retained": 2,
+    "mnemo_budget_rejections": 24,
+    "embedding_bytes": 3080,
+    "event_count": 106,
+    "event_field_bytes": 15378
+  },
+  "isolated_batch_probe": {
+    "small": {
+      "candidates": 1,
+      "chunks": [
+        1
+      ],
+      "scalar": {
+        "mean": 10.696791756345192,
+        "median": 10.632125020492822,
+        "p95": 11.124999989988282,
+        "min": 10.302125010639429,
+        "max": 11.124999989988282
+      },
+      "grouped": {
+        "mean": 10.650958254700527,
+        "median": 10.657063001417555,
+        "p95": 11.272875010035932,
+        "min": 10.121500003151596,
+        "max": 11.272875010035932
+      },
+      "exact_vectors": true,
+      "max_abs_diff": 0.0,
+      "temporary_vector_bytes": 1536
+    },
+    "large": {
+      "candidates": 3,
+      "chunks": [
+        1,
+        2,
+        2
+      ],
+      "scalar": {
+        "mean": 54.773229123384226,
+        "median": 54.46270850370638,
+        "p95": 58.812790986848995,
+        "min": 52.52587498398498,
+        "max": 58.812790986848995
+      },
+      "grouped": {
+        "mean": 47.72369262354914,
+        "median": 47.580270998878404,
+        "p95": 49.09220800618641,
+        "min": 46.87224997906014,
+        "max": 49.09220800618641
+      },
+      "exact_vectors": true,
+      "max_abs_diff": 0.0,
+      "temporary_vector_bytes": 7680
+    }
+  },
+  "pipeline": {
+    "environment": {
+      "date": "2026-11-21",
+      "platform": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+      "python": "3.14.2",
+      "sqlite": "3.50.4",
+      "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "threads": null,
+      "repetitions": 8,
+      "variant": "product-current"
+    },
+    "cold_process_samples": [
+      {
+        "init_ms": 1945.2300409902819,
+        "query_ms": 8.834667009068653,
+        "engine_ms": 14.484500017715618
+      },
+      {
+        "init_ms": 1892.0878329954576,
+        "query_ms": 9.525083005428314,
+        "engine_ms": 13.423666008748114
+      },
+      {
+        "init_ms": 1923.681750020478,
+        "query_ms": 9.028833999764174,
+        "engine_ms": 14.334083010908216
+      }
+    ],
+    "process_peak_rss_bytes": 672874496,
+    "cases": [
+      {
+        "size": "small",
+        "compact": false,
+        "query": "active",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 0.1560674973006826,
+              "median": 0.1515414915047586,
+              "p95": 0.17941597616299987,
+              "min": 0.14083299902267754,
+              "max": 0.17941597616299987
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.13741648581344634,
+              "fallback_ms": 0.0008954957593232393,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00010451185517013073,
+              "event_budget_ms": 0.006562506314367056
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 0.10475100134499371,
+                "similarity": 0.05112498183734715,
+                "ranking": 0.03616700996644795
+              },
+              {
+                "read": 6
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 192512,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 18480,
+              "event_count": 30
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 5.155723622010555,
+              "median": 5.187520495383069,
+              "p95": 5.500915984157473,
+              "min": 4.731041000923142,
+              "max": 5.500915984157473
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.18962498870678246,
+              "fallback_ms": 0.0008750066626816988,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 8.399365469813347e-05,
+              "event_budget_ms": 0.008291506674140692
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.053000025218352675,
+                "clock_and_write": 0.03687501884996891,
+                "query_encoding": 6.39133300865069,
+                "row_loading_with_regeneration": 0.12599999899975955,
+                "similarity": 0.057541998103260994,
+                "ranking": 0.03616698086261749,
+                "revision_history": 0.05995799438096583
+              },
+              {
+                "read": 18,
+                "control": 2,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 192512,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 18480,
+              "event_count": 30
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 22.514432119351113,
+              "median": 22.537437500432134,
+              "p95": 23.844749986892566,
+              "min": 20.579875010298565,
+              "max": 23.844749986892566
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.24249999842140824,
+              "fallback_ms": 0.00100000761449337,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.010332994861528277
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 2.406666986644268,
+                "checkpoint_snapshot": 0.06729000597260892,
+                "clock_and_write": 0.03837500116787851,
+                "query_encoding": 8.632084005512297,
+                "row_loading_with_regeneration": 0.16229200991801918,
+                "similarity": 0.07808400550857186,
+                "ranking": 0.05112501094117761,
+                "revision_history": 0.06291698082350194,
+                "durable_serialization": 0.5213330150581896,
+                "durable_commit": 11.932499997783452
+              },
+              {
+                "read": 20,
+                "control": 2,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 192512,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 18480,
+              "event_count": 30
+            },
+            "registry_bytes": 598016
+          }
+        }
+      },
+      {
+        "size": "small",
+        "compact": false,
+        "query": "recovery",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 0.30783862894168124,
+              "median": 0.3028959908988327,
+              "p95": 0.33312500454485416,
+              "min": 0.2979170239996165,
+              "max": 0.33312500454485416
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.1177910016849637,
+              "fallback_ms": 0.11620848090387881,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.044729007640853524,
+              "event_budget_ms": 0.019499508198350668
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 0.13962399680167437,
+                "similarity": 0.06162599311210215,
+                "ranking": 0.06816702079959214,
+                "event_recording": 0.025040993932634592
+              },
+              {
+                "read": 9,
+                "control": 76,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 192512,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 18480,
+              "event_count": 31
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 5.447421870485414,
+              "median": 5.305187500198372,
+              "p95": 6.197707989485934,
+              "min": 5.052833002991974,
+              "max": 6.197707989485934
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.19072899885941297,
+              "fallback_ms": 0.14468749577645212,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.05381250230129808,
+              "event_budget_ms": 0.0331665069097653
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.03424996975809336,
+                "clock_and_write": 0.030665978556498885,
+                "query_encoding": 6.177333008963615,
+                "row_loading_with_regeneration": 0.1791669928934425,
+                "similarity": 0.08237501606345177,
+                "ranking": 0.08229201193898916,
+                "event_recording": 0.03458300489000976,
+                "revision_history": 0.048416986828669906
+              },
+              {
+                "read": 23,
+                "control": 78,
+                "write": 2
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 192512,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 18480,
+              "event_count": 31
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 22.688265631586546,
+              "median": 22.862229016027413,
+              "p95": 24.597875017207116,
+              "min": 20.404750015586615,
+              "max": 24.597875017207116
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.23774949659127742,
+              "fallback_ms": 0.16472900460939854,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.060104503063485026,
+              "event_budget_ms": 0.03931250830646604
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 2.0954580104444176,
+                "checkpoint_snapshot": 0.04949999856762588,
+                "clock_and_write": 0.040332990465685725,
+                "query_encoding": 7.821874984074384,
+                "row_loading_with_regeneration": 0.2194170083384961,
+                "similarity": 0.11300001642666757,
+                "ranking": 0.08745698141865432,
+                "event_recording": 0.03949998063035309,
+                "revision_history": 0.05845801206305623,
+                "durable_serialization": 0.5034159985370934,
+                "durable_commit": 11.491417011711746
+              },
+              {
+                "read": 25,
+                "control": 78,
+                "write": 2
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 192512,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 18480,
+              "event_count": 31
+            },
+            "registry_bytes": 598016
+          }
+        }
+      },
+      {
+        "size": "small",
+        "compact": false,
+        "query": "miss",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 0.2496806652440379,
+              "median": 0.24304198450408876,
+              "p95": 0.27000001864507794,
+              "min": 0.23599999258294702,
+              "max": 0.27000001864507794
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.15729101141914725,
+              "fallback_ms": 0.07308399653993547,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.007374997949227691
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 0.10875103180296719,
+                "similarity": 0.052417017286643386,
+                "ranking": 0.0347500026691705
+              },
+              {
+                "read": 7,
+                "control": 37
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 192512,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 18480,
+              "event_count": 30
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 6.708555670532708,
+              "median": 6.460083997808397,
+              "p95": 7.2221250156871974,
+              "min": 6.443457998102531,
+              "max": 7.2221250156871974
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.24383299751207232,
+              "fallback_ms": 0.08745898958295584,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.01200000406242907
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.049458001740276814,
+                "clock_and_write": 0.036416982766240835,
+                "query_encoding": 7.394249987555668,
+                "row_loading_with_regeneration": 0.14012501924298704,
+                "similarity": 0.06720799137838185,
+                "ranking": 0.03374999505467713,
+                "revision_history": 0.05612499080598354
+              },
+              {
+                "read": 19,
+                "control": 39,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 192512,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 18480,
+              "event_count": 30
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 21.369263995438814,
+              "median": 21.280249988194555,
+              "p95": 22.114291990874335,
+              "min": 20.713250007247552,
+              "max": 22.114291990874335
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.22316700778901577,
+              "fallback_ms": 0.084708008216694,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.00908400397747755
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 2.274583006510511,
+                "checkpoint_snapshot": 0.051834009354934096,
+                "clock_and_write": 0.041749997762963176,
+                "query_encoding": 7.47308402787894,
+                "row_loading_with_regeneration": 0.1436260063201189,
+                "similarity": 0.07450001430697739,
+                "ranking": 0.0417920236941427,
+                "revision_history": 0.054665986681357026,
+                "durable_serialization": 0.5486249865498394,
+                "durable_commit": 12.616916006663814
+              },
+              {
+                "read": 21,
+                "control": 39,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 192512,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 18480,
+              "event_count": 30
+            },
+            "registry_bytes": 598016
+          }
+        }
+      },
+      {
+        "size": "small",
+        "compact": true,
+        "query": "active",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 0.1610521248949226,
+              "median": 0.15885449829511344,
+              "p95": 0.1880000054370612,
+              "min": 0.1405829971190542,
+              "max": 0.1880000054370612
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.145875004818663,
+              "fallback_ms": 0.0008955103112384677,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.00674949842505157
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 0.10395896970294416,
+                "similarity": 0.05112498183734715,
+                "ranking": 0.039333972381427884
+              },
+              {
+                "read": 6
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 180224,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 4620,
+              "event_count": 30
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 5.133937502250774,
+              "median": 5.066166500910185,
+              "p95": 5.486292007844895,
+              "min": 4.963707993738353,
+              "max": 5.486292007844895
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.17764601216185838,
+              "fallback_ms": 0.0008750066626816988,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00010451185517013073,
+              "event_budget_ms": 0.008250499377027154
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.04483302473090589,
+                "clock_and_write": 0.030166003853082657,
+                "query_encoding": 6.048290990293026,
+                "row_loading_with_regeneration": 0.12058301945216954,
+                "similarity": 0.06062499596737325,
+                "ranking": 0.037541991332545877,
+                "revision_history": 0.05520798731595278
+              },
+              {
+                "read": 18,
+                "control": 2,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 180224,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 4620,
+              "event_count": 30
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 20.662760245613754,
+              "median": 20.926416502334177,
+              "p95": 22.020540985977277,
+              "min": 19.339749997016042,
+              "max": 22.020540985977277
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.24012451467569917,
+              "fallback_ms": 0.0010420044418424368,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.010166506399400532
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 2.154999994672835,
+                "checkpoint_snapshot": 0.06379204569384456,
+                "clock_and_write": 0.04429201362654567,
+                "query_encoding": 7.9196669976226985,
+                "row_loading_with_regeneration": 0.15808400348760188,
+                "similarity": 0.08745800005272031,
+                "ranking": 0.050125003326684237,
+                "revision_history": 0.06104199565015733,
+                "durable_serialization": 0.5746660172007978,
+                "durable_commit": 12.990124989300966
+              },
+              {
+                "read": 20,
+                "control": 2,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 180224,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 4620,
+              "event_count": 30
+            },
+            "registry_bytes": 561152
+          }
+        }
+      },
+      {
+        "size": "small",
+        "compact": true,
+        "query": "recovery",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 12.678557242907118,
+              "median": 12.630791490664706,
+              "p95": 13.950332999229431,
+              "min": 12.062249996233732,
+              "max": 13.950332999229431
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.14272899716161191,
+              "fallback_ms": 12.370354001177475,
+              "regeneration_ms": 12.176916512544267,
+              "ranking_ms": 0.09081250755116343,
+              "event_budget_ms": 0.02474999928381294
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 14.318166999146342,
+                "similarity": 0.09704197873361409,
+                "ranking": 0.08491799235343933,
+                "event_recording": 0.07695899694226682
+              },
+              {
+                "read": 9,
+                "control": 76,
+                "write": 2
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 180224,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 4620,
+              "event_count": 32
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 19.49051025803783,
+              "median": 19.334187512868084,
+              "p95": 20.979917026124895,
+              "min": 18.84520801831968,
+              "max": 20.979917026124895
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.22845850617159158,
+              "fallback_ms": 13.510688004316762,
+              "regeneration_ms": 13.270083494717255,
+              "ranking_ms": 0.09681250958237797,
+              "event_budget_ms": 0.025771005311980844
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.037582998629659414,
+                "clock_and_write": 0.033374992199242115,
+                "query_encoding": 6.7320410162210464,
+                "row_loading_with_regeneration": 15.26125002419576,
+                "similarity": 0.11454100604169071,
+                "ranking": 0.08487500599585474,
+                "event_recording": 0.0760830007493496,
+                "revision_history": 0.06316698272712529
+              },
+              {
+                "read": 23,
+                "control": 78,
+                "write": 3
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 180224,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 4620,
+              "event_count": 32
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 33.59551562607521,
+              "median": 33.78045849967748,
+              "p95": 35.423791996436194,
+              "min": 31.487291009398177,
+              "max": 35.423791996436194
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.22149999858811498,
+              "fallback_ms": 13.538937491830438,
+              "regeneration_ms": 13.322125494596548,
+              "ranking_ms": 0.09381250129081309,
+              "event_budget_ms": 0.025145491235889494
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 1.7218749853782356,
+                "checkpoint_snapshot": 0.05258299643173814,
+                "clock_and_write": 0.03404199378564954,
+                "query_encoding": 6.783709017327055,
+                "row_loading_with_regeneration": 15.733626001747325,
+                "similarity": 0.13629099703393877,
+                "ranking": 0.09187503019347787,
+                "event_recording": 0.07104201358743012,
+                "revision_history": 0.056625023717060685,
+                "durable_serialization": 0.4250830097589642,
+                "durable_commit": 11.160875001223758
+              },
+              {
+                "read": 25,
+                "control": 78,
+                "write": 3
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 180224,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 4620,
+              "event_count": 32
+            },
+            "registry_bytes": 561152
+          }
+        }
+      },
+      {
+        "size": "small",
+        "compact": true,
+        "query": "miss",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 0.21875000675208867,
+              "median": 0.21866700262762606,
+              "p95": 0.2337500045541674,
+              "min": 0.20383301307447255,
+              "max": 0.2337500045541674
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.1428340037818998,
+              "fallback_ms": 0.06462499732151628,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.006375019438564777
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 0.10208299499936402,
+                "similarity": 0.05012497422285378,
+                "ranking": 0.032750016544014215
+              },
+              {
+                "read": 7,
+                "control": 37
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 180224,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 4620,
+              "event_count": 30
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 5.3602776703579975,
+              "median": 5.4101670102681965,
+              "p95": 5.442624998977408,
+              "min": 5.228041001828387,
+              "max": 5.442624998977408
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.18554198322817683,
+              "fallback_ms": 0.07391601684503257,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00016600824892520905,
+              "event_budget_ms": 0.008874980267137289
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.04720903234556317,
+                "clock_and_write": 0.038707978092134,
+                "query_encoding": 6.428583990782499,
+                "row_loading_with_regeneration": 0.14504100545309484,
+                "similarity": 0.0720410025678575,
+                "ranking": 0.03716698847711086,
+                "revision_history": 0.05108400364406407
+              },
+              {
+                "read": 19,
+                "control": 39,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 180224,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 4620,
+              "event_count": 30
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 21.127263666130602,
+              "median": 20.890415995381773,
+              "p95": 22.80679199611768,
+              "min": 19.684583006892353,
+              "max": 22.80679199611768
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.21141700563021004,
+              "fallback_ms": 0.0805000017862767,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 4.1996827349066734e-05,
+              "event_budget_ms": 0.009208975825458765
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 1.7154169909190387,
+                "checkpoint_snapshot": 0.07312500383704901,
+                "clock_and_write": 0.03312499029561877,
+                "query_encoding": 7.021084020379931,
+                "row_loading_with_regeneration": 0.13166700955480337,
+                "similarity": 0.07266600732691586,
+                "ranking": 0.036250014090910554,
+                "revision_history": 0.05775000317953527,
+                "durable_serialization": 0.4302079905755818,
+                "durable_commit": 8.814666973194107
+              },
+              {
+                "read": 21,
+                "control": 39,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 4812,
+              "total_sqlite_bytes": 180224,
+              "active_sessions": 3,
+              "dormant_sessions": 9,
+              "embedding_bytes": 4620,
+              "event_count": 30
+            },
+            "registry_bytes": 561152
+          }
+        }
+      },
+      {
+        "size": "large",
+        "compact": false,
+        "query": "active",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 0.5312657485774253,
+              "median": 0.520124493050389,
+              "p95": 0.5977090040687472,
+              "min": 0.5097499815747142,
+              "max": 0.5977090040687472
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5033540073782206,
+              "fallback_ms": 0.0007920025382190943,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.006499991286545992
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 0.368500011973083,
+                "similarity": 0.2652500115800649,
+                "ranking": 0.1530410081613809
+              },
+              {
+                "read": 32
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 909312,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 249472,
+              "event_count": 422
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 6.205786627106136,
+              "median": 6.100021011661738,
+              "p95": 6.527833000291139,
+              "min": 5.917292000958696,
+              "max": 6.527833000291139
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5849794979440048,
+              "fallback_ms": 0.0011045049177482724,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.009646013495512307
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.09233297896571457,
+                "clock_and_write": 0.08183298632502556,
+                "query_encoding": 6.766000005882233,
+                "row_loading_with_regeneration": 0.3998749889433384,
+                "similarity": 0.26891700690612197,
+                "ranking": 0.1573750050738454,
+                "revision_history": 0.09712501196190715
+              },
+              {
+                "read": 46,
+                "control": 2,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 909312,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 249472,
+              "event_count": 422
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 39.02622387249721,
+              "median": 34.80887500336394,
+              "p95": 63.189915992552415,
+              "min": 32.58829200058244,
+              "max": 63.189915992552415
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.605937500949949,
+              "fallback_ms": 0.0009585055522620678,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00016650301404297352,
+              "event_budget_ms": 0.011042007827199996
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 3.196792007656768,
+                "checkpoint_snapshot": 0.23862498346716166,
+                "clock_and_write": 0.09195899474434555,
+                "query_encoding": 7.051166001474485,
+                "row_loading_with_regeneration": 0.38187499740161,
+                "similarity": 0.28041598852723837,
+                "ranking": 0.1595000212546438,
+                "revision_history": 0.11529200128279626,
+                "durable_serialization": 1.6457080200780183,
+                "durable_commit": 12.495083006797358
+              },
+              {
+                "read": 48,
+                "control": 2,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 909312,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 249472,
+              "event_count": 422
+            },
+            "registry_bytes": 2748416
+          }
+        }
+      },
+      {
+        "size": "large",
+        "compact": false,
+        "query": "recovery",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 0.9014010029204655,
+              "median": 0.8876039937604219,
+              "p95": 1.0647500166669488,
+              "min": 0.8026660070754588,
+              "max": 1.0647500166669488
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5081660056021065,
+              "fallback_ms": 0.16408351075369865,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.1687500043772161,
+              "event_budget_ms": 0.033125004847534
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 0.47649999032728374,
+                "similarity": 0.3113339771516621,
+                "ranking": 0.2967089822050184,
+                "event_recording": 0.060166988987475634
+              },
+              {
+                "read": 37,
+                "control": 30,
+                "write": 3
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 909312,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 249472,
+              "event_count": 425
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 7.147296750190435,
+              "median": 7.117229004506953,
+              "p95": 8.899875014321879,
+              "min": 5.959416012046859,
+              "max": 8.899875014321879
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5844789993716404,
+              "fallback_ms": 0.19027100643143058,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.179895490873605,
+              "event_budget_ms": 0.04766651545651257
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.14791599824093282,
+                "clock_and_write": 0.07999999797903001,
+                "query_encoding": 7.876583986217156,
+                "row_loading_with_regeneration": 0.4674169758800417,
+                "similarity": 0.29824997182004154,
+                "ranking": 0.2718330069910735,
+                "event_recording": 0.05758300540037453,
+                "revision_history": 0.15637499745935202
+              },
+              {
+                "read": 51,
+                "control": 32,
+                "write": 4
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 909312,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 249472,
+              "event_count": 425
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 42.119286244997056,
+              "median": 42.95954148983583,
+              "p95": 48.33954101195559,
+              "min": 34.42774998256937,
+              "max": 48.33954101195559
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5829165020259097,
+              "fallback_ms": 0.19472949497867376,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.17866649432107806,
+              "event_budget_ms": 0.045291511924006045
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 3.2622090075165033,
+                "checkpoint_snapshot": 0.19745799363590777,
+                "clock_and_write": 0.09291697642765939,
+                "query_encoding": 6.434416980482638,
+                "row_loading_with_regeneration": 0.47891601570881903,
+                "similarity": 0.31612496240995824,
+                "ranking": 0.26770797558128834,
+                "event_recording": 0.050749978981912136,
+                "revision_history": 0.0991669949144125,
+                "durable_serialization": 1.6680000117048621,
+                "durable_commit": 14.476874988758937
+              },
+              {
+                "read": 53,
+                "control": 32,
+                "write": 4
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 909312,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 249472,
+              "event_count": 425
+            },
+            "registry_bytes": 2748416
+          }
+        }
+      },
+      {
+        "size": "large",
+        "compact": false,
+        "query": "miss",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 0.6177916657179594,
+              "median": 0.6244170072022825,
+              "p95": 0.6505409837700427,
+              "min": 0.578417006181553,
+              "max": 0.6505409837700427
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5466250004246831,
+              "fallback_ms": 0.05874998169019818,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.007292022928595543
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 0.36854197969660163,
+                "similarity": 0.2894999925047159,
+                "ranking": 0.13229198521003127
+              },
+              {
+                "read": 33,
+                "control": 13
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 909312,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 249472,
+              "event_count": 422
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 6.247235995639737,
+              "median": 6.401416001608595,
+              "p95": 6.700458994600922,
+              "min": 5.639832990709692,
+              "max": 6.700458994600922
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5717090098187327,
+              "fallback_ms": 0.07166599971242249,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.008584000170230865
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.09004201274365187,
+                "clock_and_write": 0.08087500464171171,
+                "query_encoding": 7.150916004320607,
+                "row_loading_with_regeneration": 0.3826250322163105,
+                "similarity": 0.2658749872352928,
+                "ranking": 0.12858299305662513,
+                "revision_history": 0.09545800276100636
+              },
+              {
+                "read": 47,
+                "control": 15,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 909312,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 249472,
+              "event_count": 422
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 36.15180566945734,
+              "median": 36.72000000369735,
+              "p95": 37.212208000710234,
+              "min": 34.52320900396444,
+              "max": 37.212208000710234
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.6664579850621521,
+              "fallback_ms": 0.0898329890333116,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 8.300412446260452e-05,
+              "event_budget_ms": 0.011750002158805728
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 2.9481659876182675,
+                "checkpoint_snapshot": 0.1571669999975711,
+                "clock_and_write": 0.08029199671000242,
+                "query_encoding": 7.42516599711962,
+                "row_loading_with_regeneration": 0.39816697244532406,
+                "similarity": 0.285916990833357,
+                "ranking": 0.12991600669920444,
+                "revision_history": 0.08270898251794279,
+                "durable_serialization": 1.666791009483859,
+                "durable_commit": 9.103082993533462
+              },
+              {
+                "read": 49,
+                "control": 15,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 909312,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 249472,
+              "event_count": 422
+            },
+            "registry_bytes": 2748416
+          }
+        }
+      },
+      {
+        "size": "large",
+        "compact": true,
+        "query": "active",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 0.5680781141563784,
+              "median": 0.5453329940792173,
+              "p95": 0.7368749938905239,
+              "min": 0.505665986565873,
+              "max": 0.7368749938905239
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5265000072540715,
+              "fallback_ms": 0.0008335046004503965,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.00702099350746721
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 0.36433301283977926,
+                "similarity": 0.26529200840741396,
+                "ranking": 0.15850001364015043
+              },
+              {
+                "read": 32
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 626688,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 44660,
+              "event_count": 422
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 7.82834374695085,
+              "median": 7.515333505580202,
+              "p95": 9.905209008138627,
+              "min": 5.966333003016189,
+              "max": 9.905209008138627
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.6112504925113171,
+              "fallback_ms": 0.001104490365833044,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.009937997674569488
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.04816596629098058,
+                "clock_and_write": 0.08012499893084168,
+                "query_encoding": 6.898166990140453,
+                "row_loading_with_regeneration": 0.3953749837819487,
+                "similarity": 0.2658330195117742,
+                "ranking": 0.15483301831409335,
+                "revision_history": 0.05716699524782598
+              },
+              {
+                "read": 46,
+                "control": 2,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 626688,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 44660,
+              "event_count": 422
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 45.630604116013274,
+              "median": 43.74835398630239,
+              "p95": 58.652416977565736,
+              "min": 38.97341599804349,
+              "max": 58.652416977565736
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5962500144960359,
+              "fallback_ms": 0.0009169889381155372,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00010400253813713789,
+              "event_budget_ms": 0.009812501957640052
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 2.5758749980013818,
+                "checkpoint_snapshot": 0.15487498603761196,
+                "clock_and_write": 0.07999999797903001,
+                "query_encoding": 8.213124994654208,
+                "row_loading_with_regeneration": 0.4685829917434603,
+                "similarity": 0.31208398286253214,
+                "ranking": 0.16733398661017418,
+                "revision_history": 0.09449999197386205,
+                "durable_serialization": 1.0815419955179095,
+                "durable_commit": 12.662958004511893
+              },
+              {
+                "read": 48,
+                "control": 2,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 626688,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 44660,
+              "event_count": 422
+            },
+            "registry_bytes": 1900544
+          }
+        }
+      },
+      {
+        "size": "large",
+        "compact": true,
+        "query": "recovery",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 83.17885936776293,
+              "median": 81.13374999084044,
+              "p95": 91.76987499813549,
+              "min": 77.85433399840258,
+              "max": 91.76987499813549
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5348339909687638,
+              "fallback_ms": 80.21516651206184,
+              "regeneration_ms": 79.82981299574021,
+              "ranking_ms": 0.247207994107157,
+              "event_budget_ms": 0.04360449383966625
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 105.73554199072532,
+                "similarity": 0.3234579926356673,
+                "ranking": 0.2955000090878457,
+                "event_recording": 0.18341702525503933
+              },
+              {
+                "read": 37,
+                "control": 30,
+                "write": 6
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 626688,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 44660,
+              "event_count": 428
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 100.13873449861421,
+              "median": 100.73716698389035,
+              "p95": 122.4027500138618,
+              "min": 73.95116699626669,
+              "max": 122.4027500138618
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.6539585010614246,
+              "fallback_ms": 92.46443750453182,
+              "regeneration_ms": 92.05300000030547,
+              "ranking_ms": 0.3817294928012416,
+              "event_budget_ms": 0.05556250107474625
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.05370701546780765,
+                "clock_and_write": 0.07929198909550905,
+                "query_encoding": 9.875666000880301,
+                "row_loading_with_regeneration": 80.86779198492877,
+                "similarity": 0.35049996222369373,
+                "ranking": 0.2980839926749468,
+                "event_recording": 0.19570798031054437,
+                "revision_history": 0.06833299994468689
+              },
+              {
+                "read": 51,
+                "control": 32,
+                "write": 7
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 626688,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 44660,
+              "event_count": 428
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 136.3606148697727,
+              "median": 135.7379584951559,
+              "p95": 153.32195899100043,
+              "min": 123.26633400516585,
+              "max": 153.32195899100043
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.6245835102163255,
+              "fallback_ms": 87.35147950937971,
+              "regeneration_ms": 86.96070850419346,
+              "ranking_ms": 0.34156251058448106,
+              "event_budget_ms": 0.05083349242340773
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 2.5971250142902136,
+                "checkpoint_snapshot": 0.19441699259914458,
+                "clock_and_write": 0.07829102105461061,
+                "query_encoding": 6.8189580051694065,
+                "row_loading_with_regeneration": 110.1282510207966,
+                "similarity": 0.41212598443962634,
+                "ranking": 0.45087499893270433,
+                "event_recording": 0.26279102894477546,
+                "revision_history": 0.15533401165157557,
+                "durable_serialization": 1.6089169948827475,
+                "durable_commit": 11.836249992484227
+              },
+              {
+                "read": 53,
+                "control": 32,
+                "write": 7
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 626688,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 44660,
+              "event_count": 428
+            },
+            "registry_bytes": 1900544
+          }
+        }
+      },
+      {
+        "size": "large",
+        "compact": true,
+        "query": "miss",
+        "boundaries": {
+          "engine": {
+            "latency_ms": {
+              "mean": 0.5782083317171782,
+              "median": 0.5891250038985163,
+              "p95": 0.5944999866187572,
+              "min": 0.5510000046342611,
+              "max": 0.5944999866187572
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5136670079082251,
+              "fallback_ms": 0.05808298010379076,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.006500020390376449
+            },
+            "diagnostic": [
+              {
+                "row_loading_with_regeneration": 0.36454101791605353,
+                "similarity": 0.28908299282193184,
+                "ranking": 0.12474998948164284
+              },
+              {
+                "read": 33,
+                "control": 13
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 626688,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 44660,
+              "event_count": 422
+            },
+            "registry_bytes": 0
+          },
+          "core": {
+            "latency_ms": {
+              "mean": 7.652680670920138,
+              "median": 6.6462499962653965,
+              "p95": 10.008917015511543,
+              "min": 6.302875000983477,
+              "max": 10.008917015511543
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5840420199092478,
+              "fallback_ms": 0.07816698052920401,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.009333016350865364
+            },
+            "diagnostic": [
+              {
+                "checkpoint_snapshot": 0.07254100637510419,
+                "clock_and_write": 0.08116598473861814,
+                "query_encoding": 11.347124993335456,
+                "row_loading_with_regeneration": 0.40170797728933394,
+                "similarity": 0.2661250182427466,
+                "ranking": 0.12962499749846756,
+                "revision_history": 0.07808400550857186
+              },
+              {
+                "read": 47,
+                "control": 15,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 626688,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 44660,
+              "event_count": 422
+            },
+            "registry_bytes": 0
+          },
+          "durable_asgi": {
+            "latency_ms": {
+              "mean": 50.34025033819489,
+              "median": 44.285584008321166,
+              "p95": 62.852959003066644,
+              "min": 43.882208003196865,
+              "max": 62.852959003066644
+            },
+            "phase_medians_ms": {
+              "active_ms": 0.5945419834461063,
+              "fallback_ms": 0.07999999797903001,
+              "regeneration_ms": 0.0,
+              "ranking_ms": 0.00012500095181167126,
+              "event_budget_ms": 0.01016599708236754
+            },
+            "diagnostic": [
+              {
+                "durable_restore": 2.596625010482967,
+                "checkpoint_snapshot": 0.10641600238159299,
+                "clock_and_write": 0.0785409938544035,
+                "query_encoding": 7.289458008017391,
+                "row_loading_with_regeneration": 0.40295798680745065,
+                "similarity": 0.30841602711007,
+                "ranking": 0.13408399536274374,
+                "revision_history": 0.07866599480621517,
+                "durable_serialization": 1.0689590126276016,
+                "durable_commit": 15.26891699177213
+              },
+              {
+                "read": 49,
+                "control": 15,
+                "write": 1
+              }
+            ],
+            "storage": {
+              "active_index_bytes": 46516,
+              "total_sqlite_bytes": 626688,
+              "active_sessions": 29,
+              "dormant_sessions": 131,
+              "embedding_bytes": 44660,
+              "event_count": 422
+            },
+            "registry_bytes": 1900544
+          }
+        }
+      }
+    ]
+  }
+}

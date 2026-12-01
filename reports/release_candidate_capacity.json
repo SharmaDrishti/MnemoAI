@@ -1,0 +1,942 @@
+{
+  "date": "2026-11-21",
+  "platform": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+  "python": "3.14.2",
+  "sqlite": "3.50.4",
+  "notes_per_scope": 68,
+  "configuration": "Frozen reference assistant using pinned local MiniLM, answer model disabled",
+  "matched_replay": {
+    "original_pressure": {
+      "budget_bytes": 196608,
+      "active_bytes": 12000,
+      "compact": false,
+      "evidence_difference_bootstrap_order": "MnemoAI minus Plain SQLite",
+      "modes": {
+        "no_memory": {
+          "evidence": 0,
+          "conflicting_context": 0,
+          "irrelevant_unknown": 0,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 0,
+            "updated": 0,
+            "historical": 0
+          },
+          "latency_ms": {
+            "mean": 0.0006655747711192816,
+            "p50": 0.000667001586407423,
+            "p95": 0.0007909839041531086
+          },
+          "regenerations": 0
+        },
+        "plain_dense": {
+          "evidence": 0.75,
+          "conflicting_context": 1,
+          "irrelevant_unknown": 1,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 1,
+            "updated": 1,
+            "historical": 1
+          },
+          "latency_ms": {
+            "mean": 8.119948997773463,
+            "p50": 7.905354010290466,
+            "p95": 10.224666999420151
+          },
+          "regenerations": 0
+        },
+        "mnemoai_noncompact": {
+          "evidence": 0.25,
+          "conflicting_context": 0.5,
+          "irrelevant_unknown": 1,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 0,
+            "updated": 1,
+            "historical": 0
+          },
+          "latency_ms": {
+            "mean": 23.67108637772617,
+            "p50": 23.083291496732272,
+            "p95": 27.366833994165063
+          },
+          "regenerations": 0
+        }
+      },
+      "users": 8,
+      "questions_per_user": 5,
+      "paired_evidence_difference_bootstrap_95": [
+        -0.5,
+        -0.5
+      ],
+      "storage": {
+        "plain_db_bytes": 147456,
+        "durable_registry_bytes": 227840,
+        "journal_at_rest_bytes": 0,
+        "mnemo_live_bytes": 192768,
+        "plain_retained": 68,
+        "mnemo_retained": 20,
+        "mnemo_budget_rejections": 0,
+        "notes_attempted": 68,
+        "mnemo_notes_accepted": 68
+      }
+    },
+    "practical_lower_bound": {
+      "budget_bytes": 393216,
+      "active_bytes": 250000,
+      "compact": false,
+      "evidence_difference_bootstrap_order": "MnemoAI minus Plain SQLite",
+      "modes": {
+        "no_memory": {
+          "evidence": 0,
+          "conflicting_context": 0,
+          "irrelevant_unknown": 0,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 0,
+            "updated": 0,
+            "historical": 0
+          },
+          "latency_ms": {
+            "mean": 0.0006624737579841167,
+            "p50": 0.0006250047590583563,
+            "p95": 0.0008330098353326321
+          },
+          "regenerations": 0
+        },
+        "plain_dense": {
+          "evidence": 0.75,
+          "conflicting_context": 1,
+          "irrelevant_unknown": 1,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 1,
+            "updated": 1,
+            "historical": 1
+          },
+          "latency_ms": {
+            "mean": 7.7201906009577215,
+            "p50": 7.281625003088266,
+            "p95": 10.04558298154734
+          },
+          "regenerations": 0
+        },
+        "mnemoai_noncompact": {
+          "evidence": 0.75,
+          "conflicting_context": 1,
+          "irrelevant_unknown": 1,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 1,
+            "updated": 1,
+            "historical": 1
+          },
+          "latency_ms": {
+            "mean": 25.276386550831376,
+            "p50": 23.14472899888642,
+            "p95": 29.418166988762096
+          },
+          "regenerations": 0
+        }
+      },
+      "users": 8,
+      "questions_per_user": 5,
+      "paired_evidence_difference_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "storage": {
+        "plain_db_bytes": 147456,
+        "durable_registry_bytes": 425472,
+        "journal_at_rest_bytes": 0,
+        "mnemo_live_bytes": 391168,
+        "plain_retained": 68,
+        "mnemo_retained": 68,
+        "mnemo_budget_rejections": 0,
+        "notes_attempted": 68,
+        "mnemo_notes_accepted": 68
+      }
+    },
+    "default": {
+      "budget_bytes": 1600000,
+      "active_bytes": 250000,
+      "compact": false,
+      "evidence_difference_bootstrap_order": "MnemoAI minus Plain SQLite",
+      "modes": {
+        "no_memory": {
+          "evidence": 0,
+          "conflicting_context": 0,
+          "irrelevant_unknown": 0,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 0,
+            "updated": 0,
+            "historical": 0
+          },
+          "latency_ms": {
+            "mean": 0.0006209476850926876,
+            "p50": 0.0006249756552278996,
+            "p95": 0.0007920025382190943
+          },
+          "regenerations": 0
+        },
+        "plain_dense": {
+          "evidence": 0.75,
+          "conflicting_context": 1,
+          "irrelevant_unknown": 1,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 1,
+            "updated": 1,
+            "historical": 1
+          },
+          "latency_ms": {
+            "mean": 7.499991602526279,
+            "p50": 7.372916516033001,
+            "p95": 9.08058398636058
+          },
+          "regenerations": 0
+        },
+        "mnemoai_noncompact": {
+          "evidence": 0.75,
+          "conflicting_context": 1,
+          "irrelevant_unknown": 1,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 1,
+            "updated": 1,
+            "historical": 1
+          },
+          "latency_ms": {
+            "mean": 23.491303073387826,
+            "p50": 22.953437495743856,
+            "p95": 25.64441700815223
+          },
+          "regenerations": 0
+        }
+      },
+      "users": 8,
+      "questions_per_user": 5,
+      "paired_evidence_difference_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "storage": {
+        "plain_db_bytes": 147456,
+        "durable_registry_bytes": 434688,
+        "journal_at_rest_bytes": 0,
+        "mnemo_live_bytes": 401024,
+        "plain_retained": 68,
+        "mnemo_retained": 68,
+        "mnemo_budget_rejections": 0,
+        "notes_attempted": 68,
+        "mnemo_notes_accepted": 68
+      }
+    },
+    "compact_with_dormancy": {
+      "budget_bytes": 1600000,
+      "active_bytes": 12000,
+      "compact": true,
+      "evidence_difference_bootstrap_order": "MnemoAI minus Plain SQLite",
+      "modes": {
+        "no_memory": {
+          "evidence": 0,
+          "conflicting_context": 0,
+          "irrelevant_unknown": 0,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 0,
+            "updated": 0,
+            "historical": 0
+          },
+          "latency_ms": {
+            "mean": 0.0006885005859658122,
+            "p50": 0.000667001586407423,
+            "p95": 0.0008330098353326321
+          },
+          "regenerations": 0
+        },
+        "plain_dense": {
+          "evidence": 0.75,
+          "conflicting_context": 1,
+          "irrelevant_unknown": 1,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 1,
+            "updated": 1,
+            "historical": 1
+          },
+          "latency_ms": {
+            "mean": 7.5679656241845805,
+            "p50": 7.396917004371062,
+            "p95": 9.453333012061194
+          },
+          "regenerations": 0
+        },
+        "mnemoai_compact": {
+          "evidence": 0.28125,
+          "conflicting_context": 0.5,
+          "irrelevant_unknown": 1,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 0.125,
+            "updated": 1,
+            "historical": 0
+          },
+          "latency_ms": {
+            "mean": 30.215968749689637,
+            "p50": 23.1963124970207,
+            "p95": 44.6494170173537
+          },
+          "regenerations": 39
+        }
+      },
+      "users": 8,
+      "questions_per_user": 5,
+      "paired_evidence_difference_bootstrap_95": [
+        -0.5,
+        -0.40625
+      ],
+      "storage": {
+        "plain_db_bytes": 147456,
+        "durable_registry_bytes": 327680,
+        "journal_at_rest_bytes": 0,
+        "mnemo_live_bytes": 292096,
+        "plain_retained": 68,
+        "mnemo_retained": 68,
+        "mnemo_budget_rejections": 0,
+        "notes_attempted": 68,
+        "mnemo_notes_accepted": 68
+      }
+    },
+    "noncompact_with_dormancy": {
+      "budget_bytes": 1600000,
+      "active_bytes": 12000,
+      "compact": false,
+      "evidence_difference_bootstrap_order": "MnemoAI minus Plain SQLite",
+      "modes": {
+        "no_memory": {
+          "evidence": 0,
+          "conflicting_context": 0,
+          "irrelevant_unknown": 0,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 0,
+            "updated": 0,
+            "historical": 0
+          },
+          "latency_ms": {
+            "mean": 0.0006771275366190821,
+            "p50": 0.000667001586407423,
+            "p95": 0.0007920025382190943
+          },
+          "regenerations": 0
+        },
+        "plain_dense": {
+          "evidence": 0.75,
+          "conflicting_context": 1,
+          "irrelevant_unknown": 1,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 1,
+            "updated": 1,
+            "historical": 1
+          },
+          "latency_ms": {
+            "mean": 7.901749874872621,
+            "p50": 7.587416985188611,
+            "p95": 9.877125005004928
+          },
+          "regenerations": 0
+        },
+        "mnemoai_noncompact": {
+          "evidence": 0.28125,
+          "conflicting_context": 0.5,
+          "irrelevant_unknown": 1,
+          "answer_exact": null,
+          "recall_by_kind": {
+            "preference": 0,
+            "old_fact": 0.125,
+            "updated": 1,
+            "historical": 0
+          },
+          "latency_ms": {
+            "mean": 22.26366979884915,
+            "p50": 22.159916494274512,
+            "p95": 24.69404198927805
+          },
+          "regenerations": 0
+        }
+      },
+      "users": 8,
+      "questions_per_user": 5,
+      "paired_evidence_difference_bootstrap_95": [
+        -0.5,
+        -0.40625
+      ],
+      "storage": {
+        "plain_db_bytes": 147456,
+        "durable_registry_bytes": 453632,
+        "journal_at_rest_bytes": 0,
+        "mnemo_live_bytes": 418304,
+        "plain_retained": 68,
+        "mnemo_retained": 68,
+        "mnemo_budget_rejections": 0,
+        "notes_attempted": 68,
+        "mnemo_notes_accepted": 68
+      }
+    }
+  },
+  "unscored_page_allocation": {
+    "pressure": {
+      "stats": {
+        "active_index_bytes": 11228,
+        "total_sqlite_bytes": 192512,
+        "active_sessions": 7,
+        "dormant_sessions": 13,
+        "embedding_bytes": 30800,
+        "event_count": 238
+      },
+      "empty": {
+        "active_index_bytes": 0,
+        "total_sqlite_bytes": 48128,
+        "active_sessions": 0,
+        "dormant_sessions": 0,
+        "embedding_bytes": 0,
+        "event_count": 0
+      },
+      "pages": [
+        {
+          "name": "admission_state",
+          "bytes": 3072
+        },
+        {
+          "name": "api_identity",
+          "bytes": 4096
+        },
+        {
+          "name": "api_metadata",
+          "bytes": 3072
+        },
+        {
+          "name": "blobs",
+          "bytes": 11264
+        },
+        {
+          "name": "embeddings",
+          "bytes": 41984
+        },
+        {
+          "name": "events",
+          "bytes": 41984
+        },
+        {
+          "name": "fact_events",
+          "bytes": 1024
+        },
+        {
+          "name": "facts",
+          "bytes": 1024
+        },
+        {
+          "name": "keyword_index_config",
+          "bytes": 1024
+        },
+        {
+          "name": "keyword_index_data",
+          "bytes": 4096
+        },
+        {
+          "name": "keyword_index_docsize",
+          "bytes": 1024
+        },
+        {
+          "name": "keyword_index_idx",
+          "bytes": 1024
+        },
+        {
+          "name": "links",
+          "bytes": 1024
+        },
+        {
+          "name": "node_memory",
+          "bytes": 3072
+        },
+        {
+          "name": "node_status",
+          "bytes": 1024
+        },
+        {
+          "name": "nodes",
+          "bytes": 5120
+        },
+        {
+          "name": "probation",
+          "bytes": 1024
+        },
+        {
+          "name": "sessions",
+          "bytes": 4096
+        },
+        {
+          "name": "settings",
+          "bytes": 1024
+        },
+        {
+          "name": "spans",
+          "bytes": 5120
+        },
+        {
+          "name": "spans_blob",
+          "bytes": 3072
+        },
+        {
+          "name": "sqlite_autoindex_admission_state_1",
+          "bytes": 3072
+        },
+        {
+          "name": "sqlite_autoindex_api_identity_1",
+          "bytes": 3072
+        },
+        {
+          "name": "sqlite_autoindex_api_identity_2",
+          "bytes": 1024
+        },
+        {
+          "name": "sqlite_autoindex_api_metadata_1",
+          "bytes": 3072
+        },
+        {
+          "name": "sqlite_autoindex_blobs_1",
+          "bytes": 3072
+        },
+        {
+          "name": "sqlite_autoindex_embeddings_1",
+          "bytes": 3072
+        },
+        {
+          "name": "sqlite_autoindex_links_1",
+          "bytes": 1024
+        },
+        {
+          "name": "sqlite_autoindex_nodes_1",
+          "bytes": 3072
+        },
+        {
+          "name": "sqlite_autoindex_probation_1",
+          "bytes": 1024
+        },
+        {
+          "name": "sqlite_autoindex_sessions_1",
+          "bytes": 3072
+        },
+        {
+          "name": "sqlite_autoindex_settings_1",
+          "bytes": 1024
+        },
+        {
+          "name": "sqlite_autoindex_spans_1",
+          "bytes": 3072
+        },
+        {
+          "name": "sqlite_autoindex_units_1",
+          "bytes": 3072
+        },
+        {
+          "name": "sqlite_schema",
+          "bytes": 7168
+        },
+        {
+          "name": "sqlite_sequence",
+          "bytes": 1024
+        },
+        {
+          "name": "units",
+          "bytes": 6144
+        },
+        {
+          "name": "units_embedding",
+          "bytes": 3072
+        },
+        {
+          "name": "units_priority",
+          "bytes": 1024
+        },
+        {
+          "name": "units_session",
+          "bytes": 3072
+        }
+      ]
+    },
+    "default": {
+      "stats": {
+        "active_index_bytes": 109072,
+        "total_sqlite_bytes": 395264,
+        "active_sessions": 68,
+        "dormant_sessions": 0,
+        "embedding_bytes": 104720,
+        "event_count": 68
+      },
+      "empty": {
+        "active_index_bytes": 0,
+        "total_sqlite_bytes": 48128,
+        "active_sessions": 0,
+        "dormant_sessions": 0,
+        "embedding_bytes": 0,
+        "event_count": 0
+      },
+      "pages": [
+        {
+          "name": "admission_state",
+          "bytes": 7168
+        },
+        {
+          "name": "api_identity",
+          "bytes": 11264
+        },
+        {
+          "name": "api_metadata",
+          "bytes": 8192
+        },
+        {
+          "name": "blobs",
+          "bytes": 34816
+        },
+        {
+          "name": "embeddings",
+          "bytes": 140288
+        },
+        {
+          "name": "events",
+          "bytes": 13312
+        },
+        {
+          "name": "fact_events",
+          "bytes": 1024
+        },
+        {
+          "name": "facts",
+          "bytes": 1024
+        },
+        {
+          "name": "keyword_index_config",
+          "bytes": 1024
+        },
+        {
+          "name": "keyword_index_data",
+          "bytes": 14336
+        },
+        {
+          "name": "keyword_index_docsize",
+          "bytes": 1024
+        },
+        {
+          "name": "keyword_index_idx",
+          "bytes": 1024
+        },
+        {
+          "name": "links",
+          "bytes": 1024
+        },
+        {
+          "name": "node_memory",
+          "bytes": 6144
+        },
+        {
+          "name": "node_status",
+          "bytes": 1024
+        },
+        {
+          "name": "nodes",
+          "bytes": 15360
+        },
+        {
+          "name": "probation",
+          "bytes": 1024
+        },
+        {
+          "name": "sessions",
+          "bytes": 11264
+        },
+        {
+          "name": "settings",
+          "bytes": 1024
+        },
+        {
+          "name": "spans",
+          "bytes": 13312
+        },
+        {
+          "name": "spans_blob",
+          "bytes": 6144
+        },
+        {
+          "name": "sqlite_autoindex_admission_state_1",
+          "bytes": 6144
+        },
+        {
+          "name": "sqlite_autoindex_api_identity_1",
+          "bytes": 6144
+        },
+        {
+          "name": "sqlite_autoindex_api_identity_2",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_api_metadata_1",
+          "bytes": 6144
+        },
+        {
+          "name": "sqlite_autoindex_blobs_1",
+          "bytes": 6144
+        },
+        {
+          "name": "sqlite_autoindex_embeddings_1",
+          "bytes": 6144
+        },
+        {
+          "name": "sqlite_autoindex_links_1",
+          "bytes": 1024
+        },
+        {
+          "name": "sqlite_autoindex_nodes_1",
+          "bytes": 6144
+        },
+        {
+          "name": "sqlite_autoindex_probation_1",
+          "bytes": 1024
+        },
+        {
+          "name": "sqlite_autoindex_sessions_1",
+          "bytes": 6144
+        },
+        {
+          "name": "sqlite_autoindex_settings_1",
+          "bytes": 1024
+        },
+        {
+          "name": "sqlite_autoindex_spans_1",
+          "bytes": 6144
+        },
+        {
+          "name": "sqlite_autoindex_units_1",
+          "bytes": 6144
+        },
+        {
+          "name": "sqlite_schema",
+          "bytes": 8192
+        },
+        {
+          "name": "sqlite_sequence",
+          "bytes": 1024
+        },
+        {
+          "name": "units",
+          "bytes": 18432
+        },
+        {
+          "name": "units_embedding",
+          "bytes": 7168
+        },
+        {
+          "name": "units_priority",
+          "bytes": 1024
+        },
+        {
+          "name": "units_session",
+          "bytes": 6144
+        }
+      ]
+    },
+    "original_192k": {
+      "stats": {
+        "active_index_bytes": 3208,
+        "total_sqlite_bytes": 192512,
+        "active_sessions": 2,
+        "dormant_sessions": 0,
+        "embedding_bytes": 3080,
+        "event_count": 106
+      },
+      "empty": {
+        "total_sqlite_bytes": 172032
+      },
+      "pages": [
+        {
+          "name": "admission_state",
+          "bytes": 4096
+        },
+        {
+          "name": "api_identity",
+          "bytes": 4096
+        },
+        {
+          "name": "api_metadata",
+          "bytes": 4096
+        },
+        {
+          "name": "blobs",
+          "bytes": 4096
+        },
+        {
+          "name": "embeddings",
+          "bytes": 4096
+        },
+        {
+          "name": "events",
+          "bytes": 24576
+        },
+        {
+          "name": "fact_events",
+          "bytes": 4096
+        },
+        {
+          "name": "facts",
+          "bytes": 4096
+        },
+        {
+          "name": "keyword_index_config",
+          "bytes": 4096
+        },
+        {
+          "name": "keyword_index_data",
+          "bytes": 4096
+        },
+        {
+          "name": "keyword_index_docsize",
+          "bytes": 4096
+        },
+        {
+          "name": "keyword_index_idx",
+          "bytes": 4096
+        },
+        {
+          "name": "links",
+          "bytes": 4096
+        },
+        {
+          "name": "node_memory",
+          "bytes": 4096
+        },
+        {
+          "name": "node_status",
+          "bytes": 4096
+        },
+        {
+          "name": "nodes",
+          "bytes": 4096
+        },
+        {
+          "name": "probation",
+          "bytes": 4096
+        },
+        {
+          "name": "sessions",
+          "bytes": 4096
+        },
+        {
+          "name": "settings",
+          "bytes": 4096
+        },
+        {
+          "name": "spans",
+          "bytes": 4096
+        },
+        {
+          "name": "spans_blob",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_admission_state_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_api_identity_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_api_identity_2",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_api_metadata_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_blobs_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_embeddings_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_links_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_nodes_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_probation_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_sessions_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_settings_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_spans_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_autoindex_units_1",
+          "bytes": 4096
+        },
+        {
+          "name": "sqlite_schema",
+          "bytes": 12288
+        },
+        {
+          "name": "sqlite_sequence",
+          "bytes": 4096
+        },
+        {
+          "name": "units",
+          "bytes": 4096
+        },
+        {
+          "name": "units_embedding",
+          "bytes": 4096
+        },
+        {
+          "name": "units_priority",
+          "bytes": 4096
+        },
+        {
+          "name": "units_session",
+          "bytes": 4096
+        }
+      ]
+    }
+  }
+}

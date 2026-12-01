@@ -8,10 +8,12 @@ def key(text):return hashlib.sha256(text.encode('utf-8')).hexdigest()
 
 class CompactStore:
     """SQLite owns all retrievable text; shared blobs are exact, never semantic merges."""
-    def __init__(self,policy='fifo',byte_budget=None):
+    def __init__(self,policy='fifo',byte_budget=None,*,page_size=None):
         if policy not in ('fifo','length'):raise ValueError('Unknown policy')
         if byte_budget is not None and (isinstance(byte_budget,bool) or not isinstance(byte_budget,int) or byte_budget<1):raise ValueError('Invalid budget')
         self.policy=policy;self.byte_budget=byte_budget;self.db=sqlite3.connect(':memory:');self.db.row_factory=sqlite3.Row
+        if page_size == 1024:
+            self.db.execute('PRAGMA page_size=1024')
         self.db.execute('PRAGMA foreign_keys=ON')
         self.db.executescript('''
         CREATE TABLE sessions (session_key TEXT PRIMARY KEY, source_id TEXT NOT NULL, occurrence INTEGER NOT NULL, timestamp TEXT NOT NULL);

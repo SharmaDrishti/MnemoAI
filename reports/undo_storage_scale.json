@@ -1,0 +1,24 @@
+{
+  "notes_added": 240,
+  "metadata_edits": 24,
+  "history_frames": 12,
+  "warm_reopens_per_mode": 15,
+  "modes": {
+    "full": {
+      "registry_bytes": 31318016,
+      "live_bytes": 1222656,
+      "stored_history_bytes": 30004224,
+      "reopen_median_ms": 48.878541972953826,
+      "reopen_max_ms": 50.233000016305596,
+      "undo_and_redo_exact": true
+    },
+    "delta": {
+      "registry_bytes": 3801088,
+      "live_bytes": 1222656,
+      "stored_history_bytes": 2548004,
+      "reopen_median_ms": 41.91695904592052,
+      "reopen_max_ms": 47.494250000454485,
+      "undo_and_redo_exact": true
+    }
+  }
+}

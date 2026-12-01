@@ -1,0 +1,1234 @@
+{
+  "environment": {
+    "python": "3.14.2",
+    "platform": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+    "sqlite": "3.50.4",
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "numpy": "2.5.5",
+    "sentence_transformers": "5.7.0",
+    "model_answer_inference": false,
+    "runs": 5,
+    "warm_queries_per_scope": 12
+  },
+  "question": "What is my preferred drink?",
+  "implementations": {
+    "mnemoai": {
+      "status": "PASS",
+      "completed": 5,
+      "version": "0.1.0",
+      "warm_query": {
+        "n": 60,
+        "p50_ms": 23.981208010809496,
+        "p95_ms": 25.90254199458286
+      },
+      "first_query_for_each_scope_after_restart": {
+        "n": 5,
+        "p50_ms": 22.31620898237452,
+        "p95_ms": 28.309833985986188
+      },
+      "recovery": {
+        "n": 5,
+        "p50_ms": 54.01420799898915,
+        "p95_ms": 56.26312497770414
+      },
+      "embedding_only": {
+        "n": 36,
+        "p50_ms": 4.932603507768363,
+        "p95_ms": 6.062500004190952
+      },
+      "cold_model_initialization_ms": [
+        2898.548583005322,
+        1929.1639589937404,
+        1891.9115839817096
+      ],
+      "adapter_construction": {
+        "n": 15,
+        "p50_ms": 0.0439999857917428,
+        "p95_ms": 0.08845899719744921
+      },
+      "child_wall_ms": {
+        "prepare": 4792.568375007249,
+        "recover": 3030.0309160084,
+        "verify": 4513.6937080242205
+      },
+      "storage": [
+        {
+          "database_bytes": 999424,
+          "live_database_bytes": 97280,
+          "embedding_bytes": 3080,
+          "history_image_bytes": 871424,
+          "history_accounted_bytes": 874624,
+          "receipt_metadata_bytes": 878,
+          "journal_bytes": 0,
+          "files": {
+            "sessions.sqlite3": 999424
+          },
+          "total_persisted_bytes": 999424
+        },
+        {
+          "database_bytes": 999424,
+          "live_database_bytes": 97280,
+          "embedding_bytes": 3080,
+          "history_image_bytes": 871424,
+          "history_accounted_bytes": 874624,
+          "receipt_metadata_bytes": 878,
+          "journal_bytes": 0,
+          "files": {
+            "sessions.sqlite3": 999424
+          },
+          "total_persisted_bytes": 999424
+        },
+        {
+          "database_bytes": 999424,
+          "live_database_bytes": 97280,
+          "embedding_bytes": 3080,
+          "history_image_bytes": 871424,
+          "history_accounted_bytes": 874624,
+          "receipt_metadata_bytes": 878,
+          "journal_bytes": 0,
+          "files": {
+            "sessions.sqlite3": 999424
+          },
+          "total_persisted_bytes": 999424
+        },
+        {
+          "database_bytes": 999424,
+          "live_database_bytes": 97280,
+          "embedding_bytes": 3080,
+          "history_image_bytes": 871424,
+          "history_accounted_bytes": 874624,
+          "receipt_metadata_bytes": 878,
+          "journal_bytes": 0,
+          "files": {
+            "sessions.sqlite3": 999424
+          },
+          "total_persisted_bytes": 999424
+        },
+        {
+          "database_bytes": 999424,
+          "live_database_bytes": 97280,
+          "embedding_bytes": 3080,
+          "history_image_bytes": 871424,
+          "history_accounted_bytes": 874624,
+          "receipt_metadata_bytes": 878,
+          "journal_bytes": 0,
+          "files": {
+            "sessions.sqlite3": 999424
+          },
+          "total_persisted_bytes": 999424
+        }
+      ],
+      "shared_files": {},
+      "code_lines": {
+        "application_adapter": 28,
+        "scenario_repair_function": 23
+      },
+      "exemplar": {
+        "incident": {
+          "session_id": "a2ad2aa536b9411abf436a4d6f16b609",
+          "original": {
+            "version": "a2ad2aa536b9411abf436a4d6f16b609:1",
+            "memories": [
+              {
+                "id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+                "text": "My preferred drink is mango tea.",
+                "metadata": {
+                  "source": "conversation:turn-01",
+                  "actor": "user"
+                },
+                "status": "active",
+                "accessibility": 1.0,
+                "storage_strength": 0.4600000000000001,
+                "importance": 0.4,
+                "last_activation": null,
+                "recalls": 0
+              }
+            ],
+            "events": [
+              {
+                "time": "2026-11-21T23:52:33.051589+00:00",
+                "type": "memory_creation",
+                "node_id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+                "detail": {
+                  "source_id": "494533aacfa843f0b1ee6821c77ada7f"
+                }
+              }
+            ],
+            "undo_audit": [],
+            "limits": {
+              "state_version": "a2ad2aa536b9411abf436a4d6f16b609:1",
+              "can_undo": true,
+              "can_redo": false,
+              "undo_count": 1,
+              "redo_count": 0,
+              "history_bytes": 97664,
+              "history_byte_limit": 6400000,
+              "history_operation_limit": 8,
+              "audit_count": 0,
+              "last_change": "recorded",
+              "sqlite_bytes": 49152,
+              "sqlite_byte_limit": 1600000,
+              "combined_bytes": 146816,
+              "combined_byte_limit": 8000000
+            },
+            "storage": {
+              "active_index_bytes": 1604,
+              "total_sqlite_bytes": 49152,
+              "active_sessions": 1,
+              "dormant_sessions": 0,
+              "embedding_bytes": 1540,
+              "event_count": 1
+            }
+          },
+          "valid": {
+            "version": "a2ad2aa536b9411abf436a4d6f16b609:4",
+            "memories": [
+              {
+                "id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+                "text": "My preferred drink is ginger tea.",
+                "metadata": {
+                  "source": "conversation:turn-02",
+                  "actor": "user"
+                },
+                "status": "active",
+                "accessibility": 1.0,
+                "storage_strength": 0.4600000000000001,
+                "importance": 0.4,
+                "last_activation": null,
+                "recalls": 0
+              }
+            ],
+            "events": [
+              {
+                "time": "2026-11-21T23:52:33.051589+00:00",
+                "type": "memory_creation",
+                "node_id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+                "detail": {
+                  "source_id": "494533aacfa843f0b1ee6821c77ada7f"
+                }
+              },
+              {
+                "time": "2026-11-21T23:52:33.051589+00:00",
+                "type": "permanent_deletion",
+                "node_id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+                "detail": {
+                  "reason": "explicit"
+                }
+              },
+              {
+                "time": "2026-11-21T23:52:33.094254+00:00",
+                "type": "memory_creation",
+                "node_id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+                "detail": {
+                  "source_id": "31e033a2035a40f9b15d2994f52074ee"
+                }
+              }
+            ],
+            "undo_audit": [],
+            "limits": {
+              "state_version": "a2ad2aa536b9411abf436a4d6f16b609:4",
+              "can_undo": true,
+              "can_redo": false,
+              "undo_count": 4,
+              "redo_count": 0,
+              "history_bytes": 386432,
+              "history_byte_limit": 6400000,
+              "history_operation_limit": 8,
+              "audit_count": 0,
+              "last_change": "recorded",
+              "sqlite_bytes": 48128,
+              "sqlite_byte_limit": 1600000,
+              "combined_bytes": 434560,
+              "combined_byte_limit": 8000000
+            },
+            "storage": {
+              "active_index_bytes": 1604,
+              "total_sqlite_bytes": 48128,
+              "active_sessions": 1,
+              "dormant_sessions": 0,
+              "embedding_bytes": 1540,
+              "event_count": 3
+            }
+          },
+          "erroneous": {
+            "version": "a2ad2aa536b9411abf436a4d6f16b609:7",
+            "memories": [
+              {
+                "id": "328ede23929010aaa5923205da168491b8b0598c9b22988eefe98fd9f0c0cda3",
+                "text": "My preferred drink is coffee.",
+                "metadata": {
+                  "source": "import:row-07",
+                  "actor": "faulty-import"
+                },
+                "status": "active",
+                "accessibility": 1.0,
+                "storage_strength": 0.4600000000000001,
+                "importance": 0.4,
+                "last_activation": null,
+                "recalls": 0
+              }
+            ],
+            "events": [
+              {
+                "time": "2026-11-21T23:52:33.051589+00:00",
+                "type": "memory_creation",
+                "node_id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+                "detail": {
+                  "source_id": "494533aacfa843f0b1ee6821c77ada7f"
+                }
+              },
+              {
+                "time": "2026-11-21T23:52:33.051589+00:00",
+                "type": "permanent_deletion",
+                "node_id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+                "detail": {
+                  "reason": "explicit"
+                }
+              },
+              {
+                "time": "2026-11-21T23:52:33.094254+00:00",
+                "type": "memory_creation",
+                "node_id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+                "detail": {
+                  "source_id": "31e033a2035a40f9b15d2994f52074ee"
+                }
+              },
+              {
+                "time": "2026-11-21T23:52:33.115416+00:00",
+                "type": "permanent_deletion",
+                "node_id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+                "detail": {
+                  "reason": "explicit"
+                }
+              },
+              {
+                "time": "2026-11-21T23:52:33.159374+00:00",
+                "type": "memory_creation",
+                "node_id": "328ede23929010aaa5923205da168491b8b0598c9b22988eefe98fd9f0c0cda3",
+                "detail": {
+                  "source_id": "1e7a9b614dcf4245baac7ad9cf559905"
+                }
+              }
+            ],
+            "undo_audit": [],
+            "limits": {
+              "state_version": "a2ad2aa536b9411abf436a4d6f16b609:7",
+              "can_undo": true,
+              "can_redo": false,
+              "undo_count": 7,
+              "redo_count": 0,
+              "history_bytes": 674176,
+              "history_byte_limit": 6400000,
+              "history_operation_limit": 8,
+              "audit_count": 0,
+              "last_change": "recorded",
+              "sqlite_bytes": 48128,
+              "sqlite_byte_limit": 1600000,
+              "combined_bytes": 722304,
+              "combined_byte_limit": 8000000
+            },
+            "storage": {
+              "active_index_bytes": 1604,
+              "total_sqlite_bytes": 48128,
+              "active_sessions": 1,
+              "dormant_sessions": 0,
+              "embedding_bytes": 1540,
+              "event_count": 5
+            }
+          },
+          "operations": [
+            {
+              "id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+              "status": "created",
+              "replayed": false
+            },
+            {
+              "operation": "delete",
+              "transition": "delete",
+              "affected_memory_ids": [
+                "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115"
+              ],
+              "state_version": "a2ad2aa536b9411abf436a4d6f16b609:2",
+              "can_undo": true,
+              "can_redo": false,
+              "history_status": "recorded"
+            },
+            {
+              "id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+              "status": "created",
+              "replayed": false
+            },
+            {
+              "operation": "delete",
+              "transition": "delete",
+              "affected_memory_ids": [
+                "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a"
+              ],
+              "state_version": "a2ad2aa536b9411abf436a4d6f16b609:5",
+              "can_undo": true,
+              "can_redo": false,
+              "history_status": "recorded"
+            },
+            {
+              "id": "328ede23929010aaa5923205da168491b8b0598c9b22988eefe98fd9f0c0cda3",
+              "status": "created",
+              "replayed": false
+            }
+          ],
+          "host_context": [
+            {
+              "id": "328ede23929010aaa5923205da168491b8b0598c9b22988eefe98fd9f0c0cda3",
+              "text": "user: My preferred drink is coffee.",
+              "status": "active",
+              "metadata": {
+                "source": "import:row-07",
+                "actor": "faulty-import"
+              },
+              "source_spans": [
+                {
+                  "turn_index": 0,
+                  "speaker": "user",
+                  "start": 0,
+                  "end": 29,
+                  "relation": "target",
+                  "payload_start": 6,
+                  "payload_end": 35,
+                  "session_id": "1e7a9b614dcf4245baac7ad9cf559905",
+                  "occurrence": 0,
+                  "timestamp": "2026-11-21T23:52:33.159374+00:00"
+                }
+              ]
+            }
+          ],
+          "offending_event": {
+            "time": "2026-11-21T23:52:33.159374+00:00",
+            "type": "memory_creation",
+            "node_id": "328ede23929010aaa5923205da168491b8b0598c9b22988eefe98fd9f0c0cda3",
+            "detail": {
+              "source_id": "1e7a9b614dcf4245baac7ad9cf559905"
+            }
+          },
+          "other_user_id": "0292e2c8deaf92c505f5185fec9a557fd9fcca802504f6bb86674a57817a3435",
+          "before_bad_search_version": "a2ad2aa536b9411abf436a4d6f16b609:6",
+          "search_undo_required": true
+        },
+        "repair": {
+          "operations": [
+            {
+              "operation": "undo",
+              "transition": "search",
+              "affected_memory_ids": [],
+              "state_version": "a2ad2aa536b9411abf436a4d6f16b609:8",
+              "can_undo": true,
+              "can_redo": true,
+              "history_status": "undo"
+            },
+            {
+              "operation": "undo",
+              "transition": "add",
+              "affected_memory_ids": [
+                "328ede23929010aaa5923205da168491b8b0598c9b22988eefe98fd9f0c0cda3"
+              ],
+              "state_version": "a2ad2aa536b9411abf436a4d6f16b609:9",
+              "can_undo": true,
+              "can_redo": true,
+              "history_status": "undo"
+            },
+            {
+              "operation": "undo",
+              "transition": "delete",
+              "affected_memory_ids": [
+                "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a"
+              ],
+              "state_version": "a2ad2aa536b9411abf436a4d6f16b609:10",
+              "can_undo": true,
+              "can_redo": true,
+              "history_status": "undo"
+            }
+          ],
+          "recovery_ms": 56.26312497770414,
+          "host_context": [
+            {
+              "id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+              "text": "user: My preferred drink is ginger tea.",
+              "status": "active",
+              "metadata": {
+                "source": "conversation:turn-02",
+                "actor": "user"
+              },
+              "source_spans": [
+                {
+                  "turn_index": 0,
+                  "speaker": "user",
+                  "start": 0,
+                  "end": 33,
+                  "relation": "target",
+                  "payload_start": 6,
+                  "payload_end": 39,
+                  "session_id": "31e033a2035a40f9b15d2994f52074ee",
+                  "occurrence": 0,
+                  "timestamp": "2026-11-21T23:52:33.094254+00:00"
+                }
+              ]
+            }
+          ],
+          "restored": {
+            "version": "a2ad2aa536b9411abf436a4d6f16b609:11",
+            "memories": [
+              {
+                "id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+                "text": "My preferred drink is ginger tea.",
+                "metadata": {
+                  "source": "conversation:turn-02",
+                  "actor": "user"
+                },
+                "status": "active",
+                "accessibility": 1.0,
+                "storage_strength": 0.4600000000000001,
+                "importance": 0.4,
+                "last_activation": null,
+                "recalls": 0
+              }
+            ],
+            "events": [
+              {
+                "time": "2026-11-21T23:52:33.051589+00:00",
+                "type": "memory_creation",
+                "node_id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+                "detail": {
+                  "source_id": "494533aacfa843f0b1ee6821c77ada7f"
+                }
+              },
+              {
+                "time": "2026-11-21T23:52:33.051589+00:00",
+                "type": "permanent_deletion",
+                "node_id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+                "detail": {
+                  "reason": "explicit"
+                }
+              },
+              {
+                "time": "2026-11-21T23:52:33.094254+00:00",
+                "type": "memory_creation",
+                "node_id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+                "detail": {
+                  "source_id": "31e033a2035a40f9b15d2994f52074ee"
+                }
+              }
+            ],
+            "undo_audit": [
+              {
+                "operation": "undo",
+                "transition": "search",
+                "state_version": "a2ad2aa536b9411abf436a4d6f16b609:8",
+                "timestamp": "2026-11-21T23:52:36.840051+00:00"
+              },
+              {
+                "operation": "undo",
+                "transition": "add",
+                "state_version": "a2ad2aa536b9411abf436a4d6f16b609:9",
+                "timestamp": "2026-11-21T23:52:36.860779+00:00"
+              },
+              {
+                "operation": "undo",
+                "transition": "delete",
+                "state_version": "a2ad2aa536b9411abf436a4d6f16b609:10",
+                "timestamp": "2026-11-21T23:52:36.877673+00:00"
+              }
+            ],
+            "limits": {
+              "state_version": "a2ad2aa536b9411abf436a4d6f16b609:11",
+              "can_undo": true,
+              "can_redo": false,
+              "undo_count": 5,
+              "redo_count": 0,
+              "history_bytes": 483328,
+              "history_byte_limit": 6400000,
+              "history_operation_limit": 8,
+              "audit_count": 3,
+              "last_change": "recorded",
+              "sqlite_bytes": 48128,
+              "sqlite_byte_limit": 1600000,
+              "combined_bytes": 531456,
+              "combined_byte_limit": 8000000
+            },
+            "storage": {
+              "active_index_bytes": 1604,
+              "total_sqlite_bytes": 48128,
+              "active_sessions": 1,
+              "dormant_sessions": 0,
+              "embedding_bytes": 1540,
+              "event_count": 3
+            }
+          }
+        },
+        "verified": {
+          "persisted": {
+            "version": "a2ad2aa536b9411abf436a4d6f16b609:12",
+            "memories": [
+              {
+                "id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+                "text": "My preferred drink is ginger tea.",
+                "metadata": {
+                  "source": "conversation:turn-02",
+                  "actor": "user"
+                },
+                "status": "active",
+                "accessibility": 1.0,
+                "storage_strength": 0.4600000000000001,
+                "importance": 0.4,
+                "last_activation": null,
+                "recalls": 0
+              }
+            ],
+            "events": [
+              {
+                "time": "2026-11-21T23:52:33.051589+00:00",
+                "type": "memory_creation",
+                "node_id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+                "detail": {
+                  "source_id": "494533aacfa843f0b1ee6821c77ada7f"
+                }
+              },
+              {
+                "time": "2026-11-21T23:52:33.051589+00:00",
+                "type": "permanent_deletion",
+                "node_id": "a9e28c274b4dfcfd73babf24428146d5d858a199dc2defa42da3bd3b6d84a115",
+                "detail": {
+                  "reason": "explicit"
+                }
+              },
+              {
+                "time": "2026-11-21T23:52:33.094254+00:00",
+                "type": "memory_creation",
+                "node_id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+                "detail": {
+                  "source_id": "31e033a2035a40f9b15d2994f52074ee"
+                }
+              }
+            ],
+            "undo_audit": [
+              {
+                "operation": "undo",
+                "transition": "search",
+                "state_version": "a2ad2aa536b9411abf436a4d6f16b609:8",
+                "timestamp": "2026-11-21T23:52:36.840051+00:00"
+              },
+              {
+                "operation": "undo",
+                "transition": "add",
+                "state_version": "a2ad2aa536b9411abf436a4d6f16b609:9",
+                "timestamp": "2026-11-21T23:52:36.860779+00:00"
+              },
+              {
+                "operation": "undo",
+                "transition": "delete",
+                "state_version": "a2ad2aa536b9411abf436a4d6f16b609:10",
+                "timestamp": "2026-11-21T23:52:36.877673+00:00"
+              }
+            ],
+            "limits": {
+              "state_version": "a2ad2aa536b9411abf436a4d6f16b609:12",
+              "can_undo": true,
+              "can_redo": false,
+              "undo_count": 6,
+              "redo_count": 0,
+              "history_bytes": 579840,
+              "history_byte_limit": 6400000,
+              "history_operation_limit": 8,
+              "audit_count": 3,
+              "last_change": "recorded",
+              "sqlite_bytes": 48128,
+              "sqlite_byte_limit": 1600000,
+              "combined_bytes": 627968,
+              "combined_byte_limit": 8000000
+            },
+            "storage": {
+              "active_index_bytes": 1604,
+              "total_sqlite_bytes": 48128,
+              "active_sessions": 1,
+              "dormant_sessions": 0,
+              "embedding_bytes": 1540,
+              "event_count": 3
+            }
+          },
+          "reopened_version": "a2ad2aa536b9411abf436a4d6f16b609:11",
+          "first_query_after_restart_ms": 28.309833985986188,
+          "host_context": [
+            {
+              "id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+              "text": "user: My preferred drink is ginger tea.",
+              "status": "active",
+              "metadata": {
+                "source": "conversation:turn-02",
+                "actor": "user"
+              },
+              "source_spans": [
+                {
+                  "turn_index": 0,
+                  "speaker": "user",
+                  "start": 0,
+                  "end": 33,
+                  "relation": "target",
+                  "payload_start": 6,
+                  "payload_end": 39,
+                  "session_id": "31e033a2035a40f9b15d2994f52074ee",
+                  "occurrence": 0,
+                  "timestamp": "2026-11-21T23:52:33.094254+00:00"
+                }
+              ]
+            }
+          ],
+          "isolated_context": [
+            {
+              "id": "0292e2c8deaf92c505f5185fec9a557fd9fcca802504f6bb86674a57817a3435",
+              "text": "user: My preferred drink is rooibos.",
+              "status": "active",
+              "metadata": {
+                "source": "conversation:turn-03",
+                "actor": "other-user"
+              },
+              "source_spans": [
+                {
+                  "turn_index": 0,
+                  "speaker": "user",
+                  "start": 0,
+                  "end": 30,
+                  "relation": "target",
+                  "payload_start": 6,
+                  "payload_end": 36,
+                  "session_id": "4cc02237489f4c4a96240ae54d402aa7",
+                  "occurrence": 0,
+                  "timestamp": "2026-11-21T23:52:33.227607+00:00"
+                }
+              ]
+            }
+          ],
+          "correction_retry": {
+            "id": "2c3c8caf93c0e9e020895430572de59188b36a4327f3aaa85699a91d0bc4449a",
+            "status": "created",
+            "replayed": true
+          },
+          "bad_retry": {
+            "id": "328ede23929010aaa5923205da168491b8b0598c9b22988eefe98fd9f0c0cda3",
+            "status": "created",
+            "replayed": true
+          },
+          "storage": {
+            "database_bytes": 999424,
+            "live_database_bytes": 97280,
+            "embedding_bytes": 3080,
+            "history_image_bytes": 871424,
+            "history_accounted_bytes": 874624,
+            "receipt_metadata_bytes": 878,
+            "journal_bytes": 0
+          },
+          "files": {
+            "sessions.sqlite3": 999424
+          }
+        }
+      }
+    },
+    "sqlite": {
+      "status": "PASS",
+      "completed": 5,
+      "version": "3.50.4",
+      "warm_query": {
+        "n": 60,
+        "p50_ms": 5.399624482379295,
+        "p95_ms": 5.969916994217783
+      },
+      "first_query_for_each_scope_after_restart": {
+        "n": 5,
+        "p50_ms": 5.6378329754807055,
+        "p95_ms": 9.88412500009872
+      },
+      "recovery": {
+        "n": 5,
+        "p50_ms": 5.324249999830499,
+        "p95_ms": 11.985666991677135
+      },
+      "embedding_only": {
+        "n": 36,
+        "p50_ms": 4.8344590031774715,
+        "p95_ms": 5.550209025386721
+      },
+      "cold_model_initialization_ms": [
+        1915.682958002435,
+        1916.6451249911916,
+        2032.2826249757782
+      ],
+      "adapter_construction": {
+        "n": 15,
+        "p50_ms": 0.1593329943716526,
+        "p95_ms": 1.698041014606133
+      },
+      "child_wall_ms": {
+        "prepare": 2808.82579201716,
+        "recover": 2619.2259580129758,
+        "verify": 3157.981332973577
+      },
+      "storage": [
+        {
+          "database_bytes": 28672,
+          "embedding_bytes": 3072,
+          "free_page_bytes": 0,
+          "audit_payload_bytes": 1221,
+          "retry_payload_bytes": 872,
+          "files": {
+            "reference.sqlite3": 28672
+          },
+          "total_persisted_bytes": 28672
+        },
+        {
+          "database_bytes": 28672,
+          "embedding_bytes": 3072,
+          "free_page_bytes": 0,
+          "audit_payload_bytes": 1221,
+          "retry_payload_bytes": 872,
+          "files": {
+            "reference.sqlite3": 28672
+          },
+          "total_persisted_bytes": 28672
+        },
+        {
+          "database_bytes": 28672,
+          "embedding_bytes": 3072,
+          "free_page_bytes": 0,
+          "audit_payload_bytes": 1221,
+          "retry_payload_bytes": 872,
+          "files": {
+            "reference.sqlite3": 28672
+          },
+          "total_persisted_bytes": 28672
+        },
+        {
+          "database_bytes": 28672,
+          "embedding_bytes": 3072,
+          "free_page_bytes": 0,
+          "audit_payload_bytes": 1221,
+          "retry_payload_bytes": 872,
+          "files": {
+            "reference.sqlite3": 28672
+          },
+          "total_persisted_bytes": 28672
+        },
+        {
+          "database_bytes": 28672,
+          "embedding_bytes": 3072,
+          "free_page_bytes": 0,
+          "audit_payload_bytes": 1221,
+          "retry_payload_bytes": 872,
+          "files": {
+            "reference.sqlite3": 28672
+          },
+          "total_persisted_bytes": 28672
+        }
+      ],
+      "shared_files": {},
+      "code_lines": {
+        "application_adapter": 80,
+        "scenario_repair_function": 12
+      },
+      "exemplar": {
+        "incident": {
+          "operations": [
+            {
+              "id": "dc932075b60247149f315d9c2b705859",
+              "version": 1,
+              "replayed": false
+            },
+            {
+              "id": "dc932075b60247149f315d9c2b705859",
+              "version": 2,
+              "replayed": false
+            },
+            {
+              "id": "dc932075b60247149f315d9c2b705859",
+              "version": 3,
+              "replayed": false
+            }
+          ],
+          "erroneous": {
+            "version": 3,
+            "memories": [
+              {
+                "id": "dc932075b60247149f315d9c2b705859",
+                "text": "My preferred drink is coffee.",
+                "metadata": {
+                  "source": "import:row-07",
+                  "actor": "faulty-import"
+                }
+              }
+            ],
+            "events": [
+              {
+                "scope": "fictional-user",
+                "version": 1,
+                "time": "2026-11-21T23:52:44.373411+00:00",
+                "operation": "write",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": null,
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is mango tea.",
+                  "metadata": {
+                    "source": "conversation:turn-01",
+                    "actor": "user"
+                  }
+                }
+              },
+              {
+                "scope": "fictional-user",
+                "version": 2,
+                "time": "2026-11-21T23:52:44.384638+00:00",
+                "operation": "write",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is mango tea.",
+                  "metadata": {
+                    "source": "conversation:turn-01",
+                    "actor": "user"
+                  }
+                },
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is ginger tea.",
+                  "metadata": {
+                    "source": "conversation:turn-02",
+                    "actor": "user"
+                  }
+                }
+              },
+              {
+                "scope": "fictional-user",
+                "version": 3,
+                "time": "2026-11-21T23:52:44.396109+00:00",
+                "operation": "write",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is ginger tea.",
+                  "metadata": {
+                    "source": "conversation:turn-02",
+                    "actor": "user"
+                  }
+                },
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is coffee.",
+                  "metadata": {
+                    "source": "import:row-07",
+                    "actor": "faulty-import"
+                  }
+                }
+              }
+            ]
+          },
+          "offending_event": {
+            "scope": "fictional-user",
+            "version": 3,
+            "time": "2026-11-21T23:52:44.396109+00:00",
+            "operation": "write",
+            "memory_id": "dc932075b60247149f315d9c2b705859",
+            "before": {
+              "id": "dc932075b60247149f315d9c2b705859",
+              "text": "My preferred drink is ginger tea.",
+              "metadata": {
+                "source": "conversation:turn-02",
+                "actor": "user"
+              }
+            },
+            "after": {
+              "id": "dc932075b60247149f315d9c2b705859",
+              "text": "My preferred drink is coffee.",
+              "metadata": {
+                "source": "import:row-07",
+                "actor": "faulty-import"
+              }
+            }
+          },
+          "host_context": [
+            {
+              "id": "dc932075b60247149f315d9c2b705859",
+              "text": "My preferred drink is coffee.",
+              "metadata": {
+                "source": "import:row-07",
+                "actor": "faulty-import"
+              }
+            }
+          ]
+        },
+        "repair": {
+          "operations": [
+            {
+              "id": "dc932075b60247149f315d9c2b705859",
+              "version": 4,
+              "replayed": false
+            }
+          ],
+          "recovery_ms": 11.985666991677135,
+          "host_context": [
+            {
+              "id": "dc932075b60247149f315d9c2b705859",
+              "text": "My preferred drink is ginger tea.",
+              "metadata": {
+                "source": "conversation:turn-02",
+                "actor": "user"
+              }
+            }
+          ],
+          "restored": {
+            "version": 4,
+            "memories": [
+              {
+                "id": "dc932075b60247149f315d9c2b705859",
+                "text": "My preferred drink is ginger tea.",
+                "metadata": {
+                  "source": "conversation:turn-02",
+                  "actor": "user"
+                }
+              }
+            ],
+            "events": [
+              {
+                "scope": "fictional-user",
+                "version": 1,
+                "time": "2026-11-21T23:52:44.373411+00:00",
+                "operation": "write",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": null,
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is mango tea.",
+                  "metadata": {
+                    "source": "conversation:turn-01",
+                    "actor": "user"
+                  }
+                }
+              },
+              {
+                "scope": "fictional-user",
+                "version": 2,
+                "time": "2026-11-21T23:52:44.384638+00:00",
+                "operation": "write",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is mango tea.",
+                  "metadata": {
+                    "source": "conversation:turn-01",
+                    "actor": "user"
+                  }
+                },
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is ginger tea.",
+                  "metadata": {
+                    "source": "conversation:turn-02",
+                    "actor": "user"
+                  }
+                }
+              },
+              {
+                "scope": "fictional-user",
+                "version": 3,
+                "time": "2026-11-21T23:52:44.396109+00:00",
+                "operation": "write",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is ginger tea.",
+                  "metadata": {
+                    "source": "conversation:turn-02",
+                    "actor": "user"
+                  }
+                },
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is coffee.",
+                  "metadata": {
+                    "source": "import:row-07",
+                    "actor": "faulty-import"
+                  }
+                }
+              },
+              {
+                "scope": "fictional-user",
+                "version": 4,
+                "time": "2026-11-21T23:52:47.187339+00:00",
+                "operation": "restore",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is coffee.",
+                  "metadata": {
+                    "source": "import:row-07",
+                    "actor": "faulty-import"
+                  }
+                },
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is ginger tea.",
+                  "metadata": {
+                    "source": "conversation:turn-02",
+                    "actor": "user"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "verified": {
+          "persisted": {
+            "version": 4,
+            "memories": [
+              {
+                "id": "dc932075b60247149f315d9c2b705859",
+                "text": "My preferred drink is ginger tea.",
+                "metadata": {
+                  "source": "conversation:turn-02",
+                  "actor": "user"
+                }
+              }
+            ],
+            "events": [
+              {
+                "scope": "fictional-user",
+                "version": 1,
+                "time": "2026-11-21T23:52:44.373411+00:00",
+                "operation": "write",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": null,
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is mango tea.",
+                  "metadata": {
+                    "source": "conversation:turn-01",
+                    "actor": "user"
+                  }
+                }
+              },
+              {
+                "scope": "fictional-user",
+                "version": 2,
+                "time": "2026-11-21T23:52:44.384638+00:00",
+                "operation": "write",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is mango tea.",
+                  "metadata": {
+                    "source": "conversation:turn-01",
+                    "actor": "user"
+                  }
+                },
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is ginger tea.",
+                  "metadata": {
+                    "source": "conversation:turn-02",
+                    "actor": "user"
+                  }
+                }
+              },
+              {
+                "scope": "fictional-user",
+                "version": 3,
+                "time": "2026-11-21T23:52:44.396109+00:00",
+                "operation": "write",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is ginger tea.",
+                  "metadata": {
+                    "source": "conversation:turn-02",
+                    "actor": "user"
+                  }
+                },
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is coffee.",
+                  "metadata": {
+                    "source": "import:row-07",
+                    "actor": "faulty-import"
+                  }
+                }
+              },
+              {
+                "scope": "fictional-user",
+                "version": 4,
+                "time": "2026-11-21T23:52:47.187339+00:00",
+                "operation": "restore",
+                "memory_id": "dc932075b60247149f315d9c2b705859",
+                "before": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is coffee.",
+                  "metadata": {
+                    "source": "import:row-07",
+                    "actor": "faulty-import"
+                  }
+                },
+                "after": {
+                  "id": "dc932075b60247149f315d9c2b705859",
+                  "text": "My preferred drink is ginger tea.",
+                  "metadata": {
+                    "source": "conversation:turn-02",
+                    "actor": "user"
+                  }
+                }
+              }
+            ]
+          },
+          "reopened_version": 4,
+          "correction_retry": {
+            "id": "dc932075b60247149f315d9c2b705859",
+            "version": 2,
+            "replayed": true
+          },
+          "bad_retry": {
+            "id": "dc932075b60247149f315d9c2b705859",
+            "version": 3,
+            "replayed": true
+          },
+          "host_context": [
+            {
+              "id": "dc932075b60247149f315d9c2b705859",
+              "text": "My preferred drink is ginger tea.",
+              "metadata": {
+                "source": "conversation:turn-02",
+                "actor": "user"
+              }
+            }
+          ],
+          "first_query_after_restart_ms": 9.88412500009872,
+          "isolated_context": [
+            {
+              "id": "1dff0c27ce144c77a6e69d7cd3c36753",
+              "text": "My preferred drink is rooibos.",
+              "metadata": {
+                "source": "conversation:turn-03",
+                "actor": "other-user"
+              }
+            }
+          ],
+          "storage": {
+            "database_bytes": 28672,
+            "embedding_bytes": 3072,
+            "free_page_bytes": 0,
+            "audit_payload_bytes": 1221,
+            "retry_payload_bytes": 872
+          },
+          "files": {
+            "reference.sqlite3": 28672
+          }
+        }
+      }
+    },
+    "mem0": {
+      "status": "NOT RUN",
+      "reason": "mem0ai is absent from this Python environment"
+    }
+  }
+}

@@ -13,6 +13,7 @@ from datetime import datetime
 from pathlib import Path
 import numpy as np
 from .importance import importance_features, semantic_importance
+from .operations import BudgetError
 from .reversible import ReversibleConfig, ReversibleMemory
 from .temporal import TemporalFactStore
 
@@ -38,14 +39,15 @@ class CognitiveConfig(ReversibleConfig):
 
 class CognitiveMemory(ReversibleMemory):
     """Optional compact dormant vectors, probation and explicit temporal facts."""
-    def __init__(self, config, encoder):
+    def __init__(self, config, encoder, *, page_size=None):
         self.encoder = encoder
         self._pending = None
+        self.configure_regeneration_cache(0)
         self.regeneration_count = 0
         self.regeneration_seconds = 0.0
         self.regeneration_peak_bytes = 0
         self.regeneration_candidate_bytes = 0
-        super().__init__(config)
+        super().__init__(config, page_size=page_size)
         self.db.executescript('''
         CREATE TABLE admission_state (memory_id TEXT PRIMARY KEY REFERENCES units(memory_id) ON DELETE CASCADE,
             last_touch INTEGER NOT NULL, use_count INTEGER NOT NULL DEFAULT 0);
@@ -69,7 +71,7 @@ class CognitiveMemory(ReversibleMemory):
             self.temporal=None
         self.db.commit()
         if config.total_bytes is not None and self.store.physical_bytes()>config.total_bytes:
-            self.close();raise ValueError('Total budget cannot fit Stage C schema')
+            self.close();raise BudgetError('Total budget cannot fit Stage C schema')
 
     @classmethod
     def restore(cls,path,config,encoder):
@@ -179,17 +181,79 @@ class CognitiveMemory(ReversibleMemory):
         self._event('embedding_regeneration',memory_id,seconds=elapsed,temporary_bytes=len(blob))
         return blob
 
-    def _rows(self,status=None,ids=None,*,regenerate=True):
-        rows=super()._rows(status=status,ids=ids)
+    def configure_regeneration_cache(self, limit):
+        self.regeneration_cache_limit = limit
+        self.clear_regeneration_cache()
+
+    def clear_regeneration_cache(self):
+        self._regeneration_cache = {}
+        self._regeneration_cache_hits = 0
+
+    @staticmethod
+    def _cache_charge(identity, blob):
+        return len(identity.encode('utf-8')) + len(blob) + 32 + 256
+
+    def regeneration_cache_status(self):
+        return {
+            'byte_limit': self.regeneration_cache_limit,
+            'bytes': sum(self._cache_charge(identity, blob)
+                         for identity, (_, blob) in self._regeneration_cache.items()),
+            'entries': len(self._regeneration_cache),
+            'hits': self._regeneration_cache_hits,
+        }
+
+    def _recover_cached(self, missing):
+        # Only the current bounded candidate set can retain vectors.
+        cache = self._regeneration_cache
+        candidates = {row['memory_id'] for row in missing}
+        for identity in tuple(cache):
+            if identity not in candidates:
+                del cache[identity]
+        used = self.regeneration_cache_status()['bytes']
+        for row in missing:
+            identity = row['memory_id']
+            digest = hashlib.sha256(row['payload'].encode('utf-8')).digest()
+            previous = cache.get(identity)
+            if previous is not None and previous[0] == digest:
+                row['embedding'] = previous[1]
+                self._regeneration_cache_hits += 1
+                continue
+            if previous is not None:
+                used -= self._cache_charge(identity, previous[1])
+                del cache[identity]
+            row['embedding'] = self._encode(row['payload'], identity)
+            charge = self._cache_charge(identity, row['embedding'])
+            if used + charge <= self.regeneration_cache_limit:
+                cache[identity] = (digest, row['embedding'])
+                used += charge
+
+    def _rows(self, status=None, ids=None, *, regenerate=True):
+        rows = super()._rows(status=status, ids=ids)
         if regenerate:
-            for row in rows:
-                if len(row['embedding'])==0:row['embedding']=self._encode(row['payload'],row['memory_id'])
+            missing = [row for row in rows if not row['embedding']]
+            if ids is not None and self.regeneration_cache_limit:
+                self._recover_cached(missing)
+            else:
+                for row in missing:
+                    row['embedding'] = self._encode(row['payload'], row['memory_id'])
         return rows
 
-    def search(self,query,vector):
-        self.regeneration_count=0;self.regeneration_seconds=0.0;self.regeneration_peak_bytes=0;self.regeneration_candidate_bytes=0
-        result=super().search(query,vector)
-        result.update(regeneration_count=self.regeneration_count,regeneration_seconds=self.regeneration_seconds,
+    def search(self, query, vector):
+        self.regeneration_count = 0
+        self.regeneration_seconds = 0.0
+        self.regeneration_peak_bytes = 0
+        self.regeneration_candidate_bytes = 0
+        self._regeneration_cache_hits = 0
+        result = super().search(query, vector)
+        if self._regeneration_cache:
+            cache = self._regeneration_cache
+            placeholders = ','.join('?' for _ in cache)
+            retained = {row[0] for row in self.db.execute(
+                f'SELECT memory_id FROM units WHERE memory_id IN ({placeholders})', tuple(cache))}
+            for identity in tuple(cache):
+                if identity not in retained:
+                    del cache[identity]
+        result.update(regeneration_count=self.regeneration_count, regeneration_seconds=self.regeneration_seconds,
                       regeneration_peak_bytes=self.regeneration_peak_bytes,
                       regeneration_candidate_bytes=self.regeneration_candidate_bytes)
         return result

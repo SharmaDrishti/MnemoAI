@@ -1,0 +1,1265 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "training_examples": 60,
+  "accounts": 8,
+  "notes_per_account": 64,
+  "active_bytes": 12000,
+  "priority_threshold": 0.6,
+  "budgets": {
+    "196608": {
+      "modes": {
+        "fifo": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.365874891343992,
+                "p50": 6.259479006985202,
+                "p95": 7.879165990743786
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.040385371306911,
+                "p50": 6.232708488823846,
+                "p95": 6.419875018764287
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.314796759397723,
+                "p50": 6.447958498029038,
+                "p95": 7.621875032782555
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.249598882277496,
+                "p50": 5.721458030166104,
+                "p95": 10.048249969258904
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.779578248620965,
+                "p50": 5.681374983396381,
+                "p95": 6.930832983925939
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.150046830589417,
+            "p50": 5.951187515165657,
+            "p95": 7.621875032782555
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 186752,
+          "max_live_sqlite_bytes": 187392,
+          "max_live_sqlite_bytes_after_search": 188416,
+          "mean_embedding_bytes": 19448,
+          "mean_notes_retained": 29,
+          "rejected_writes": 0
+        },
+        "word_cues": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "removed": 7,
+                "dormant": 1
+              },
+              "found": 1,
+              "first_result": 1,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.275239378737751,
+                "p50": 6.338729028357193,
+                "p95": 7.163957983721048
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "removed": 7,
+                "dormant": 1
+              },
+              "found": 1,
+              "first_result": 1,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.128552122390829,
+                "p50": 6.094020995078608,
+                "p95": 7.1616669883951545
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.023270987498108,
+                "p50": 5.961770977592096,
+                "p95": 6.655375007539988
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "removed": 7,
+                "dormant": 1
+              },
+              "found": 1,
+              "first_result": 1,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.77865113154985,
+                "p50": 5.837458505993709,
+                "p95": 6.318667030427605
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.678895875462331,
+                "p50": 5.7090210320893675,
+                "p95": 6.167999992612749
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 5.976921899127774,
+            "p50": 5.972916522296146,
+            "p95": 6.655375007539988
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 186880,
+          "max_live_sqlite_bytes": 187392,
+          "max_live_sqlite_bytes_after_search": 188416,
+          "mean_embedding_bytes": 19448,
+          "mean_notes_retained": 29,
+          "rejected_writes": 0
+        },
+        "classifier": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "removed": 2,
+                "dormant": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.2060883865342475,
+                "p50": 6.352354044793174,
+                "p95": 6.543833005707711
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "removed": 4,
+                "dormant": 4
+              },
+              "found": 4,
+              "first_result": 4,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.0221718667889945,
+                "p50": 6.04210450546816,
+                "p95": 6.572374957613647
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.19118725444423,
+                "p50": 6.284728995524347,
+                "p95": 7.09304102929309
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.1450365028576925,
+                "p50": 5.817687488161027,
+                "p95": 8.768500003498048
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.737145751481876,
+                "p50": 5.818478966830298,
+                "p95": 5.9364589978940785
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.060325952421408,
+            "p50": 5.928958504227921,
+            "p95": 6.903083005454391
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 186496,
+          "max_live_sqlite_bytes": 187392,
+          "max_live_sqlite_bytes_after_search": 188416,
+          "mean_embedding_bytes": 19448,
+          "mean_notes_retained": 29,
+          "rejected_writes": 0
+        },
+        "classifier_with_reserve": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "removed": 2,
+                "dormant": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.5597656212048605,
+                "p50": 6.315750011708587,
+                "p95": 8.559790963772684
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "removed": 4,
+                "dormant": 4
+              },
+              "found": 4,
+              "first_result": 4,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.345718888042029,
+                "p50": 6.197708513354883,
+                "p95": 7.557042001280934
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.3280259928433225,
+                "p50": 6.1603539797943085,
+                "p95": 8.252665982581675
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.968557241430972,
+                "p50": 6.009583477862179,
+                "p95": 6.548875011503696
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.06117687857477,
+                "p50": 5.710791505407542,
+                "p95": 8.599541033618152
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.252648924419191,
+            "p50": 6.096583500038832,
+            "p95": 8.252665982581675
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 186496,
+          "max_live_sqlite_bytes": 187392,
+          "max_live_sqlite_bytes_after_search": 188416,
+          "mean_embedding_bytes": 19448,
+          "mean_notes_retained": 29,
+          "rejected_writes": 0
+        }
+      },
+      "changes_from_fifo": {
+        "word_cues": {
+          "lasting": {
+            "hit_gained": 1,
+            "first_gained": 1
+          },
+          "open_commitment": {
+            "hit_gained": 1,
+            "first_gained": 1
+          },
+          "ordinary_early": {},
+          "ordinary_later": {
+            "hit_lost": 7,
+            "first_lost": 7
+          },
+          "recent": {}
+        },
+        "classifier": {
+          "lasting": {
+            "hit_gained": 6,
+            "first_gained": 6
+          },
+          "open_commitment": {
+            "hit_gained": 4,
+            "first_gained": 4
+          },
+          "ordinary_early": {},
+          "ordinary_later": {},
+          "recent": {}
+        },
+        "classifier_with_reserve": {
+          "lasting": {
+            "hit_gained": 6,
+            "first_gained": 6
+          },
+          "open_commitment": {
+            "hit_gained": 4,
+            "first_gained": 4
+          },
+          "ordinary_early": {},
+          "ordinary_later": {},
+          "recent": {}
+        }
+      },
+      "median_classifier_ms_per_note": {
+        "classifier": 0.014458026271313429,
+        "classifier_with_reserve": 0.01462499494664371
+      },
+      "mean_notes_displaced_from_fifo": {
+        "word_cues": 3.875,
+        "classifier": 1.25,
+        "classifier_with_reserve": 1.25
+      },
+      "flagged_by_note_group": {
+        "classifier": {
+          "lasting": 6,
+          "open_commitment": 4,
+          "ordinary_early": 0,
+          "ordinary_later": 3,
+          "recent": 0,
+          "background": 0
+        },
+        "classifier_with_reserve": {
+          "lasting": 6,
+          "open_commitment": 4,
+          "ordinary_early": 0,
+          "ordinary_later": 3,
+          "recent": 0,
+          "background": 0
+        }
+      }
+    },
+    "327680": {
+      "modes": {
+        "fifo": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.806156248785555,
+                "p50": 6.772979017114267,
+                "p95": 7.27437500609085
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 7.2912292525870726,
+                "p50": 6.58697949256748,
+                "p95": 12.97074998728931
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.6963018689421006,
+                "p50": 6.836770480731502,
+                "p95": 7.918249990325421
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.375640630722046,
+                "p50": 6.435896008042619,
+                "p95": 7.059833966195583
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.459453004936222,
+                "p50": 6.219124508788809,
+                "p95": 8.072750002611428
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.725756201194599,
+            "p50": 6.527354009449482,
+            "p95": 7.918249990325421
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 291840,
+          "max_live_sqlite_bytes": 296960,
+          "max_live_sqlite_bytes_after_search": 296960,
+          "mean_embedding_bytes": 33238,
+          "mean_notes_retained": 64,
+          "rejected_writes": 0
+        },
+        "word_cues": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 7.053135115711484,
+                "p50": 6.89387449529022,
+                "p95": 8.911500044632703
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.733942500432022,
+                "p50": 6.824666517786682,
+                "p95": 7.240790990181267
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.927052003447898,
+                "p50": 7.006625004578382,
+                "p95": 7.786416041199118
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.5633647463982925,
+                "p50": 6.3964794971980155,
+                "p95": 7.429374963976443
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.252572748053353,
+                "p50": 6.107646011514589,
+                "p95": 7.0498749846592546
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.70601342280861,
+            "p50": 6.777124508516863,
+            "p95": 7.660500006750226
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 290688,
+          "max_live_sqlite_bytes": 291840,
+          "max_live_sqlite_bytes_after_search": 291840,
+          "mean_embedding_bytes": 33238,
+          "mean_notes_retained": 64,
+          "rejected_writes": 0
+        },
+        "classifier": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.911874996148981,
+                "p50": 7.033563015284017,
+                "p95": 7.8356669982895255
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.6788643671316095,
+                "p50": 6.699041492538527,
+                "p95": 7.207457965705544
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.778187627787702,
+                "p50": 6.789917009882629,
+                "p95": 7.520500046666712
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.411021247913595,
+                "p50": 6.304021488176659,
+                "p95": 6.979833997320384
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.182119621371385,
+                "p50": 6.011687510181218,
+                "p95": 6.699499965179712
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.5924135720706545,
+            "p50": 6.597791507374495,
+            "p95": 7.316708972211927
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 290816,
+          "max_live_sqlite_bytes": 292864,
+          "max_live_sqlite_bytes_after_search": 292864,
+          "mean_embedding_bytes": 33238,
+          "mean_notes_retained": 64,
+          "rejected_writes": 0
+        },
+        "classifier_with_reserve": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.765723999706097,
+                "p50": 6.732333480613306,
+                "p95": 7.541334023699164
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.588958502106834,
+                "p50": 6.701125006657094,
+                "p95": 7.038041017949581
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.619875013711862,
+                "p50": 6.664187530986965,
+                "p95": 7.179917010944337
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.267109238251578,
+                "p50": 6.27287503448315,
+                "p95": 6.621457985602319
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.22157275211066,
+                "p50": 6.115499971201643,
+                "p95": 6.701666046865284
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.492647901177406,
+            "p50": 6.404458021279424,
+            "p95": 7.179917010944337
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 291840,
+          "max_live_sqlite_bytes": 296960,
+          "max_live_sqlite_bytes_after_search": 296960,
+          "mean_embedding_bytes": 33238,
+          "mean_notes_retained": 64,
+          "rejected_writes": 0
+        }
+      },
+      "changes_from_fifo": {
+        "word_cues": {
+          "lasting": {},
+          "open_commitment": {},
+          "ordinary_early": {},
+          "ordinary_later": {},
+          "recent": {}
+        },
+        "classifier": {
+          "lasting": {},
+          "open_commitment": {},
+          "ordinary_early": {},
+          "ordinary_later": {},
+          "recent": {}
+        },
+        "classifier_with_reserve": {
+          "lasting": {},
+          "open_commitment": {},
+          "ordinary_early": {},
+          "ordinary_later": {},
+          "recent": {}
+        }
+      },
+      "median_classifier_ms_per_note": {
+        "classifier": 0.012750038877129555,
+        "classifier_with_reserve": 0.012665987014770508
+      },
+      "mean_notes_displaced_from_fifo": {
+        "word_cues": 0,
+        "classifier": 0,
+        "classifier_with_reserve": 0
+      },
+      "flagged_by_note_group": {
+        "classifier": {
+          "lasting": 6,
+          "open_commitment": 4,
+          "ordinary_early": 0,
+          "ordinary_later": 3,
+          "recent": 0,
+          "background": 0
+        },
+        "classifier_with_reserve": {
+          "lasting": 6,
+          "open_commitment": 4,
+          "ordinary_early": 0,
+          "ordinary_later": 3,
+          "recent": 0,
+          "background": 0
+        }
+      }
+    }
+  },
+  "many_priority_notes": {
+    "196608": {
+      "modes": {
+        "fifo": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.134525880042929,
+                "p50": 6.131895526777953,
+                "p95": 6.56104099471122
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.019244632625487,
+                "p50": 6.111603986937553,
+                "p95": 6.411415990442038
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.044255365850404,
+                "p50": 6.129563000285998,
+                "p95": 6.575374980457127
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.6967396376421675,
+                "p50": 5.6738540006335825,
+                "p95": 5.946417048107833
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.629135135677643,
+                "p50": 5.689375015208498,
+                "p95": 5.99283300107345
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 5.904780130367726,
+            "p50": 5.904604506213218,
+            "p95": 6.4199999906122684
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 186368,
+          "max_live_sqlite_bytes": 186368,
+          "max_live_sqlite_bytes_after_search": 187392,
+          "mean_embedding_bytes": 19448,
+          "mean_notes_retained": 29,
+          "rejected_writes": 0
+        },
+        "word_cues": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "removed": 7,
+                "dormant": 1
+              },
+              "found": 1,
+              "first_result": 1,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 7.592385751195252,
+                "p50": 6.261667003855109,
+                "p95": 17.128875013440847
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "removed": 7,
+                "dormant": 1
+              },
+              "found": 1,
+              "first_result": 1,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.485130135843065,
+                "p50": 6.218708032974973,
+                "p95": 9.38000000314787
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.059093626390677,
+                "p50": 5.988937016809359,
+                "p95": 6.644707988016307
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.8872134977718815,
+                "p50": 5.7422709942329675,
+                "p95": 6.906458002049476
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.647406251227949,
+                "p50": 5.668271012837067,
+                "p95": 6.219665985554457
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.334245852485765,
+            "p50": 6.059312494471669,
+            "p95": 6.906458002049476
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 186368,
+          "max_live_sqlite_bytes": 186368,
+          "max_live_sqlite_bytes_after_search": 187392,
+          "mean_embedding_bytes": 19448,
+          "mean_notes_retained": 29,
+          "rejected_writes": 0
+        },
+        "classifier": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "removed": 3,
+                "dormant": 5
+              },
+              "found": 5,
+              "first_result": 5,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.359265637001954,
+                "p50": 6.089354021241888,
+                "p95": 8.785750018432736
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "removed": 5,
+                "dormant": 3
+              },
+              "found": 3,
+              "first_result": 3,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.247572622669395,
+                "p50": 6.030937016475946,
+                "p95": 8.013290993403643
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.970520753180608,
+                "p50": 5.870562483323738,
+                "p95": 7.296374998986721
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "removed": 5,
+                "dormant": 3
+              },
+              "found": 3,
+              "first_result": 3,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.670958118571434,
+                "p50": 5.690749501809478,
+                "p95": 6.1416669632308185
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.6424322465318255,
+                "p50": 5.656791996443644,
+                "p95": 6.193457986228168
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 5.978149875591043,
+            "p50": 5.878458498045802,
+            "p95": 7.296374998986721
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 192000,
+          "max_live_sqlite_bytes": 196608,
+          "max_live_sqlite_bytes_after_search": 196608,
+          "mean_embedding_bytes": 19694.25,
+          "mean_notes_retained": 29.625,
+          "rejected_writes": 0
+        },
+        "classifier_with_reserve": {
+          "cases": {
+            "lasting": {
+              "queries": 8,
+              "status": {
+                "removed": 4,
+                "dormant": 4
+              },
+              "found": 4,
+              "first_result": 4,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.22902087343391,
+                "p50": 6.230750004760921,
+                "p95": 6.719707977026701
+              }
+            },
+            "open_commitment": {
+              "queries": 8,
+              "status": {
+                "removed": 7,
+                "dormant": 1
+              },
+              "found": 1,
+              "first_result": 1,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.033255376678426,
+                "p50": 6.010187498759478,
+                "p95": 6.5141249797306955
+              }
+            },
+            "ordinary_early": {
+              "queries": 8,
+              "status": {
+                "removed": 8
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.969499754428398,
+                "p50": 6.068562011932954,
+                "p95": 6.405833002645522
+              }
+            },
+            "ordinary_later": {
+              "queries": 8,
+              "status": {
+                "dormant": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.773453005531337,
+                "p50": 5.7176460104528815,
+                "p95": 6.280832982156426
+              }
+            },
+            "recent": {
+              "queries": 8,
+              "status": {
+                "active": 8
+              },
+              "found": 8,
+              "first_result": 8,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.5837084946688265,
+                "p50": 5.524249980226159,
+                "p95": 6.099332997109741
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 5.9177875009481795,
+            "p50": 5.89722950826399,
+            "p95": 6.405833002645522
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 188928,
+          "max_live_sqlite_bytes": 196608,
+          "max_live_sqlite_bytes_after_search": 196608,
+          "mean_embedding_bytes": 19595.75,
+          "mean_notes_retained": 29.375,
+          "rejected_writes": 0
+        }
+      },
+      "changes_from_fifo": {
+        "word_cues": {
+          "lasting": {
+            "hit_gained": 1,
+            "first_gained": 1
+          },
+          "open_commitment": {
+            "hit_gained": 1,
+            "first_gained": 1
+          },
+          "ordinary_early": {},
+          "ordinary_later": {
+            "hit_lost": 8,
+            "first_lost": 8
+          },
+          "recent": {}
+        },
+        "classifier": {
+          "lasting": {
+            "hit_gained": 5,
+            "first_gained": 5
+          },
+          "open_commitment": {
+            "hit_gained": 3,
+            "first_gained": 3
+          },
+          "ordinary_early": {},
+          "ordinary_later": {
+            "hit_lost": 5,
+            "first_lost": 5
+          },
+          "recent": {}
+        },
+        "classifier_with_reserve": {
+          "lasting": {
+            "hit_gained": 4,
+            "first_gained": 4
+          },
+          "open_commitment": {
+            "hit_gained": 1,
+            "first_gained": 1
+          },
+          "ordinary_early": {},
+          "ordinary_later": {},
+          "recent": {}
+        }
+      },
+      "median_classifier_ms_per_note": {
+        "classifier": 0.014334014849737287,
+        "classifier_with_reserve": 0.014333490980789065
+      },
+      "mean_notes_displaced_from_fifo": {
+        "word_cues": 7.5,
+        "classifier": 13.875,
+        "classifier_with_reserve": 9.625
+      },
+      "flagged_by_note_group": {
+        "classifier": {
+          "lasting": 6,
+          "open_commitment": 4,
+          "ordinary_early": 0,
+          "ordinary_later": 3,
+          "recent": 0,
+          "background": 295
+        },
+        "classifier_with_reserve": {
+          "lasting": 6,
+          "open_commitment": 4,
+          "ordinary_early": 0,
+          "ordinary_later": 3,
+          "recent": 0,
+          "background": 295
+        }
+      }
+    }
+  }
+}

@@ -9,7 +9,7 @@ description = "Resource-efficient reversible long-term memory for AI agents"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["numpy>=1.24,<3", "sentence-transformers>=3,<6"]
 
 [tool.setuptools.packages.find]

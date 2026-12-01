@@ -1,0 +1,88 @@
+{
+  "development_indices": [
+    65,
+    66,
+    67,
+    68
+  ],
+  "active_bytes": 250000,
+  "live_sqlite_bytes": 1200000,
+  "probe_live_sqlite_bytes": 196608,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "modes": {
+    "fifo": {
+      "histories": 4,
+      "with_expected_sources": 4,
+      "evidence_sources": 6,
+      "retained_evidence": 5,
+      "returned_evidence": 5,
+      "first_source_is_evidence": 4,
+      "max_live_sqlite_bytes": 1199104,
+      "mean_search_ms": 6.0967497556703165,
+      "priority_exclusions": 0
+    },
+    "classifier": {
+      "histories": 4,
+      "with_expected_sources": 4,
+      "evidence_sources": 6,
+      "retained_evidence": 5,
+      "returned_evidence": 5,
+      "first_source_is_evidence": 3,
+      "max_live_sqlite_bytes": 1195008,
+      "mean_search_ms": 6.801823008572683,
+      "priority_exclusions": 0
+    },
+    "classifier_with_reserve": {
+      "histories": 4,
+      "with_expected_sources": 4,
+      "evidence_sources": 6,
+      "retained_evidence": 5,
+      "returned_evidence": 5,
+      "first_source_is_evidence": 3,
+      "max_live_sqlite_bytes": 1191936,
+      "mean_search_ms": 6.793645748985,
+      "priority_exclusions": 0
+    },
+    "classifier_with_diversity": {
+      "histories": 4,
+      "with_expected_sources": 4,
+      "evidence_sources": 6,
+      "retained_evidence": 5,
+      "returned_evidence": 5,
+      "first_source_is_evidence": 3,
+      "max_live_sqlite_bytes": 1191936,
+      "mean_search_ms": 7.124426745576784,
+      "priority_exclusions": 0
+    }
+  },
+  "distinct_similar_notes": {
+    "important_distinct_facts": 3,
+    "minimum_pair_similarity": 0.8633259252126976,
+    "modes": {
+      "fifo": {
+        "retained": 0,
+        "found": 0,
+        "first": 0,
+        "classified_high": 0
+      },
+      "classifier": {
+        "retained": 3,
+        "found": 3,
+        "first": 3,
+        "classified_high": 3
+      },
+      "classifier_with_reserve": {
+        "retained": 3,
+        "found": 3,
+        "first": 3,
+        "classified_high": 3
+      },
+      "classifier_with_diversity": {
+        "retained": 2,
+        "found": 2,
+        "first": 2,
+        "classified_high": 3
+      }
+    }
+  }
+}

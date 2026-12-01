@@ -1,0 +1,414 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "repetitions_per_query": 12,
+  "history_frames": 2,
+  "live_budget_bytes": 20000000,
+  "active_budget_bytes": 12000,
+  "results": {
+    "64": {
+      "stock": {
+        "registry_bytes": 1896448,
+        "live_bytes": 375808,
+        "stored_history_bytes": 1498112,
+        "reopen_ms": {
+          "mean": 4.935045159072615,
+          "p50": 4.565812472719699,
+          "p95": 8.791500004008412
+        },
+        "query": {
+          "dated": {
+            "whole_ms": {
+              "mean": 11.156121496848451,
+              "p50": 10.640395514201373,
+              "p95": 16.50445896666497
+            }
+          },
+          "ordinary": {
+            "whole_ms": {
+              "mean": 10.41634366750562,
+              "p50": 10.391937481472269,
+              "p95": 10.831542022060603
+            }
+          }
+        },
+        "rss_peak_before_encoder_bytes": 452083712,
+        "rss_peak_after_encoder_bytes": 474218496,
+        "rss_peak_workload_bytes": 565067776,
+        "dated_query_ranked_expected_first": false,
+        "ordinary_query_ranked_expected_first": true
+      },
+      "combined_previous": {
+        "registry_bytes": 438272,
+        "live_bytes": 292864,
+        "stored_history_bytes": 126444,
+        "reopen_ms": {
+          "mean": 7.509670006887366,
+          "p50": 6.294374994467944,
+          "p95": 18.922707997262478
+        },
+        "query": {
+          "dated": {
+            "whole_ms": {
+              "mean": 16.485333243811812,
+              "p50": 14.45454198983498,
+              "p95": 28.79362495150417
+            },
+            "engine_ms": {
+              "mean": 1.5332534142847483,
+              "p50": 1.19545852066949,
+              "p95": 4.9490410019643605
+            },
+            "ordering_ms": {
+              "mean": 0.04852783846824119,
+              "p50": 0.043895532144233584,
+              "p95": 0.0790830235928297
+            }
+          },
+          "ordinary": {
+            "whole_ms": {
+              "mean": 17.43525675071093,
+              "p50": 13.766562537057325,
+              "p95": 25.70204099174589
+            },
+            "engine_ms": {
+              "mean": 1.3454305056560163,
+              "p50": 1.0094790195580572,
+              "p95": 4.4948330032639205
+            },
+            "ordering_ms": {
+              "mean": 0.08910765366939206,
+              "p50": 0.08785398676991463,
+              "p95": 0.11895899660885334
+            }
+          }
+        },
+        "rss_peak_before_encoder_bytes": 458457088,
+        "rss_peak_after_encoder_bytes": 479461376,
+        "rss_peak_workload_bytes": 573014016,
+        "dated_query_ranked_expected_first": false,
+        "ordinary_query_ranked_expected_first": true
+      },
+      "combined_dated": {
+        "registry_bytes": 438272,
+        "live_bytes": 292864,
+        "stored_history_bytes": 126444,
+        "reopen_ms": {
+          "mean": 5.6060484203044325,
+          "p50": 5.502520507434383,
+          "p95": 6.61658396711573
+        },
+        "query": {
+          "dated": {
+            "whole_ms": {
+              "mean": 12.486725667258725,
+              "p50": 12.359791493508965,
+              "p95": 14.942875015549362
+            },
+            "engine_ms": {
+              "mean": 1.0933472658507526,
+              "p50": 1.0861670307349414,
+              "p95": 1.186917012091726
+            },
+            "ordering_ms": {
+              "mean": 0.1297983108088374,
+              "p50": 0.12835400411859155,
+              "p95": 0.14812394510954618
+            }
+          },
+          "ordinary": {
+            "whole_ms": {
+              "mean": 12.114423419310091,
+              "p50": 12.077457999112085,
+              "p95": 12.491790985222906
+            },
+            "engine_ms": {
+              "mean": 0.8946145001876479,
+              "p50": 0.8912500052247196,
+              "p95": 0.9395829983986914
+            },
+            "ordering_ms": {
+              "mean": 0.08392034214921296,
+              "p50": 0.08449997403658926,
+              "p95": 0.0932500115595758
+            }
+          }
+        },
+        "rss_peak_before_encoder_bytes": 450527232,
+        "rss_peak_after_encoder_bytes": 475725824,
+        "rss_peak_workload_bytes": 561168384,
+        "dated_query_ranked_expected_first": true,
+        "ordinary_query_ranked_expected_first": true
+      }
+    },
+    "256": {
+      "stock": {
+        "registry_bytes": 6955008,
+        "live_bytes": 1385472,
+        "stored_history_bytes": 5536768,
+        "reopen_ms": {
+          "mean": 12.031256832415238,
+          "p50": 12.067228992236778,
+          "p95": 12.607332959305495
+        },
+        "query": {
+          "dated": {
+            "whole_ms": {
+              "mean": 19.75443758419715,
+              "p50": 19.301750522572547,
+              "p95": 25.753000052645802
+            }
+          },
+          "ordinary": {
+            "whole_ms": {
+              "mean": 18.736722083607066,
+              "p50": 18.902395997429267,
+              "p95": 19.32829205179587
+            }
+          }
+        },
+        "rss_peak_before_encoder_bytes": 445399040,
+        "rss_peak_after_encoder_bytes": 471941120,
+        "rss_peak_workload_bytes": 637059072,
+        "dated_query_ranked_expected_first": false,
+        "ordinary_query_ranked_expected_first": true
+      },
+      "combined_previous": {
+        "registry_bytes": 1294336,
+        "live_bytes": 1009664,
+        "stored_history_bytes": 263168,
+        "reopen_ms": {
+          "mean": 15.278461670580631,
+          "p50": 15.138499496970326,
+          "p95": 16.650750010740012
+        },
+        "query": {
+          "dated": {
+            "whole_ms": {
+              "mean": 24.458579753021088,
+              "p50": 24.333667010068893,
+              "p95": 26.052207977045327
+            },
+            "engine_ms": {
+              "mean": 3.1167360672649616,
+              "p50": 3.1234579801093787,
+              "p95": 3.1965409871190786
+            },
+            "ordering_ms": {
+              "mean": 0.0409341009799391,
+              "p50": 0.040437502320855856,
+              "p95": 0.04425103543326259
+            }
+          },
+          "ordinary": {
+            "whole_ms": {
+              "mean": 24.24606950080488,
+              "p50": 24.15979150100611,
+              "p95": 25.035582948476076
+            },
+            "engine_ms": {
+              "mean": 3.0301494019416473,
+              "p50": 3.026478982064873,
+              "p95": 3.0820840038359165
+            },
+            "ordering_ms": {
+              "mean": 0.07320460281334817,
+              "p50": 0.07164600538089871,
+              "p95": 0.08699903264641762
+            }
+          }
+        },
+        "rss_peak_before_encoder_bytes": 451182592,
+        "rss_peak_after_encoder_bytes": 472219648,
+        "rss_peak_workload_bytes": 605782016,
+        "dated_query_ranked_expected_first": false,
+        "ordinary_query_ranked_expected_first": true
+      },
+      "combined_dated": {
+        "registry_bytes": 1294336,
+        "live_bytes": 1009664,
+        "stored_history_bytes": 263168,
+        "reopen_ms": {
+          "mean": 14.980805746745318,
+          "p50": 14.973874989664182,
+          "p95": 15.29154204763472
+        },
+        "query": {
+          "dated": {
+            "whole_ms": {
+              "mean": 24.08401725794344,
+              "p50": 24.069291510386392,
+              "p95": 24.352084030397236
+            },
+            "engine_ms": {
+              "mean": 3.0616529984399676,
+              "p50": 3.044937999220565,
+              "p95": 3.171917051076889
+            },
+            "ordering_ms": {
+              "mean": 0.21921501320321113,
+              "p50": 0.21802104311063886,
+              "p95": 0.23695803247392178
+            }
+          },
+          "ordinary": {
+            "whole_ms": {
+              "mean": 23.94722924994615,
+              "p50": 23.735166992992163,
+              "p95": 25.545707962010056
+            },
+            "engine_ms": {
+              "mean": 2.9674063310570395,
+              "p50": 2.9580624832306057,
+              "p95": 3.0454169609583914
+            },
+            "ordering_ms": {
+              "mean": 0.08016316375384729,
+              "p50": 0.07956300396472216,
+              "p95": 0.08433300536125898
+            }
+          }
+        },
+        "rss_peak_before_encoder_bytes": 450560000,
+        "rss_peak_after_encoder_bytes": 475545600,
+        "rss_peak_workload_bytes": 605863936,
+        "dated_query_ranked_expected_first": true,
+        "ordinary_query_ranked_expected_first": true
+      }
+    },
+    "768": {
+      "stock": {
+        "registry_bytes": 20819968,
+        "live_bytes": 4162560,
+        "stored_history_bytes": 16594944,
+        "reopen_ms": {
+          "mean": 35.53480906703044,
+          "p50": 34.19752049376257,
+          "p95": 47.454957966692746
+        },
+        "query": {
+          "dated": {
+            "whole_ms": {
+              "mean": 43.53459374882126,
+              "p50": 43.42366650234908,
+              "p95": 47.587874985765666
+            }
+          },
+          "ordinary": {
+            "whole_ms": {
+              "mean": 43.77500684252785,
+              "p50": 42.18535398831591,
+              "p95": 63.20983299519867
+            }
+          }
+        },
+        "rss_peak_before_encoder_bytes": 452247552,
+        "rss_peak_after_encoder_bytes": 470941696,
+        "rss_peak_workload_bytes": 684081152,
+        "dated_query_ranked_expected_first": false,
+        "ordinary_query_ranked_expected_first": true
+      },
+      "combined_previous": {
+        "registry_bytes": 3575808,
+        "live_bytes": 2997248,
+        "stored_history_bytes": 549980,
+        "reopen_ms": {
+          "mean": 43.989635334583,
+          "p50": 43.49164545419626,
+          "p95": 50.571208994369954
+        },
+        "query": {
+          "dated": {
+            "whole_ms": {
+              "mean": 61.0074861663937,
+              "p50": 60.20491701201536,
+              "p95": 65.56841701967642
+            },
+            "engine_ms": {
+              "mean": 8.51769800162098,
+              "p50": 8.52870848029852,
+              "p95": 8.821041963528842
+            },
+            "ordering_ms": {
+              "mean": 0.04617000619570414,
+              "p50": 0.04443747457116842,
+              "p95": 0.05725002847611904
+            }
+          },
+          "ordinary": {
+            "whole_ms": {
+              "mean": 61.67775683085589,
+              "p50": 61.15583298378624,
+              "p95": 68.77833296312019
+            },
+            "engine_ms": {
+              "mean": 8.629260497400537,
+              "p50": 8.448312990367413,
+              "p95": 10.58395899599418
+            },
+            "ordering_ms": {
+              "mean": 0.08196159615181386,
+              "p50": 0.08127049659378827,
+              "p95": 0.09487400529906154
+            }
+          }
+        },
+        "rss_peak_before_encoder_bytes": 453738496,
+        "rss_peak_after_encoder_bytes": 474349568,
+        "rss_peak_workload_bytes": 720961536,
+        "dated_query_ranked_expected_first": false,
+        "ordinary_query_ranked_expected_first": true
+      },
+      "combined_dated": {
+        "registry_bytes": 3575808,
+        "live_bytes": 2997248,
+        "stored_history_bytes": 549980,
+        "reopen_ms": {
+          "mean": 46.08288191957399,
+          "p50": 44.792542001232505,
+          "p95": 54.464332992210984
+        },
+        "query": {
+          "dated": {
+            "whole_ms": {
+              "mean": 62.43658691528253,
+              "p50": 61.48816700442694,
+              "p95": 70.38674998329952
+            },
+            "engine_ms": {
+              "mean": 8.726128580747172,
+              "p50": 8.618687512353063,
+              "p95": 9.80558298761025
+            },
+            "ordering_ms": {
+              "mean": 0.49905907750750583,
+              "p50": 0.4962709790561348,
+              "p95": 0.5322920042090118
+            }
+          },
+          "ordinary": {
+            "whole_ms": {
+              "mean": 62.47915625378179,
+              "p50": 63.074792007682845,
+              "p95": 66.94241700461134
+            },
+            "engine_ms": {
+              "mean": 8.56326391415981,
+              "p50": 8.491979504469782,
+              "p95": 9.48862498626113
+            },
+            "ordering_ms": {
+              "mean": 0.09861816458093624,
+              "p50": 0.09577101445756853,
+              "p95": 0.13312505325302482
+            }
+          }
+        },
+        "rss_peak_before_encoder_bytes": 451526656,
+        "rss_peak_after_encoder_bytes": 472350720,
+        "rss_peak_workload_bytes": 744357888,
+        "dated_query_ranked_expected_first": true,
+        "ordinary_query_ranked_expected_first": true
+      }
+    }
+  }
+}

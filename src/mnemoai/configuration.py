@@ -4,6 +4,7 @@ This is a configuration helper, not a new memory implementation. The caller
 must choose real storage budgets and provide the encoder to CognitiveMemory.
 """
 from dataclasses import replace
+from .operations import BudgetError
 from .cognitive import CognitiveConfig
 
 
@@ -38,22 +39,30 @@ class ConfigurableMemory:
             raise ValueError('archive_policy must be fifo or strength')
 
         class SelectedMemory(CognitiveMemory):
+            def _reclaim_for_budget(self):
+                # VACUUM alone keeps FTS segments and obsolete entries.
+                self.db.execute("INSERT INTO keyword_index(keyword_index) VALUES ('optimize')")
+                self.db.commit()
+                self.db.execute('VACUUM')
+
             def _enforce_total(self):
-                if archive_policy=='strength':
-                    return super()._enforce_total()
-                cap=self.config.total_bytes
-                if cap is None or self.store.physical_bytes()<=cap:return
-                self.db.commit();self.db.execute('VACUUM')
-                while self.store.physical_bytes()>cap:
-                    row=self.db.execute('''SELECT n.node_id FROM nodes n JOIN units u ON u.memory_id=n.memory_id
-                        WHERE n.is_session=1 ORDER BY (n.status='active'),u.seq LIMIT 1''').fetchone()
+                cap = self.config.total_bytes
+                if cap is None or self.store.physical_bytes() <= cap:
+                    return
+                self._reclaim_for_budget()
+                order = 'n.storage_strength,u.seq' if archive_policy == 'strength' else 'u.seq'
+                while self.store.physical_bytes() > cap:
+                    row = self.db.execute("""SELECT n.node_id FROM nodes n JOIN units u ON u.memory_id=n.memory_id
+                        WHERE n.is_session=1 ORDER BY (n.status='active'), """ + order + ' LIMIT 1').fetchone()
                     if row is None:
                         self.db.execute("INSERT INTO keyword_index(keyword_index) VALUES ('delete-all')")
-                        self.db.commit();self.db.execute('VACUUM')
-                        if self.store.physical_bytes()<=cap:return
-                        raise RuntimeError('Total budget cannot fit mandatory metadata and events')
-                    self._delete(row['node_id'],'total_storage_pressure')
-                    self.db.execute('VACUUM')
+                        self.db.commit()
+                        self.db.execute('VACUUM')
+                        if self.store.physical_bytes() <= cap:
+                            return
+                        raise BudgetError('The total budget cannot fit retained metadata and events')
+                    self._delete(row['node_id'], 'total_storage_pressure')
+                    self._reclaim_for_budget()
 
             def _demote(self, memory_id, reason):
                 if reversible:
@@ -92,4 +101,4 @@ class ConfigurableMemory:
                         'final_ranking_seconds':0.0,'event_budget_seconds':0.0,'regeneration_count':0,
                         'regeneration_seconds':0.0,'regeneration_peak_bytes':0,'regeneration_candidate_bytes':0}
 
-        return SelectedMemory(config,encoder)
+        return SelectedMemory(config, encoder, page_size=1024)

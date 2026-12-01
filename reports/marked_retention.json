@@ -1,0 +1,402 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "accounts": 6,
+  "notes_per_account": 64,
+  "active_bytes": 12000,
+  "budgets": {
+    "196608": {
+      "modes": {
+        "fifo": {
+          "cases": {
+            "marked_old": {
+              "queries": 6,
+              "status": {
+                "removed": 6
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.879631818970665,
+                "p50": 6.025749986292794,
+                "p95": 6.306874973233789
+              }
+            },
+            "unmarked_old": {
+              "queries": 6,
+              "status": {
+                "removed": 6
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.94013900263235,
+                "p50": 5.949104524916038,
+                "p95": 6.275042018387467
+              }
+            },
+            "unmarked_recent": {
+              "queries": 6,
+              "status": {
+                "active": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.477764003444463,
+                "p50": 5.444958485895768,
+                "p95": 6.079250015318394
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 5.765844941682492,
+            "p50": 5.808874993817881,
+            "p95": 6.306874973233789
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 185344,
+          "max_live_sqlite_bytes": 185344,
+          "max_live_sqlite_bytes_after_search": 186368,
+          "mean_embedding_bytes": 19448,
+          "mean_notes_retained": 29,
+          "rejected_writes": 0
+        },
+        "marked_archive": {
+          "cases": {
+            "marked_old": {
+              "queries": 6,
+              "status": {
+                "dormant": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.036062346538529,
+                "p50": 6.0939580143895,
+                "p95": 6.4873750088736415
+              }
+            },
+            "unmarked_old": {
+              "queries": 6,
+              "status": {
+                "removed": 6
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.024375160147126,
+                "p50": 6.018396001309156,
+                "p95": 6.225291988812387
+              }
+            },
+            "unmarked_recent": {
+              "queries": 6,
+              "status": {
+                "active": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.590159669130419,
+                "p50": 5.614479014184326,
+                "p95": 6.182832992635667
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 5.883532391938691,
+            "p50": 5.975167005090043,
+            "p95": 6.4873750088736415
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 186197.33333333334,
+          "max_live_sqlite_bytes": 186368,
+          "max_live_sqlite_bytes_after_search": 187392,
+          "mean_embedding_bytes": 19448,
+          "mean_notes_retained": 29,
+          "rejected_writes": 0
+        },
+        "marked_active_and_archive": {
+          "cases": {
+            "marked_old": {
+              "queries": 6,
+              "status": {
+                "active": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.924201667464028,
+                "p50": 5.894166970392689,
+                "p95": 6.800917035434395
+              }
+            },
+            "unmarked_old": {
+              "queries": 6,
+              "status": {
+                "removed": 6
+              },
+              "found": 0,
+              "first_result": 0,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.006263662129641,
+                "p50": 6.139208533568308,
+                "p95": 6.338416947983205
+              }
+            },
+            "unmarked_recent": {
+              "queries": 6,
+              "status": {
+                "active": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 5.790965321163337,
+                "p50": 5.7553334918338805,
+                "p95": 6.095582968555391
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 5.907143550252335,
+            "p50": 5.8980624889954925,
+            "p95": 6.800917035434395
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 185173.33333333334,
+          "max_live_sqlite_bytes": 185344,
+          "max_live_sqlite_bytes_after_search": 186368,
+          "mean_embedding_bytes": 19448,
+          "mean_notes_retained": 29,
+          "rejected_writes": 0
+        }
+      },
+      "changes_from_fifo": {
+        "marked_archive": {
+          "marked_old": {
+            "hit_gained": 6,
+            "first_gained": 6
+          },
+          "unmarked_old": {},
+          "unmarked_recent": {}
+        },
+        "marked_active_and_archive": {
+          "marked_old": {
+            "hit_gained": 6,
+            "first_gained": 6
+          },
+          "unmarked_old": {},
+          "unmarked_recent": {}
+        }
+      },
+      "mean_unmarked_notes_displaced_from_fifo": {
+        "marked_archive": 2,
+        "marked_active_and_archive": 2
+      }
+    },
+    "327680": {
+      "modes": {
+        "fifo": {
+          "cases": {
+            "marked_old": {
+              "queries": 6,
+              "status": {
+                "dormant": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.742895658438404,
+                "p50": 6.70902049751021,
+                "p95": 7.545874977950007
+              }
+            },
+            "unmarked_old": {
+              "queries": 6,
+              "status": {
+                "dormant": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.588715167405705,
+                "p50": 6.441874516895041,
+                "p95": 7.231124967802316
+              }
+            },
+            "unmarked_recent": {
+              "queries": 6,
+              "status": {
+                "active": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.153319331739719,
+                "p50": 6.092458497732878,
+                "p95": 6.76779099740088
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.494976719194609,
+            "p50": 6.441874516895041,
+            "p95": 7.545874977950007
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 290304,
+          "max_live_sqlite_bytes": 290816,
+          "max_live_sqlite_bytes_after_search": 290816,
+          "mean_embedding_bytes": 33238,
+          "mean_notes_retained": 64,
+          "rejected_writes": 0
+        },
+        "marked_archive": {
+          "cases": {
+            "marked_old": {
+              "queries": 6,
+              "status": {
+                "dormant": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.933249824214727,
+                "p50": 6.880749977426603,
+                "p95": 8.275541011244059
+              }
+            },
+            "unmarked_old": {
+              "queries": 6,
+              "status": {
+                "dormant": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.531979180484389,
+                "p50": 6.655708508333191,
+                "p95": 6.751000008080155
+              }
+            },
+            "unmarked_recent": {
+              "queries": 6,
+              "status": {
+                "active": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.135361162402357,
+                "p50": 6.197833514306694,
+                "p95": 6.531041988637298
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.533530055700491,
+            "p50": 6.4102500036824495,
+            "p95": 8.275541011244059
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 291157.3333333333,
+          "max_live_sqlite_bytes": 293888,
+          "max_live_sqlite_bytes_after_search": 293888,
+          "mean_embedding_bytes": 33238,
+          "mean_notes_retained": 64,
+          "rejected_writes": 0
+        },
+        "marked_active_and_archive": {
+          "cases": {
+            "marked_old": {
+              "queries": 6,
+              "status": {
+                "active": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.2748749915044755,
+                "p50": 6.28199998755008,
+                "p95": 6.758874980732799
+              }
+            },
+            "unmarked_old": {
+              "queries": 6,
+              "status": {
+                "dormant": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.489965337095782,
+                "p50": 6.426249979995191,
+                "p95": 6.921457999851555
+              }
+            },
+            "unmarked_recent": {
+              "queries": 6,
+              "status": {
+                "active": 6
+              },
+              "found": 6,
+              "first_result": 6,
+              "retained_but_missed": 0,
+              "latency_ms": {
+                "mean": 6.0018193228946375,
+                "p50": 6.034958001691848,
+                "p95": 6.456916977185756
+              }
+            }
+          },
+          "overall_latency_ms": {
+            "mean": 6.255553217164965,
+            "p50": 6.255875021452084,
+            "p95": 6.921457999851555
+          },
+          "regenerations": 0,
+          "mean_live_sqlite_bytes": 290304,
+          "max_live_sqlite_bytes": 292864,
+          "max_live_sqlite_bytes_after_search": 292864,
+          "mean_embedding_bytes": 33238,
+          "mean_notes_retained": 64,
+          "rejected_writes": 0
+        }
+      },
+      "changes_from_fifo": {
+        "marked_archive": {
+          "marked_old": {},
+          "unmarked_old": {},
+          "unmarked_recent": {}
+        },
+        "marked_active_and_archive": {
+          "marked_old": {},
+          "unmarked_old": {},
+          "unmarked_recent": {}
+        }
+      },
+      "mean_unmarked_notes_displaced_from_fifo": {
+        "marked_archive": 0,
+        "marked_active_and_archive": 0
+      }
+    }
+  }
+}
